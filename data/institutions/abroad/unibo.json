@@ -76,14 +76,32 @@
       "url": "https://www.unibo.it/it/ateneo/organizzazione-e-sedi/campus-di-bologna",
       "accessed": "2026-11-26",
       "covers": "Bologna campus and photo"
+    },
+    {
+      "url": "https://www.unibo.it/en/attachments/Tabellaimportimassimi2627.pdf/@@download/file/Tabella%20importi%20massimi%202026-2027.pdf",
+      "accessed": "2026-11-29",
+      "covers": "Максимальные взносы 2026/27: бакалавриат 2 040 €"
+    },
+    {
+      "url": "https://thisislocomotive.com/wp-content/uploads/2026/06/bando-di-concorso-benefici-dsu-a-a-2026_2027.pdf",
+      "accessed": "2026-11-29",
+      "covers": "Конкурс ER.GO DSU 2026/27: тарифы резиденций в Болонье"
+    },
+    {
+      "url": "https://magazine.unibo.it/en/articles/qs-rankings-the-university-of-bologna-moves-up-fifteen-places-and-is-123rd-in-the-world",
+      "accessed": "2026-11-29",
+      "covers": "QS 2027: 123-е место"
+    },
+    {
+      "url": "https://www.studiare-in-italia.it/studentistranieri/",
+      "accessed": "2026-11-29",
+      "covers": "Правила МУР для иностранцев: 12 лет обучения, Universitaly, визы"
     }
   ],
-  "verified_at": "2026-11-26",
+  "verified_at": "2026-11-29",
   "confidence": "high",
   "todo": [
-    "Точный максимум взноса по программам (PDF-таблица на итальянском)",
-    "Цены общежитий ER.GO",
-    "Место в QS 2027"
+    "Даты подачи на программы 2027/28 (call for applications выйдут позже)"
   ],
   "summary": "University of Bologna — многопрофильный государственный университет с кампусами по региону Эмилия-Романья. Есть степени на итальянском и английском; для non-EU поступающих предзачисление Universitaly не заменяет конкурс программы.",
   "intl_students_url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/enrolling-in-first-cycle-and-single-cycle-degree-programmes/enrolling-in-a-first-cycle-or-single-cycle-degree-programme-if-you-come-from-a-non-eu-country",
@@ -103,9 +121,11 @@
     "full"
   ],
   "highlights": [
-    "Пять кампусов по Эмилии-Романье с отдельными направлениями и условиями",
-    "В зависимости от курса отбор проходит через тест, рейтинг или конкурсный экзамен",
-    "Для non-EU Universitaly pre-enrolment нужна для визы, но сама по себе не даёт admission"
+    "Старейший университет Европы (1088), QS 2027 — 123-е место",
+    "Плата за бакалавриат — максимум 2 040 € в год, при низком доходе семьи — 157 €",
+    "Общежития ER.GO 239–322 € в месяц и стипендии DSU для иностранцев",
+    "Программы на английском: экономика и финансы, информатика, международные отношения",
+    "Важно: российский аттестат (11 лет) требует ещё года вуза или foundation"
   ],
   "programs": [
     {
@@ -116,10 +136,10 @@
       "duration_years": 3,
       "url": "https://corsi.unibo.it/1cycle/EconomicsFinance",
       "tuition": {
-        "amount": 157.04,
+        "amount": 2040,
         "currency": "EUR",
         "period": "year",
-        "note": "Минимум (фиксированная часть); максимум зависит от программы (таблица на сайте). При доходе семьи до 27 000 € — только 157,04 €"
+        "note": "Максимальный взнос 2026/27 для бакалавриата (contributo onnicomprensivo), плюс региональный сбор и гербовый сбор. Реальная сумма зависит от дохода семьи: при ISEE до 27 000 € платится только фиксированная часть 157,04 €. Иностранцы подтверждают доход документами из своей страны"
       },
       "passing_score": {
         "year": 2027,
@@ -135,10 +155,10 @@
       "duration_years": 3,
       "url": "https://www.unibo.it/en/study/first-and-single-cycle-degree/programmes",
       "tuition": {
-        "amount": 157.04,
+        "amount": 2040,
         "currency": "EUR",
         "period": "year",
-        "note": "Минимум (фиксированная часть); максимум зависит от программы (таблица на сайте). При доходе семьи до 27 000 € — только 157,04 €"
+        "note": "Максимальный взнос 2026/27 для бакалавриата (contributo onnicomprensivo), плюс региональный сбор и гербовый сбор. Реальная сумма зависит от дохода семьи: при ISEE до 27 000 € платится только фиксированная часть 157,04 €. Иностранцы подтверждают доход документами из своей страны"
       },
       "passing_score": {
         "year": 2027,
@@ -154,10 +174,10 @@
       "duration_years": 3,
       "url": "https://corsi.unibo.it/1cycle/InternationalStudies",
       "tuition": {
-        "amount": 157.04,
+        "amount": 2040,
         "currency": "EUR",
         "period": "year",
-        "note": "Минимум (фиксированная часть); максимум зависит от программы (таблица на сайте). При доходе семьи до 27 000 € — только 157,04 €"
+        "note": "Максимальный взнос 2026/27 для бакалавриата (contributo onnicomprensivo), плюс региональный сбор и гербовый сбор. Реальная сумма зависит от дохода семьи: при ISEE до 27 000 € платится только фиксированная часть 157,04 €. Иностранцы подтверждают доход документами из своей страны"
       },
       "passing_score": {
         "year": 2027,
@@ -192,14 +212,26 @@
       "Тест, portfolio или дополнительные документы курса",
       "Предварительная заявка Universitaly для non-EU кандидатов за рубежом"
     ],
-    "notes": "Подача через Studenti Online, для нужных виз — предзаявка на Universitaly. Для части программ — тест TOLC, для международных — TOLC, SAT или языковые тесты (по условиям call for applications). Нужен школьный документ после 12 лет обучения; с 11-летним российским аттестатом недостающий год закрывают университетскими экзаменами по правилам Министерства. Готовь перевод, легализацию и «declaration of value» аттестата заранее."
+    "notes": "Для поступления в Италию нужно 12 лет школьного обучения. Российский аттестат — это 11 лет, поэтому выпускнику российской школы нужен дополнительно 1 год обучения в вузе (с зачётами) или подготовительная программа (foundation). Порядок для неевропейцев: заявка в Unibo и тест (TOLC, SAT или внутренний тест — зависит от программы) → предзачисление на портале Universitaly → виза D для учёбы → после приезда — permesso di soggiorno. Документы — с переводом, легализацией и Dichiarazione di valore или сертификатом CIMEA."
   },
   "cost": {
     "tuition_min": {
       "amount": 157.04,
       "currency": "EUR",
       "period": "year",
-      "note": "Фиксированный взнос 2026/27; при показателе дохода семьи до 27 000 € переменная часть не платится вовсе"
+      "note": "Фиксированная часть 2026/27 при доходе семьи до 27 000 € по ISEE"
+    },
+    "tuition_max": {
+      "amount": 2040,
+      "currency": "EUR",
+      "period": "year",
+      "note": "Максимум для бакалавриата 2026/27 (отдельные программы — до 2 550–2 805 €)"
+    },
+    "living_month_estimate": {
+      "amount": 900,
+      "currency": "EUR",
+      "period": "month",
+      "note": "Минимум средств, который Unibo указывает для визы, — 10 179,85 € в год (≈ 850 € в месяц). Реальный бюджет в Болонье — около 900–1 100 € в месяц: аренда комнаты на частном рынке в Болонье дорогая"
     }
   },
   "funding": {
@@ -218,19 +250,32 @@
         "for_foreigners": true,
         "note": "Региональные стипендии и места в общежитиях по доходу и успеваемости",
         "url": "https://www.er-go.it/"
+      },
+      {
+        "name": "Как платить из России",
+        "coverage": "partial",
+        "for_foreigners": true,
+        "note": "Не стипендия, а пометка: взносы платят через PagoPA картой или переводом в евро; российские карты в Италии не работают, а переводы из российских банков ограничены санкциями — нужен счёт в банке третьей страны. Для подтверждения средств на визу тоже лучше иметь средства на счёте вне РФ",
+        "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/fees-and-exemptions-amounts-deadlines"
       }
     ]
   },
   "visa": {
     "needed_for_ru": true,
     "type": "National study visa D; residence permit",
-    "notes": "Подайся на долгосрочную study/university enrolment visa после необходимой Universitaly pre-enrolment. Для 2026 Unibo указывает минимум средств EUR 10,179.85, плюс языковые документы и страховка; проверь текущий список своего итальянского консульства. После приезда требуется permit of stay.",
+    "notes": "Гражданам России нужна национальная виза D «study/university enrolment». Италия продолжает выдавать россиянам учебные визы: подача через визовый центр Италии в России по записи. Сначала — предзачисление на Universitaly, затем пакет: письмо Unibo, подтверждение средств (не меньше 10 179,85 € на год), жильё, медстраховка, языковые документы. В течение 8 дней после въезда подать на permesso di soggiorno.",
     "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/enrolling-in-first-cycle-and-single-cycle-degree-programmes/enrolling-in-a-first-cycle-or-single-cycle-degree-programme-if-you-come-from-a-non-eu-country"
   },
   "dorm": {
     "available": true,
     "guaranteed_first_year": false,
-    "notes": "В Болонье и кампусных городах доступны университетские/региональные места ER.GO, студенческие residences и частная аренда. Наличие места не гарантируется поступлением; подача и распределение идут по отдельному конкурсу, финансовым условиям и кампусу."
+    "notes": "Места в студенческих резиденциях ER.GO (региональное агентство) распределяют по конкурсу DSU вместе со стипендиями — подать заявку можно и иностранцам, с документами о доходе семьи. Мест мало, большинство студентов снимает комнату на частном рынке (в Болонье дорого и дефицитно). Есть временные места по полной цене через сервис Vetrina Alloggi.",
+    "cost_month": {
+      "amount": 239,
+      "currency": "EUR",
+      "period": "month",
+      "note": "Резиденции ER.GO в Болонье 2026/27 для студентов, прошедших конкурс по доходу и успеваемости: 239–322 € в месяц с коммунальными (Carducci, Baricentro, Barontini, Castellaccio и др.)"
+    }
   },
   "photos": [
     {
@@ -272,14 +317,16 @@
   "data_year": 2027,
   "deadlines": [
     {
-      "what": "Оплата первого взноса (или по сроку программы)",
-      "end": "2026-09-24",
-      "intake": "2026/27"
+      "what": "Заявки на англоязычные бакалавриаты 2027/28: даты публикуются в call for applications каждой программы (обычно с зимы до весны)",
+      "intake": "Сентябрь 2027"
     },
     {
-      "what": "Поздняя оплата с пеней",
-      "end": "2026-11-19",
-      "intake": "2026/27"
+      "what": "Предзачисление на Universitaly для визы (по датам Минвуза Италии, обычно весной–летом)",
+      "intake": "Сентябрь 2027"
+    },
+    {
+      "what": "Конкурс ER.GO на стипендии и общежития (в 2026 году — летом)",
+      "intake": "Сентябрь 2027"
     }
   ],
   "perks": [
@@ -287,5 +334,12 @@
     "student_life",
     "intl_environment",
     "exchange"
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "123"
+    }
   ]
 }
