@@ -22,7 +22,22 @@
     "Конкурс аттестатов и творческие/профильные испытания могут отличаться по специальности",
     "Практические навыки черчения, проектирования и работы с профильными инструментами"
   ],
-  "photos": [],
+  "photos": [
+    {
+      "file": "photos/mcag/1.jpg",
+      "author": "МКАГ",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/moskovskiy-kolledzh-arkhitektury-i-gradostroitelstva-13455/",
+      "caption": "Здание колледжа (МКАГ) в день 1 сентября"
+    },
+    {
+      "file": "photos/mcag/2.jpg",
+      "author": "МКАГ",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/moskovskiy-kolledzh-arkhitektury-i-gradostroitelstva-13455/",
+      "caption": "Студенты на выставке колледжа"
+    }
+  ],
   "fields": [
     "architecture",
     "engineering",

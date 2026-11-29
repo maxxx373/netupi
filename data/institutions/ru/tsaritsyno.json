@@ -176,5 +176,28 @@
     "available": false,
     "guaranteed_first_year": false,
     "notes": "Официальное подтверждение студенческого общежития в доступных материалах колледжа не найдено; уточнить у приёмной комиссии."
-  }
+  },
+  "photos": [
+    {
+      "file": "photos/tsaritsyno/1.jpg",
+      "author": "Колледж «Царицыно»",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/moskovskiy-kolledzh-upravleniya-gostinichnogo-biznesa-i-informatsionnykh-tekhnologiy-tsaritsyno-13402/",
+      "caption": "Главный вход в колледж «Царицыно»"
+    },
+    {
+      "file": "photos/tsaritsyno/2.jpg",
+      "author": "Колледж «Царицыно»",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/moskovskiy-kolledzh-upravleniya-gostinichnogo-biznesa-i-informatsionnykh-tekhnologiy-tsaritsyno-13402/",
+      "caption": "Аудитория с компьютерами и проектором"
+    },
+    {
+      "file": "photos/tsaritsyno/3.jpg",
+      "author": "Колледж «Царицыно»",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/moskovskiy-kolledzh-upravleniya-gostinichnogo-biznesa-i-informatsionnykh-tekhnologiy-tsaritsyno-13402/",
+      "caption": "Праздник 1 сентября у здания колледжа"
+    }
+  ]
 }

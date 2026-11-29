@@ -269,6 +269,50 @@
   "confidence": "high",
   "todo": [
     "Правила приёма 2027/28 (выйдут позже)",
-    "Фото: на сайте колледжа только иллюстрации и баннеры, в открытых источниках снимков здания (Новосибирск, ул. Русская, 35) нет — нужны фото от колледжа"
+    "Нет фото здания колледжа (ул. Русская, 35)"
+  ],
+  "photos": [
+    {
+      "file": "photos/vci/1.jpg",
+      "author": "ВКИ НГУ",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/vysshiy-kolledzh-informatiki-ngu-13740/",
+      "caption": "Лаборатория робототехники"
+    },
+    {
+      "file": "photos/vci/2.jpg",
+      "author": "ВКИ НГУ",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/vysshiy-kolledzh-informatiki-ngu-13740/",
+      "caption": "Студенты программируют робототехнические стенды"
+    },
+    {
+      "file": "photos/vci/3.jpg",
+      "author": "ВКИ НГУ",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/vysshiy-kolledzh-informatiki-ngu-13740/",
+      "caption": "Учебный стенд с моделью железной дороги"
+    },
+    {
+      "file": "photos/vci/4.jpg",
+      "author": "ВКИ НГУ",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/vysshiy-kolledzh-informatiki-ngu-13740/",
+      "caption": "Занятие в аудитории"
+    },
+    {
+      "file": "photos/vci/5.jpg",
+      "author": "ВКИ НГУ",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/vysshiy-kolledzh-informatiki-ngu-13740/",
+      "caption": "Студенческий проект в коридоре колледжа"
+    },
+    {
+      "file": "photos/vci/6.jpg",
+      "author": "ВКИ НГУ",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/vysshiy-kolledzh-informatiki-ngu-13740/",
+      "caption": "Спортивный забег студентов"
+    }
   ]
 }

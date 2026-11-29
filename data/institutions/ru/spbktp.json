@@ -248,5 +248,14 @@
   "confidence": "high",
   "todo": [
     "Нет свободного фото"
+  ],
+  "photos": [
+    {
+      "file": "photos/spbktp/1.jpg",
+      "author": "СПбКТиП",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/sankt-peterburgskiy-tekhnikum-turizma-i-predprinimatelstva-15897/",
+      "caption": "Здание колледжа на Петрозаводской улице"
+    }
   ]
 }

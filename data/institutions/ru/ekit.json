@@ -24,7 +24,36 @@
     "Общежитие на ул. Самаркандской: в 2026 году 61 место для юношей и 27 для девушек",
     "Заочное платное обучение для взрослых: технология машиностроения и торговое дело"
   ],
-  "photos": [],
+  "photos": [
+    {
+      "file": "photos/ekit/1.jpg",
+      "author": "ЕКИТ",
+      "license": "© ЕКИТ; фото с официального сайта колледжа",
+      "source_url": "https://ekit66.ru/",
+      "caption": "Вход в главный корпус колледжа в день 1 сентября"
+    },
+    {
+      "file": "photos/ekit/2.jpg",
+      "author": "ЕКИТ",
+      "license": "© ЕКИТ; фото с официального сайта колледжа",
+      "source_url": "https://ekit66.ru/main-page/obshhezhitie-tehnikuma/",
+      "caption": "Кухня в общежитии колледжа"
+    },
+    {
+      "file": "photos/ekit/3.jpg",
+      "author": "ЕКИТ",
+      "license": "© ЕКИТ; фото с официального сайта колледжа",
+      "source_url": "https://ekit66.ru/main-page/obshhezhitie-tehnikuma/",
+      "caption": "Общая кухня с холодильниками в общежитии"
+    },
+    {
+      "file": "photos/ekit/4.jpg",
+      "author": "ЕКИТ",
+      "license": "© ЕКИТ; фото с официального сайта колледжа",
+      "source_url": "https://ekit66.ru/proizvodstvennaya-deyatelnost-upk/",
+      "caption": "Скамья — изделие учебно-производственной мастерской колледжа"
+    }
+  ],
   "fields": [
     "engineering",
     "it",

@@ -256,5 +256,21 @@
     "Срок приёма на анимацию: в таблице до 10 августа, в тексте — до 11 августа 2026, уточнить",
     "Год основания техникума и английское название (на странице РЭУ указана только дата создания университета — 1907)",
     "Нет свободного фото (здание на ул. Нежинской, 7 на Wikimedia Commons не найдено)"
+  ],
+  "photos": [
+    {
+      "file": "photos/mpt-rea/1.jpg",
+      "author": "МПТ РЭУ им. Г. В. Плеханова",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/moskovskiy-priborostroitelnyy-tekhnikum-rossiyskogo-ekonomicheskogo-universiteta-imeni-g-v-plekhanov-13465/",
+      "caption": "Учебный корпус техникума"
+    },
+    {
+      "file": "photos/mpt-rea/2.jpg",
+      "author": "МПТ РЭУ им. Г. В. Плеханова",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/moskovskiy-priborostroitelnyy-tekhnikum-rossiyskogo-ekonomicheskogo-universiteta-imeni-g-v-plekhanov-13465/",
+      "caption": "Компьютерный класс"
+    }
   ]
 }

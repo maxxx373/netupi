@@ -269,5 +269,21 @@
     "Проходной средний балл аттестата по специальностям — колледж не публикует (в приказах о зачислении только списки)",
     "Сайт колледжа не открывается по HTTPS (ошибка сертификата), данные взяты по HTTP",
     "Нет свободного фото"
+  ],
+  "photos": [
+    {
+      "file": "photos/printcollege/1.jpg",
+      "author": "НКПиИТ",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/novosibirskiy-kolledzh-pechati-i-informatsionnykh-tekhnologiy-16234/",
+      "caption": "Здание колледжа печати и информационных технологий"
+    },
+    {
+      "file": "photos/printcollege/2.jpg",
+      "author": "НКПиИТ",
+      "license": "© учебное заведение; фото из профиля на kedu.ru",
+      "source_url": "https://kedu.ru/tutor/novosibirskiy-kolledzh-pechati-i-informatsionnykh-tekhnologiy-16234/",
+      "caption": "Занятие по рисунку на дизайнерской специальности"
+    }
   ]
 }
