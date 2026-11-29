@@ -200,7 +200,7 @@
       "amount": 82300,
       "currency": "JPY",
       "period": "month",
-      "note": "Mejirodai International Village, JPY 82,300/мес. плюс initial payment JPY 70,930 по guideline College of Design 2027; проверить актуальные тарифы."
+      "note": "Общежитие Mejirodai International Village: 82 300 JPY в месяц плюс разовый первый платёж 70 930 JPY (по руководству College of Design 2027); тарифы уточняй перед заселением."
     },
     "notes": "Для College of Design 2027 first-year students должны проживать в Mejirodai International Village по условиям программы; жильё в первый год включено в обязательную модель обучения, а не является свободным выбором общежития. Условия оплаты приведены в guideline. Доступность и политика следующих наборов могут измениться."
   },
@@ -239,10 +239,10 @@
   ],
   "deadlines": [
     {
-      "what": "College of Design Route B applications (2027 entry)",
-      "start": "2026-10-15",
-      "end": "2026-11-05",
-      "intake": "Сентябрь 2027; набор закрыт"
+      "what": "Подача заявлений в College of Design, маршрут B (набор 2027)",
+      "start": "10-15",
+      "end": "11-05",
+      "intake": "Сентябрь 2027; набор закрыт (даты кампании 2026; на следующий год проверь на сайте)"
     },
     {
       "what": "Объявление результата Route B",

@@ -257,10 +257,10 @@
       "note": "2026/27, иностранцы не из АСЕАН, с грантом MOE (обязательство 3 года работать в Сингапуре); с НДС 9%"
     },
     "tuition_max": {
-      "amount": 45600,
+      "amount": 91250,
       "currency": "SGD",
       "period": "year",
-      "note": "Без гранта, бизнес и бухучёт; медицина — только с грантом, S$91 250"
+      "note": "Medicine (Lee Kong Chian School of Medicine): 2026/27 с грантом MOE; без гранта медицина иностранцам недоступна"
     },
     "living_month_estimate": {
       "amount": 1450,
