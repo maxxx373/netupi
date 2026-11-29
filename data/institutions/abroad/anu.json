@@ -296,46 +296,67 @@
   ],
   "photos": [
     {
-      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Telstra_Tower_from_ANU_campus%2C_Canberra_Australia.jpg/1280px-Telstra_Tower_from_ANU_campus%2C_Canberra_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Thennicke",
-      "license": "CC BY-SA 4.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Telstra_Tower_from_ANU_campus,_Canberra_Australia.jpg",
-      "caption": "Кампус ANU у ручья Салливанс-Крик, вдали — Telstra Tower"
-    },
-    {
-      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/New_entrance_to_Chifley_library.jpg/1280px-New_entrance_to_Chifley_library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "file": "photos/anu/1.jpg",
       "author": "Sam Wilson  (taken with Samsung Galaxy S21 FE 5G)",
       "license": "CC BY-SA 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:New_entrance_to_Chifley_library.jpg",
       "caption": "Новый вход в библиотеку Chifley"
     },
     {
-      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Book_shelves_on_the_top_floor_of_the_Chifley_Library_August_2026.jpg/1280px-Book_shelves_on_the_top_floor_of_the_Chifley_Library_August_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "file": "photos/anu/2.jpg",
       "author": "Nick-D",
       "license": "CC BY-SA 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Book_shelves_on_the_top_floor_of_the_Chifley_Library_August_2026.jpg",
       "caption": "Книжные залы библиотеки Chifley"
     },
     {
-      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/ANU_AD_Hope_building_and_surrounding_area.jpg/1280px-ANU_AD_Hope_building_and_surrounding_area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "file": "photos/anu/3.jpg",
       "author": "MrMosely",
       "license": "CC0",
       "source_url": "https://commons.wikimedia.org/wiki/File:ANU_AD_Hope_building_and_surrounding_area.jpg",
       "caption": "Корпус AD Hope и окрестности"
     },
     {
-      "file": "https://d3gu8jtw4r0om.cloudfront.net/sites/study.anu.edu.au/files/2023-08/Bruce%20Hall%20-%20Banner.jpg",
-      "author": "University / official page",
-      "license": "© владельца изображения; изображение приведено с указанием источника, открытая лицензия не заявлена",
-      "source_url": "https://iceds.anu.edu.au/news-events/news/anu-co-investment-opportunity-hydrogen-projects",
-      "caption": "Резиденция Bruce Hall"
+      "file": "photos/anu/4.jpg",
+      "author": "The Australian National University",
+      "license": "© The Australian National University; фото с официального сайта",
+      "source_url": "https://study.anu.edu.au/accommodation",
+      "caption": "Жилые корпуса и общественный центр кампуса"
     },
     {
-      "file": "https://study.anu.edu.au/files/styles/anu_double_narrow_16_9/public/2023-08/Toad%20Hall%20-%20Banner_0.jpg",
-      "author": "University / official page",
-      "license": "© владельца изображения; изображение приведено с указанием источника, открытая лицензия не заявлена",
-      "source_url": "https://study.anu.edu.au/accommodation/find-your-fit",
-      "caption": "Резиденция Toad Hall"
+      "file": "photos/anu/5.jpg",
+      "author": "The Australian National University",
+      "license": "© The Australian National University; фото с официального сайта",
+      "source_url": "https://study.anu.edu.au/accommodation",
+      "caption": "Резиденция Yukeembruk — одна из новых"
+    },
+    {
+      "file": "photos/anu/6.jpg",
+      "author": "The Australian National University",
+      "license": "© The Australian National University; фото с официального сайта",
+      "source_url": "https://study.anu.edu.au/accommodation",
+      "caption": "Резиденция Bruce Hall — Packard Wing"
+    },
+    {
+      "file": "photos/anu/7.jpg",
+      "author": "The Australian National University",
+      "license": "© The Australian National University; фото с официального сайта",
+      "source_url": "https://study.anu.edu.au/accommodation",
+      "caption": "Комната в резиденции ANU"
+    },
+    {
+      "file": "photos/anu/8.jpg",
+      "author": "The Australian National University",
+      "license": "© The Australian National University; фото с официального сайта",
+      "source_url": "https://study.anu.edu.au/accommodation",
+      "caption": "Столовая резиденции"
+    },
+    {
+      "file": "photos/anu/9.jpg",
+      "author": "The Australian National University",
+      "license": "© The Australian National University; фото с официального сайта",
+      "source_url": "https://www.anu.edu.au/about/campuses-facilities",
+      "caption": "Телескоп обсерватории Маунт-Стромло — исследовательская база ANU"
     }
   ],
   "perks": [

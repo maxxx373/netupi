@@ -314,40 +314,60 @@
   "data_year": 2026,
   "photos": [
     {
-      "file": "https://tec.mx/sites/default/files/repositorio/Nosotros/Gobierno%20Institucional/Oficina%20del%20Presidente/rectoria-campus-monterrey-tec-de-monterrey.jpg",
-      "license": "© Tecnológico de Monterrey; изображение с официального сайта, лицензия на повторное использование не заявлена",
-      "source_url": "https://tec.mx/es/conocenos/oficina-del-presidente-ejecutivo",
-      "caption": "Ректорат главного кампуса Tec de Monterrey в Монтеррее"
+      "file": "photos/tecmonterrey/1.jpg",
+      "author": "Tecnológico de Monterrey",
+      "license": "© Tecnológico de Monterrey; фото с официального сайта",
+      "source_url": "https://tec.mx/es/monterrey",
+      "caption": "Ректорат кампуса Монтеррей с муралом — символ Tec"
     },
     {
-      "file": "https://tec.mx/sites/default/files/styles/16_9_campus/public/repositorio/Campus/Ciudad%20Obreg%C3%B3n/vista-panoramica-campus-ciudad-obregon-tec-de-monterrey.jpg.webp?itok=EGpAHEFT",
-      "license": "© правообладатель (официальный сайт учреждения); внешняя фотография, права на повторное использование не заявлены",
-      "source_url": "https://tec.mx/en",
-      "caption": "Campus Ciudad Obregón con alumnos, estatua y edificio al fondo"
+      "file": "photos/tecmonterrey/2.jpg",
+      "author": "Tecnológico de Monterrey",
+      "license": "© Tecnológico de Monterrey; фото с официального сайта",
+      "source_url": "https://tec.mx/es/monterrey",
+      "caption": "Кампус Монтеррей сверху на фоне гор Серро-де-ла-Силья"
     },
     {
-      "file": "https://tec.mx/sites/default/files/styles/100_/public/repositorio/Home/educacion-oferta-tec-de-monterrey.jpeg.webp?itok=ZHmvXx9I",
-      "license": "© правообладатель (официальный сайт учреждения); внешняя фотография, права на повторное использование не заявлены",
-      "source_url": "https://tec.mx/en",
-      "caption": "Alumno en laboratorio de Campus Guadalajara"
+      "file": "photos/tecmonterrey/3.jpg",
+      "author": "Tecnológico de Monterrey",
+      "license": "© Tecnológico de Monterrey; фото с официального сайта",
+      "source_url": "https://tec.mx/es/monterrey",
+      "caption": "Здание библиотеки кампуса Монтеррей"
     },
     {
-      "file": "https://tec.mx/sites/default/files/styles/100_/public/2023-08/residencias-tec-de-monterrey.png.webp?itok=dH_NDIqD",
-      "license": "© правообладатель (официальный сайт учреждения); внешняя фотография, права на повторное использование не заявлены",
-      "source_url": "https://tec.mx/en",
-      "caption": "Residencias Tec"
+      "file": "photos/tecmonterrey/4.jpg",
+      "author": "Tecnológico de Monterrey",
+      "license": "© Tecnológico de Monterrey; фото с официального сайта",
+      "source_url": "https://tec.mx/es/monterrey",
+      "caption": "Читальный зал библиотеки"
     },
     {
-      "file": "https://tec.mx/sites/default/files/styles/recorte_cuadrado/public/repositorio/Home/admisiones-tec-de-monterrey.webp?h=428e9e94&itok=nVcPEGde",
-      "license": "© правообладатель (официальный сайт учреждения); внешняя фотография, права на повторное использование не заявлены",
-      "source_url": "https://tec.mx/en",
-      "caption": "Tec de Monterrey´s students"
+      "file": "photos/tecmonterrey/5.jpg",
+      "author": "Tecnológico de Monterrey",
+      "license": "© Tecnológico de Monterrey; фото с официального сайта",
+      "source_url": "https://tec.mx/es/monterrey",
+      "caption": "Учебный корпус CETEC"
     },
     {
-      "file": "https://tec.mx/sites/default/files/styles/16_9_campus/public/repositorio/Campus/Ciudad%20Obreg%C3%B3n/estatua-borrego-ciudad-obregon-tec-de-monterrey.jpg.webp?itok=q_1uL82W",
-      "license": "© правообладатель (официальный сайт учреждения); внешняя фотография, права на повторное использование не заявлены",
-      "source_url": "https://tec.mx/en",
-      "caption": "Campus con estatua central, alumnos y edificio principal"
+      "file": "photos/tecmonterrey/6.jpg",
+      "author": "Tecnológico de Monterrey",
+      "license": "© Tecnológico de Monterrey; фото с официального сайта",
+      "source_url": "https://tec.mx/es/monterrey",
+      "caption": "Стадион Banorte на территории кампуса"
+    },
+    {
+      "file": "photos/tecmonterrey/7.jpg",
+      "author": "Tecnológico de Monterrey",
+      "license": "© Tecnológico de Monterrey; фото с официального сайта",
+      "source_url": "https://tec.mx/es/vida-en-campus/residencias-tec",
+      "caption": "Резиденция Tec в кампусе Монтеррей"
+    },
+    {
+      "file": "photos/tecmonterrey/8.jpg",
+      "author": "Tecnológico de Monterrey",
+      "license": "© Tecnológico de Monterrey; фото с официального сайта",
+      "source_url": "https://tec.mx/es/vida-en-campus/residencias-tec",
+      "caption": "Общая кухня-гостиная в резиденции"
     }
   ],
   "city_size": "mega",

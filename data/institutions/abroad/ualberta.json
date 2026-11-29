@@ -280,42 +280,42 @@
   },
   "photos": [
     {
-      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/University_of_Alberta%2C_North_Campus%2C_sign%2C_Edmonton%2C_Alberta%2C_2026-09-25.jpg/1280px-University_of_Alberta%2C_North_Campus%2C_sign%2C_Edmonton%2C_Alberta%2C_2026-09-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Chris Woodrich",
-      "license": "CC BY-SA 4.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:University_of_Alberta,_North_Campus,_sign,_Edmonton,_Alberta,_2026-09-25.jpg",
-      "caption": "Вход на North Campus — главный кампус в Эдмонтоне"
-    },
-    {
-      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Biological_Sciences_Building_University_of_Alberta_Edmonton_Alberta_Canada_01A.jpg/1280px-Biological_Sciences_Building_University_of_Alberta_Edmonton_Alberta_Canada_01A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "file": "photos/ualberta/1.jpg",
       "author": "WinterE229 WinterforceMedia",
       "license": "Public domain",
       "source_url": "https://commons.wikimedia.org/wiki/File:Biological_Sciences_Building_University_of_Alberta_Edmonton_Alberta_Canada_01A.jpg",
       "caption": "Корпус биологических наук"
     },
     {
-      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Earth_Sciences_Building_University_of_Alberta_Edmonton_Alberta_Canada_01.jpg/1280px-Earth_Sciences_Building_University_of_Alberta_Edmonton_Alberta_Canada_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "file": "photos/ualberta/2.jpg",
+      "author": "Chris Woodrich",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:University_of_Alberta,_North_Campus,_sign,_Edmonton,_Alberta,_2026-09-25.jpg",
+      "caption": "Вход на North Campus — главный кампус в Эдмонтоне"
+    },
+    {
+      "file": "photos/ualberta/3.jpg",
       "author": "WinterE229 WinterforceMedia",
       "license": "Public domain",
       "source_url": "https://commons.wikimedia.org/wiki/File:Earth_Sciences_Building_University_of_Alberta_Edmonton_Alberta_Canada_01.jpg",
       "caption": "Корпус наук о Земле"
     },
     {
-      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Faculty_Club_Building_University_of_Alberta_Edmonton_Alberta_Canada_01A.jpg/1280px-Faculty_Club_Building_University_of_Alberta_Edmonton_Alberta_Canada_01A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "file": "photos/ualberta/4.jpg",
       "author": "WinterE229 WinterforceMedia",
       "license": "Public domain",
       "source_url": "https://commons.wikimedia.org/wiki/File:Faculty_Club_Building_University_of_Alberta_Edmonton_Alberta_Canada_01A.jpg",
       "caption": "Faculty Club на берегу долины реки"
     },
     {
-      "file": "https://www.gimme-shelter.com/wp-content/uploads/2013/02/Lister-Center-Henday-Hall-University-of-Alberta-Residence-in-Edmonton-1024x683.jpg",
+      "file": "photos/ualberta/5.jpg",
       "author": "Gimme-Shelter",
       "license": "© правообладателю; открытая лицензия не заявлена, источник указан",
       "source_url": "https://www.gimme-shelter.com/student-housing-options-around-the-university-of-alberta-10011/",
       "caption": "Lister Centre — студенческая резиденция"
     },
     {
-      "file": "https://macleans.mblycdn.com/mac/resized/2022/03/900x900/UNIVERSITY-GUIDEBOOK-2022-ALBERTA-02.jpg",
+      "file": "photos/ualberta/6.jpg",
       "author": "Macleans",
       "license": "© правообладателю; открытая лицензия не заявлена, источник указан",
       "source_url": "https://macleans.ca/education/university/university-of-alberta-student-life-on-campus-2/",

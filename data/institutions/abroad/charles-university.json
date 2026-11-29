@@ -25,22 +25,36 @@
   ],
   "photos": [
     {
-      "file": "https://mocca.blogg.lu.se/files/2023/07/993df3b4-035f-11ea-a958-5e9b7282cbd1.jpeg",
-      "license": "Image credited to the publisher/photographer on source page; no reuse rights claimed",
-      "source_url": "https://mocca.blogg.lu.se/secondment-experience-from-the-anti-corruption-business-council-under-the-president-of-the-kyrgyz-republic-to-charles-university-prague/",
-      "caption": "Исторический корпус Карлова университета в центре Праги"
+      "file": "photos/charles-university/1.jpg",
+      "author": "VitVit (Wikimedia Commons)",
+      "license": "CC BY-SA (Wikimedia Commons, автор VitVit); опубликовано на prague.eu",
+      "source_url": "https://prague.eu/en/objevujte/karolinum/",
+      "caption": "Каролинум — главное историческое здание университета (XIV век), здесь проходят торжественные церемонии"
     },
     {
-      "file": "https://www.matfyz.cz/cache/images/d0/data-nodes-11169-2024-10-24-matfyz-juniorska-univerzita-019-clip-w1104-h564-o50.jpg",
+      "file": "photos/charles-university/2.jpg",
+      "license": "Image credited to the publisher/photographer on source page; no reuse rights claimed",
+      "source_url": "https://mocca.blogg.lu.se/secondment-experience-from-the-anti-corruption-business-council-under-the-president-of-the-kyrgyz-republic-to-charles-university-prague/",
+      "caption": "Одно из исторических зданий университета в центре Праги"
+    },
+    {
+      "file": "photos/charles-university/3.jpg",
       "license": "© Matfyz / Charles University; official faculty image, no reuse rights claimed",
       "source_url": "https://www.matfyz.cz/clanky/na-matfyzu-odstartovala-juniorska-univerzita-karlova",
       "caption": "Открытая лекция факультета математики и физики в аудитории"
     },
     {
-      "file": "https://ujop.cuni.cz/UJOP-217-version1-krystal_studenti_ubytovani_rv8_8044.jpg",
+      "file": "photos/charles-university/4.jpg",
       "license": "© Institute for Language and Preparatory Studies, Charles University; no reuse rights claimed",
       "source_url": "https://ujop.cuni.cz/UJOPEN-120.html",
       "caption": "Студенты в комнате университетского общежития Krystal"
+    },
+    {
+      "file": "photos/charles-university/5.jpg",
+      "author": "Koleje a menzy UK",
+      "license": "© Univerzita Karlova, Koleje a menzy; фото с официального сайта",
+      "source_url": "https://kam.cuni.cz/KAM-1.html",
+      "caption": "Учебный зал в студенческом центре Krystal"
     }
   ],
   "fields": [
