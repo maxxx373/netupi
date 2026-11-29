@@ -244,31 +244,31 @@
   },
   "photos": [
     {
-      "file": "https://www.mit.edu/files/images/202606/54884213284_1ab5ed6ceb_b_0.jpg",
+      "file": "photos/mit/1.jpg",
       "license": "© Massachusetts Institute of Technology; фотография с официального сайта, права на повторное использование не заявлены",
       "source_url": "https://www.mit.edu/",
       "caption": "Главный корпус MIT, 77 Massachusetts Avenue"
     },
     {
-      "file": "https://www.mit.edu/files/images/201806/Panorama%20view%20of%20MIT%20Campus-Photo%20by%20Dominick%20Reuter%20for%20the%20MIT%20News%20Office_preview.jpeg",
+      "file": "photos/mit/2.jpg",
       "license": "© Massachusetts Institute of Technology; фотография с официального сайта, права на повторное использование не заявлены",
       "source_url": "https://www.mit.edu/campus-life/",
       "caption": "Панорамный вид кампуса MIT и реки Charles"
     },
     {
-      "file": "https://www.mit.edu/files/images/201806/DSC4585-Photo%20by%20Christopher%20Harting_preview_0.jpeg",
+      "file": "photos/mit/3.jpg",
       "license": "© Massachusetts Institute of Technology; фотография с официального сайта, права на повторное использование не заявлены",
       "source_url": "https://www.mit.edu/about/",
       "caption": "Лекционная аудитория со студентами"
     },
     {
-      "file": "https://www.mit.edu/files/images/201806/East-Campus-rollercoaster_DSC8428-Photo%20by%20Christopher%20Harting_preview.jpeg",
+      "file": "photos/mit/4.jpg",
       "license": "© Massachusetts Institute of Technology; фотография с официального сайта, права на повторное использование не заявлены",
       "source_url": "https://www.mit.edu/campus-life/",
       "caption": "Студенческое мероприятие рядом с резиденцией East Campus"
     },
     {
-      "file": "https://www.mit.edu/files/images/201806/8491946029_c24bd86dec_b_0.jpg",
+      "file": "photos/mit/5.jpg",
       "license": "© Massachusetts Institute of Technology; фотография с официального сайта, права на повторное использование не заявлены",
       "source_url": "https://www.mit.edu/campus-life/",
       "caption": "Студенты вместе на территории кампуса"

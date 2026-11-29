@@ -225,25 +225,25 @@
   },
   "photos": [
     {
-      "file": "https://bcs.kaist.ac.kr/_files/board_e/20240425/7e5df330cd0bab36e6b498d2cfed6aec.jpg",
+      "file": "photos/kaist/1.jpg",
       "license": "© KAIST / source department; image from KAIST official web properties, no reuse rights claimed",
       "source_url": "https://bcs.kaist.ac.kr/sub0701/view/page/sub0701/id/204",
       "caption": "Студенты отдыхают на газоне рядом с корпусом KAIST"
     },
     {
-      "file": "https://nuclear.kaist.ac.kr/files/attach/images/234/066/015/8e1955e2d468203ff1d8e1fc6d909a90.JPG",
+      "file": "photos/kaist/2.jpg",
       "license": "© KAIST / source department; image from KAIST official web properties, no reuse rights claimed",
       "source_url": "https://nuclear.kaist.ac.kr/eng/board/gallery_view.php?k_id=15066&page=4&searchvalue=&selectvalue=",
       "caption": "Лекционная аудитория департамента Nuclear and Quantum Engineering"
     },
     {
-      "file": "https://kds.kaist.ac.kr/resources/images/dorm/ar/room2.jpg",
+      "file": "photos/kaist/3.jpg",
       "license": "© KAIST / source department; image from KAIST official web properties, no reuse rights claimed",
       "source_url": "https://kds.kaist.ac.kr/dormInfo/dormInfo.do",
       "caption": "Двухместная комната студенческого общежития"
     },
     {
-      "file": "https://kds.kaist.ac.kr/resources/images/dorm/ha/room3.jpg",
+      "file": "photos/kaist/4.jpg",
       "license": "© KAIST / source department; image from KAIST official web properties, no reuse rights claimed",
       "source_url": "https://kds.kaist.ac.kr/dormInfo/dormInfo.do",
       "caption": "Одноместная комната общежития с рабочей зоной"

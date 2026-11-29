@@ -9,7 +9,7 @@
   "country": "FR",
   "city": "Париж",
   "website": "https://www.sorbonne-universite.fr/en",
-  "admissions_url": "https://sciences.sorbonne-universite.fr/en/education/admissions",
+  "admissions_url": "https://sciences.sorbonne-universite.fr/en/admissions",
   "about": "Sorbonne Université — государственный исследовательский университет Парижа, образованный объединением естественно-научных, медицинских и гуманитарных подразделений. Его повседневная жизнь распределена между несколькими площадками: историческим кампусом Sorbonne в Латинском квартале, кампусами науки и медицины, библиотеками и лабораториями. Поэтому студентам важно заранее смотреть, где проходят занятия выбранной программы. Бакалаврские направления включают науки и инженерию, медицину, литературу, языки, историю и искусство.\n\nДля российского абитуриента процедура зависит от уровня и факультета. Подача на первый курс Licence может проходить по процедуре DAP; в России действует Études en France через Campus France, а календарь и маршрут надо согласовать по конкретной программе, не смешивая дедлайны факультетов. Для большинства программ на французском нужно подтвердить язык; факультеты указывают, например, B2 для части Licence и более высокий уровень для некоторых гуманитарных программ. Стоимость государственных дипломов регулируется французскими тарифами: для студентов вне ЕС может применяться дифференцированная плата, но возможны освобождения и исключения; точную сумму необходимо сверять по уровню, году и решению факультета. После принятия предложения студент оформляет долгосрочную студенческую визу через официальную процедуру France-Visas. Университетские общежития и CROUS доступны ограниченно, поэтому жильё в Париже лучше искать заранее.",
   "areas": [
     "science",
@@ -251,7 +251,7 @@
   ],
   "photos": [
     {
-      "file": "https://lettres.sorbonne-universite.fr/sites/default/files/media/2022-10/CampusSorbonne_SU_VBourdon_0.jpg",
+      "file": "photos/sorbonne/1.jpg",
       "author": "Университет / издатель страницы",
       "license": "© владельца изображения; фото используется с указанием источника, лицензия не открытая",
       "source_url": "https://lettres.sorbonne-universite.fr/en/academics/international-applicants-outside-exchange-programmes",
@@ -265,28 +265,28 @@
       "caption": "Вход в кампус Pierre et Marie Curie (Jussieu)"
     },
     {
-      "file": "https://sciences.sorbonne-universite.fr/sites/default/files/styles/1860xauto/public/media/2020-12/Campus__venir_etudier_FSI.jpg?itok=ORLjXjGl",
+      "file": "photos/sorbonne/2.jpg",
       "author": "Университет / издатель страницы",
       "license": "© владельца изображения; фото используется с указанием источника, лицензия не открытая",
       "source_url": "https://sciences.sorbonne-universite.fr/international-1",
       "caption": "Площадь кампуса Jussieu — факультет наук и инженерии"
     },
     {
-      "file": "https://www.sorbonne-universite.fr/sites/default/files/styles/2400xauto/public/media/2020-01/Etudiants_SU_VBourdon%20%2842%29.jpg?itok=HRuygmrJ",
+      "file": "photos/sorbonne/3.jpg",
       "author": "Университет / издатель страницы",
       "license": "© владельца изображения; фото используется с указанием источника, лицензия не открытая",
       "source_url": "https://www.sorbonne-universite.fr/bu/decouvrir-nos-bibliotheques/la-bibliotheque-de-biologie-chimie-physique-recherche",
       "caption": "Научная библиотека"
     },
     {
-      "file": "https://sante.sorbonne-universite.fr/sites/default/files/styles/1536xauto/public/media/2020-01/formations-sciences.jpg?itok=OrZg02mg",
+      "file": "photos/sorbonne/4.jpg",
       "author": "Университет / издатель страницы",
       "license": "© владельца изображения; фото используется с указанием источника, лицензия не открытая",
       "source_url": "https://sante.sorbonne-universite.fr/profil/futur-etudiant-0",
       "caption": "Лабораторное занятие"
     },
     {
-      "file": "https://guideetudiant.sorbonne-universite.fr/sites/default/files/styles/930xauto/public/media/2022-07/55_GE_viedecampus_tempsfortrentr%C3%A9e.jpg?itok=2BLfP3tI",
+      "file": "photos/sorbonne/5.jpg",
       "author": "Университет / издатель страницы",
       "license": "© владельца изображения; фото используется с указанием источника, лицензия не открытая",
       "source_url": "https://guideetudiant.sorbonne-universite.fr/etudes",

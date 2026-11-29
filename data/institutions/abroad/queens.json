@@ -92,7 +92,7 @@
     "Место в QS 2027"
   ],
   "summary": "Один из старейших университетов Канады (1841) в Кингстоне, Онтарио, известен бизнес-школой Smith, инженерией и сильной студенческой жизнью. Обучение для иностранцев в 2026/27 — от 44 810 канадских долларов (искусства и науки) до 60 839 (коммерция). Подача — через OUAC.",
-  "intl_students_url": "https://www.queensu.ca/admission/applying/admission-requirements/international",
+  "intl_students_url": "https://www.queensu.ca/admission/international",
   "founded": 1841,
   "city_size": "mid",
   "ownership": "public",
@@ -236,7 +236,7 @@
       "caption": "Grant Hall — символ Queen’s с часовой башней"
     },
     {
-      "file": "https://www.queensu.ca/residences/sites/residencewww/files/uploaded_images/DJI_0090%20%281%29.jpg",
+      "file": "photos/queens/1.jpg",
       "author": "University / official page",
       "license": "© правообладателю; открытая лицензия не заявлена, указан источник",
       "source_url": "https://www.queensu.ca/residences/buildings",
@@ -257,14 +257,14 @@
       "caption": "Summerhill — старейшее здание кампуса"
     },
     {
-      "file": "https://www.queensu.ca/residences/sites/residencewww/files/uploaded_images/Buildings/Adelaide/Adelaide-Hall01-small-1024x683.jpg",
+      "file": "photos/queens/2.jpg",
       "author": "University / official page",
       "license": "© правообладателю; открытая лицензия не заявлена, указан источник",
       "source_url": "https://www.queensu.ca/residences/buildings",
       "caption": "Adelaide Hall — резиденция"
     },
     {
-      "file": "https://www.queensu.ca/residences/sites/residencewww/files/uploaded_images/Buildings/Brant/Brant-House-ext-5-1024x683.jpg",
+      "file": "photos/queens/3.jpg",
       "author": "University / official page",
       "license": "© правообладателю; открытая лицензия не заявлена, указан источник",
       "source_url": "https://www.queensu.ca/residences/buildings",
