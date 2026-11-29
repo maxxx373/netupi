@@ -94,17 +94,54 @@
       "url": "https://admision.uc.cl/financiamiento-y-matricula/financiamiento-y-matricula-futuros-estudiantes/aranceles-de-pregrado/",
       "accessed": "2026-11-26",
       "covers": "сбор за зачисление 2026"
+    },
+    {
+      "url": "https://admision.uc.cl/carreras/ingenieria-civil/",
+      "accessed": "2026-11-29",
+      "covers": "Ingeniería Civil: арансель 2026, места, длительность"
+    },
+    {
+      "url": "https://admision.uc.cl/carreras/medicina/",
+      "accessed": "2026-11-29",
+      "covers": "Medicina: арансель 2026, места"
+    },
+    {
+      "url": "https://admision.uc.cl/carreras/derecho/",
+      "accessed": "2026-11-29",
+      "covers": "Derecho: арансель 2026"
+    },
+    {
+      "url": "https://admision.uc.cl/carreras/ingenieria-comercial/",
+      "accessed": "2026-11-29",
+      "covers": "Ingeniería Comercial: арансель 2026"
+    },
+    {
+      "url": "https://admision.uc.cl/carreras/psicologia/",
+      "accessed": "2026-11-29",
+      "covers": "Psicología: арансель 2026"
+    },
+    {
+      "url": "https://doctorados.uc.cl/wp-content/uploads/2023/08/Guide_for_International_PhD_students_July_2023.pdf",
+      "accessed": "2026-11-29",
+      "covers": "Официальный гид UC для иностранцев: аренда, расходы на жизнь (2023)"
+    },
+    {
+      "url": "https://www.emol.com/noticias/Nacional/2026/06/18/1203141/ranking-universidades-chilenas-qs.html",
+      "accessed": "2026-11-29",
+      "covers": "QS World University Rankings 2027 (СМИ)"
+    },
+    {
+      "url": "https://www.qs.com/insights/latin-america-rankings",
+      "accessed": "2026-11-29",
+      "covers": "QS Latin America & Caribbean 2027"
     }
   ],
-  "verified_at": "2026-11-26",
+  "verified_at": "2026-11-29",
   "confidence": "high",
   "todo": [
-    "Арансели (плата за обучение) по специальностям — таблица на сайте грузится скриптом",
-    "Пересчёт российских оценок в шкалу Чили — уточнить у UC",
-    "Общежитие для иностранцев",
-    "Место в QS 2027"
+    "Арансели на 2027 год UC опубликует позже — обновить"
   ],
-  "summary": "Один из лучших университетов Латинской Америки, в Сантьяго. Выпускники иностранных школ поступают через «специальный приём» без чилийского экзамена PAES: по оценкам аттестата, документам и оценочным испытаниям. Набор дважды в год, учёба на испанском — желателен уровень B2.",
+  "summary": "Лучший университет Латинской Америки по QS 2027 и 119-й в мире, частный католический вуз в Сантьяго. Выпускники иностранных школ поступают через специальный приём без чилийского экзамена PAES: по среднему баллу аттестата (от 5,0 по шкале Чили), документам и оценочным испытаниям. Учёба на испанском (желателен B2) стоит 8,4–10,7 млн песо в год; своих общежитий нет — жильё снимают сами, около 1 000 USD в месяц на жизнь.",
   "intl_students_url": "https://admision.uc.cl/informacion-para/estudiantes-internacionales/ven-a-estudiar-a-la-uc/",
   "founded": 1888,
   "city_size": "mega",
@@ -121,11 +158,11 @@
     "full"
   ],
   "highlights": [
-    "Поступление без PAES — по специальному приёму для выпускников иностранных школ",
-    "Средний балл аттестата от 5,0 по чилийской шкале (от 5,5 для медицины и психологии)",
-    "Два набора в год: на март и на август",
-    "Учёба на испанском, рекомендуется B2 (DELE или SIELE)",
-    "Подача на март 2027 — до 28 октября 2026"
+    "QS 2027: 119-е место в мире и 1-е в Латинской Америке",
+    "Выпускники иностранных школ поступают без чилийского экзамена PAES — по аттестату и испытаниям",
+    "Обучение 8,4–10,7 млн песо в год (≈ 8 900–11 400 USD)",
+    "Набор дважды в год, учёба на испанском (желателен B2)",
+    "Два больших кампуса в Сантьяго: исторический Casa Central и современный San Joaquín"
   ],
   "programs": [
     {
@@ -133,13 +170,19 @@
       "field": "engineering",
       "level": "bachelor",
       "language": "es",
-      "duration_years": 6,
+      "duration_years": 5.5,
       "url": "https://admision.uc.cl/carreras/ingenieria-civil/",
       "passing_score": {
         "year": 2027,
         "kind": "gpa_certificate",
         "value": 5.0,
         "note": "Минимальный средний балл школы по шкале Чили 1–7 (или эквивалент) для специального приёма; дальше — оценочные испытания"
+      },
+      "tuition": {
+        "amount": 10260000,
+        "currency": "CLP",
+        "period": "year",
+        "note": "Arancel anual 2026 + матрикула 195 000 CLP. 650 мест; последний зачисленный по чилийскому PAES — 898,1 балла (2026)"
       }
     },
     {
@@ -147,13 +190,19 @@
       "field": "medicine",
       "level": "bachelor",
       "language": "es",
-      "duration_years": 7,
+      "duration_years": 6,
       "url": "https://admision.uc.cl/carreras/medicina/",
       "passing_score": {
         "year": 2027,
         "kind": "gpa_certificate",
         "value": 5.5,
         "note": "Минимальный средний балл школы по шкале Чили 1–7 (или эквивалент) для специального приёма; дальше — оценочные испытания"
+      },
+      "tuition": {
+        "amount": 10720000,
+        "currency": "CLP",
+        "period": "year",
+        "note": "Arancel anual 2026 + матрикула. 95 мест; последний зачисленный по PAES — 958,35 (самый высокий конкурс UC)"
       }
     },
     {
@@ -168,7 +217,53 @@
         "kind": "gpa_certificate",
         "value": 5.0,
         "note": "Минимальный средний балл школы по шкале Чили 1–7 (или эквивалент) для специального приёма; дальше — оценочные испытания"
+      },
+      "tuition": {
+        "amount": 8380000,
+        "currency": "CLP",
+        "period": "year",
+        "note": "Arancel anual 2026 + матрикула. 325 мест; последний по PAES — 871,9"
       }
+    },
+    {
+      "name": "Ingeniería Comercial (экономика и бизнес)",
+      "field": "business",
+      "level": "bachelor",
+      "language": "es",
+      "duration_years": 5,
+      "tuition": {
+        "amount": 9540000,
+        "currency": "CLP",
+        "period": "year",
+        "note": "Arancel anual 2026 + матрикула. 418 мест"
+      },
+      "passing_score": {
+        "year": 2027,
+        "kind": "gpa_certificate",
+        "value": 5.0,
+        "note": "Специальный приём: средний балл не ниже 5,0 по шкале Чили 1–7, затем оценочные испытания"
+      },
+      "url": "https://admision.uc.cl/carreras/ingenieria-comercial/"
+    },
+    {
+      "name": "Psicología",
+      "field": "psychology",
+      "level": "bachelor",
+      "language": "es",
+      "duration_years": 5,
+      "tuition": {
+        "amount": 8380000,
+        "currency": "CLP",
+        "period": "year",
+        "note": "Arancel anual 2026 + матрикула. 125 мест"
+      },
+      "passing_score": {
+        "year": 2027,
+        "kind": "gpa_certificate",
+        "value": 5.5,
+        "note": "Специальный приём: средний балл не ниже 5,5 по шкале Чили 1–7"
+      },
+      "url": "https://admision.uc.cl/carreras/psicologia/"
     }
   ],
   "requirements": {
@@ -195,22 +290,30 @@
       "Аттестат; к зачислению — признание в Министерстве образования Чили",
       "Для отдельных специальностей: портфолио, резюме, письмо"
     ],
-    "notes": "Специальный приём для выпускников иностранных школ: последние 2 года школы окончены за рубежом (последний — не раньше чем за 3 года до подачи), нет учёбы в вузе. Средний балл аттестата не ниже 5,0 по шкале Чили 1–7 (Kinesiología, Medicina, Nutrición, Odontología, Psicología — 5,5). Для некоторых специальностей — портфолио, резюме или мотивационное письмо. При зачислении нужна омологация аттестата (Licencia de enseñanza media) в Министерстве образования Чили."
+    "notes": "Специальный приём для выпускников иностранных школ: последние 2 года школы окончены за рубежом (последний — не раньше чем за 3 года до подачи), нет учёбы в вузе. Средний балл аттестата не ниже 5,0 по шкале Чили 1–7 (Kinesiología, Medicina, Nutrición, Odontología, Psicología — 5,5). Для некоторых специальностей — портфолио, резюме или мотивационное письмо. При зачислении нужна омологация аттестата (Licencia de enseñanza media) в Министерстве образования Чили. Российский аттестат подаётся с апостилем и переводом на испанский; оценки пересчитываются по шкале Чили 1–7 (5 по пятибалльной шкале ≈ 7,0, 4 ≈ 5,5–6,0 — точный пересчёт делает UC)."
   },
   "funding": {
     "free_tuition": false,
-    "grants": []
+    "grants": [
+      {
+        "name": "Как платить из России",
+        "coverage": "partial",
+        "for_foreigners": true,
+        "note": "Это не стипендия, а пометка. UC выставляет арансель в чилийских песо; платить можно картой, переводом или через чилийский счёт после получения RUT. Переводы из российских банков, отключённых от SWIFT, в Чили почти не проходят — нужен банк без санкций или счёт в третьей стране. Иностранные студенты не получают государственные гранты Чили (Gratuidad)",
+        "url": "https://admision.uc.cl/financiamiento-y-matricula/financiamiento-y-matricula-futuros-estudiantes/"
+      }
+    ]
   },
   "visa": {
     "needed_for_ru": true,
     "type": "Residencia temporal por motivos de estudio",
-    "notes": "Временный вид на жительство для учёбы нужно оформить из-за границы и получить одобрение до въезда в Чили. После приезда — оформить чилийскую ID-карту (cédula). Обязательна медстраховка, действующая в Чили минимум 90 дней (UC рекомендует покрытие от 30 000 USD) — её копию попросят при зачислении.",
+    "notes": "Гражданам России для туризма в Чили виза не нужна (до 90 дней), но учиться так нельзя: нужен временный вид на жительство для учёбы (Residencia temporal por estudios). Заявку подают онлайн на сайте Службы миграции Чили (SERMIG) из-за границы, с письмом о зачислении UC, паспортом, справкой о несудимости с апостилем и подтверждением средств; одобрение нужно получить до въезда. После приезда — регистрация в PDI и оформление чилийской ID-карты (cédula de identidad) с номером RUT. Обязательна медстраховка, действующая в Чили (UC рекомендует покрытие от 30 000 USD). Прямых рейсов Москва — Сантьяго нет, обычно летят через Стамбул, Дубай или Европу.",
     "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/estudios/"
   },
   "dorm": {
-    "available": true,
+    "available": false,
     "guaranteed_first_year": false,
-    "notes": "UC имеет международные и студенческие сервисы, но общая гарантия места в кампусном общежитии для всех degree-seeking иностранцев не заявлена. Проверь варианты и бюджет по конкретному кампусу; жильё в Сантьяго часто ищется отдельно."
+    "notes": "Собственных общежитий для студентов у UC нет — иностранцы снимают комнату или квартиру сами. Университет советует сайты portalinmobiliario.com, compartodepto.com, goplaceit.com, houm.com/cl. Аренда — от ~540 USD в месяц за квартиру, комната в общей квартире дешевле; обычно просят залог в размер месячной платы (за меблированную — два), подтверждение доходов или стипендии, иногда поручителя. Удобные районы — рядом с кампусом San Joaquín (Macul, San Joaquín, Ñuñoa) или у метро."
   },
   "photos": [
     {
@@ -256,7 +359,7 @@
       "caption": "Библиотека UC: залы для самостоятельной работы"
     }
   ],
-  "data_year": 2027,
+  "data_year": 2026,
   "deadlines": [
     {
       "what": "Специальный приём на 1-й семестр 2027: первый период подачи",
@@ -282,10 +385,22 @@
   ],
   "cost": {
     "tuition_min": {
-      "amount": 195000,
+      "amount": 8380000,
       "currency": "CLP",
       "period": "year",
-      "note": "Только единый сбор за зачисление (Derecho de Matrícula) 2026; стоимость обучения по специальностям — в таблице аранселей UC, зависит от программы"
+      "note": "Право, психология и др., arancel anual 2026; плюс матрикула 195 000 CLP в год. ≈ 8 900 USD"
+    },
+    "tuition_max": {
+      "amount": 10720000,
+      "currency": "CLP",
+      "period": "year",
+      "note": "Медицина, arancel anual 2026. ≈ 11 400 USD"
+    },
+    "living_month_estimate": {
+      "amount": 1000,
+      "currency": "USD",
+      "period": "month",
+      "note": "По официальному гиду UC для иностранцев: аренда от 543 USD, общие расходы дома ~56, коммуналка 42–98, транспорт 56, продукты 245, связь и интернет ~45 USD в месяц (данные гида 2023 года; Сантьяго — один из самых дорогих городов Латинской Америки)"
     }
   },
   "perks": [
@@ -293,5 +408,22 @@
     "campus",
     "student_life",
     "exchange"
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "119"
+    },
+    {
+      "name": "QS Latin America & Caribbean",
+      "year": 2027,
+      "position": "1"
+    },
+    {
+      "name": "THE World University Rankings",
+      "year": 2027,
+      "position": "451–500"
+    }
   ]
 }
