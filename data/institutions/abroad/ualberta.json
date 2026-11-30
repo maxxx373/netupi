@@ -71,7 +71,7 @@
       "covers": "канадский study permit"
     },
     {
-      "url": "https://www.ualberta.ca/en/admissions/programs/index.html",
+      "url": "https://www.ualberta.ca/en/undergraduate-programs/index.html",
       "accessed": "2026-11-26",
       "covers": "программы бакалавриата"
     },
@@ -137,7 +137,7 @@
       "level": "bachelor",
       "language": "en",
       "duration_years": 4,
-      "url": "https://www.ualberta.ca/en/admissions/programs/index.html",
+      "url": "https://www.ualberta.ca/en/undergraduate-programs/index.html",
       "passing_score": {
         "year": 2027,
         "kind": "gpa_certificate",
@@ -156,7 +156,7 @@
       "level": "bachelor",
       "language": "en",
       "duration_years": 4,
-      "url": "https://www.ualberta.ca/en/admissions/programs/index.html",
+      "url": "https://www.ualberta.ca/en/undergraduate-programs/index.html",
       "passing_score": {
         "year": 2027,
         "kind": "gpa_certificate",
@@ -181,7 +181,7 @@
         "period": "year",
         "note": "Официальная годовая tuition для international undergraduate 2026/27 Faculty of Business."
       },
-      "url": "https://www.ualberta.ca/en/admissions/programs/index.html",
+      "url": "https://www.ualberta.ca/en/undergraduate-programs/index.html",
       "passing_score": {
         "year": 2027,
         "kind": "gpa_certificate",
@@ -251,7 +251,7 @@
         "coverage": "partial",
         "for_foreigners": true,
         "note": "Admission-based award: международные выпускники школ с сильной успеваемостью и лидерским потенциалом могут получить до CAD 15,000; критерии и наличие уточнить для набора.",
-        "url": "https://www.ualberta.ca/en/admissions/tuition-and-scholarships/scholarships/international-scholarships.html"
+        "url": "https://www.ualberta.ca/en/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html"
       },
       {
         "name": "Как платить из России",

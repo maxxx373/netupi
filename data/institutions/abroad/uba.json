@@ -61,7 +61,7 @@
       "covers": "поступление иностранцев: без экзамена, CBC, испанский C1"
     },
     {
-      "url": "https://www.argentina.gob.ar/migraciones/residencias/estudiante",
+      "url": "https://www.argentina.gob.ar/migraciones/residencias",
       "accessed": "2026-11-26",
       "covers": "студенческая резиденция в Аргентине"
     },
@@ -76,9 +76,9 @@
       "covers": "университет и факультеты"
     },
     {
-      "url": "https://www.diariodecuyo.com.ar/argentina/el-gobierno-permitira-que-las-universidades-cobren-a-extranjeros-1667815.html",
-      "accessed": "2026-11-26",
-      "covers": "декрет о праве вузов брать плату с иностранцев (новость)"
+      "url": "https://www.perfil.com/noticias/educacion/el-gobierno-confirmo-que-sigue-vigente-del-dnu-y-los-estudiantes-extranjeros-deberan-pagar.phtml",
+      "accessed": "2026-11-30",
+      "covers": "декрет 366/2025: вузы вправе брать плату с иностранцев без постоянного ВНЖ; позиция правительства (июль 2026)"
     },
     {
       "url": "https://www.uba.ar/index.php/ubanoticias/noticias/1421",
@@ -210,7 +210,7 @@
     "needed_for_ru": true,
     "type": "Временная резиденция для учёбы (категория J)",
     "notes": "Россияне въезжают в Аргентину без визы на 90 дней, но для учёбы нужна временная резиденция студента (подкатегория J) в Национальном управлении миграции — с ней выдаётся DNI, без которого в UBA не записаться.",
-    "url": "https://www.argentina.gob.ar/migraciones/residencias/estudiante"
+    "url": "https://www.argentina.gob.ar/migraciones/residencias"
   },
   "dorm": {
     "available": false,

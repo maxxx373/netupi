@@ -42,7 +42,7 @@
   },
   "sources": [
     {
-      "url": "https://uct.ac.za/students/applications-international-applicants",
+      "url": "https://uct.ac.za/students/applications/international-applicants",
       "accessed": "2026-11-26",
       "covers": "международные кандидаты, application support и visa"
     },
@@ -72,7 +72,7 @@
       "covers": "сроки 2027, английский, Matriculation Board, NBT, сбор за заявку"
     },
     {
-      "url": "https://www.uct.ac.za/international/student-support/visas",
+      "url": "https://uct.ac.za/students/international-students",
       "accessed": "2026-11-26",
       "covers": "study visa и medical cover"
     },
@@ -123,7 +123,7 @@
       "level": "bachelor",
       "language": "en",
       "duration_years": 3,
-      "url": "https://www.uct.ac.za/students/applications-admission-requirements",
+      "url": "https://uct.ac.za/students/applications-admission-requirements/undergraduates",
       "tuition": {
         "amount": 127400,
         "currency": "ZAR",

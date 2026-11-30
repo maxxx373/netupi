@@ -52,7 +52,7 @@
       "covers": "взносы 2026/27, освобождения, сроки оплаты"
     },
     {
-      "url": "https://www.unibo.it/en/study/first-and-single-cycle-degree/programmes",
+      "url": "https://www.unibo.it/en/study/first-and-single-cycle-degree",
       "accessed": "2026-11-26",
       "covers": "undergraduate degree list"
     },
@@ -62,7 +62,7 @@
       "covers": "региональные конкурсы на стипендию и жильё"
     },
     {
-      "url": "https://www.unibo.it/en/university/campuses-and-structures",
+      "url": "https://www.unibo.it/en/university/organisation-and-campuses",
       "accessed": "2026-11-26",
       "covers": "regional campus locations"
     },
@@ -152,7 +152,7 @@
       "level": "bachelor",
       "language": "en",
       "duration_years": 3,
-      "url": "https://www.unibo.it/en/study/first-and-single-cycle-degree/programmes",
+      "url": "https://www.unibo.it/en/study/first-and-single-cycle-degree",
       "tuition": {
         "amount": 2040,
         "currency": "EUR",

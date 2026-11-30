@@ -126,7 +126,7 @@
       "level": "bachelor",
       "language": "en",
       "duration_years": 4,
-      "url": "https://www.queensu.ca/admission/programs/computing",
+      "url": "https://www.cs.queensu.ca/undergraduate/programs/",
       "passing_score": {
         "year": 2027,
         "kind": "gpa_certificate",
@@ -139,7 +139,7 @@
       "level": "bachelor",
       "language": "en",
       "duration_years": 4,
-      "url": "https://www.queensu.ca/admission/programs/commerce",
+      "url": "https://smith.queensu.ca/bcom/",
       "passing_score": {
         "year": 2027,
         "kind": "gpa_certificate",
@@ -152,7 +152,7 @@
       "level": "bachelor",
       "language": "en",
       "duration_years": 4,
-      "url": "https://www.queensu.ca/admission/programs/engineering",
+      "url": "https://smithengineering.queensu.ca/",
       "passing_score": {
         "year": 2027,
         "kind": "gpa_certificate",

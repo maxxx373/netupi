@@ -70,16 +70,6 @@
       "covers": "Источник одной из фотографий в галерее"
     },
     {
-      "url": "https://uwaterloo.ca/future-students/missing-manual/student-life/what-its-live-residence",
-      "accessed": "2026-11-25",
-      "covers": "Источник одной из фотографий в галерее"
-    },
-    {
-      "url": "https://uwaterloo.ca/future-students/missing-manual/student-life/six-free-things-do-waterloo-region",
-      "accessed": "2026-11-25",
-      "covers": "Источник одной из фотографий в галерее"
-    },
-    {
       "url": "https://uwaterloo.ca/engineering/news/industry-challenges-students-design-workplace-ready",
       "accessed": "2026-11-25",
       "covers": "Источник одной из фотографий в галерее"
@@ -150,7 +140,7 @@
       "level": "bachelor",
       "language": "en",
       "duration_years": 4,
-      "url": "https://uwaterloo.ca/future-students/admissions/admission-requirements/software-engineering/high-school/international-system/russia",
+      "url": "https://uwaterloo.ca/future-students/programs/software-engineering",
       "passing_score": {
         "year": 2027,
         "kind": "gpa_certificate",
@@ -163,7 +153,7 @@
       "level": "bachelor",
       "language": "en",
       "duration_years": 4,
-      "url": "https://uwaterloo.ca/future-students/admissions/admission-requirements/mechanical-engineering/high-school/international-system/russia",
+      "url": "https://uwaterloo.ca/engineering/future-students/applying/admission-requirements",
       "passing_score": {
         "year": 2027,
         "kind": "gpa_certificate",

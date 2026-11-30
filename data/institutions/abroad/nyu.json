@@ -91,11 +91,6 @@
       "covers": "Источник одной из фотографий в галерее"
     },
     {
-      "url": "https://architizer.com/projects/john-a-paulson-center/",
-      "accessed": "2026-11-25",
-      "covers": "Источник одной из фотографий в галерее"
-    },
-    {
       "url": "https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html",
       "accessed": "2026-11-26",
       "covers": "визы для граждан РФ: Астана и Варшава"
@@ -209,7 +204,7 @@
       "level": "bachelor",
       "language": "en",
       "duration_years": 4,
-      "url": "https://tisch.nyu.edu/itp/undergraduate",
+      "url": "https://tisch.nyu.edu/itp",
       "tuition": {
         "amount": 68576,
         "currency": "USD",

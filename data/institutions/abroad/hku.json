@@ -78,11 +78,6 @@
       "covers": "Источник фотографии карточки"
     },
     {
-      "url": "https://www.estates.hku.hk/project-management/recently-completed-projects/improvement-works-gf-and-2f-main-library",
-      "accessed": "2026-11-26",
-      "covers": "Источник фотографии карточки"
-    },
-    {
       "url": "https://www.amo.gov.hk/tc/about-us/online-articles/20260611/index.html",
       "accessed": "2026-11-26",
       "covers": "Источник фотографии карточки"
@@ -130,7 +125,7 @@
       "field": "engineering",
       "level": "bachelor",
       "language": "en",
-      "url": "https://www.hku.hk/prospectus/undergraduate/engineering.html",
+      "url": "https://ugadmissions.engg.hku.hk/",
       "tuition": {
         "amount": 280000,
         "currency": "HKD",

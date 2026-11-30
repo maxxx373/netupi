@@ -66,17 +66,7 @@
       "covers": "Требования, расходы, проживание, визовая процедура или календарь поступления — по содержанию страницы"
     },
     {
-      "url": "https://www.uwo.ca/current_students/index.html",
-      "accessed": "2026-11-25",
-      "covers": "Источник одной из фотографий в галерее"
-    },
-    {
       "url": "https://residence.uwo.ca/upper-year",
-      "accessed": "2026-11-25",
-      "covers": "Источник одной из фотографий в галерее"
-    },
-    {
-      "url": "https://housing.uwo.ca/living/housing-options",
       "accessed": "2026-11-25",
       "covers": "Источник одной из фотографий в галерее"
     },
@@ -169,7 +159,7 @@
       "level": "bachelor",
       "language": "en",
       "duration_years": 4,
-      "url": "https://welcome.uwo.ca/what-can-i-study/undergraduate-programs/management-and-organizational-studies.html",
+      "url": "https://welcome.uwo.ca/what-can-i-study/undergraduate-programs/dan-management-organizational-studies.html",
       "passing_score": {
         "year": 2027,
         "kind": "gpa_certificate",
