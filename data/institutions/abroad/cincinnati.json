@@ -259,16 +259,17 @@
   ],
   "photos": [
     {
+      "file": "photos/cincinnati/5.jpg",
+      "author": "Antony-22",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:McMicken_Hall_UofC_2017.jpg",
+      "caption": "McMicken Hall — исторический главный корпус"
+    },
+    {
       "file": "photos/cincinnati/1.jpg",
       "license": "© University of Cincinnati; фотография с официального сайта, права на повторное использование не заявлены",
       "source_url": "https://www.uc.edu/",
       "caption": "Аэрофотосъёмка кампуса University of Cincinnati"
-    },
-    {
-      "file": "https://www.uc.edu/content/uc/_jcr_content/main/responsive_section_199404213/par/image_copy_copy.img.jpeg/177",
-      "license": "© University of Cincinnati; фотография с официального сайта, права на повторное использование не заявлены",
-      "source_url": "https://www.uc.edu/about.html",
-      "caption": "Студенты на занятии по транспортному дизайну в DAAP"
     },
     {
       "file": "photos/cincinnati/3.jpg",
@@ -281,6 +282,34 @@
       "license": "© University of Cincinnati; фотография с официального сайта, права на повторное использование не заявлены",
       "source_url": "https://www.uc.edu/campus-life.html",
       "caption": "Студенты отдыхают рядом со скульптурой Bearcat"
+    },
+    {
+      "file": "photos/cincinnati/6.jpg",
+      "author": "Bearcat2011",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:UC_Langsam_Library.jpg",
+      "caption": "Библиотека Langsam"
+    },
+    {
+      "file": "photos/cincinnati/7.jpg",
+      "author": "Antony-22",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tangeman_Center_UofC_2017.jpg",
+      "caption": "Студенческий центр Tangeman"
+    },
+    {
+      "file": "photos/cincinnati/8.jpg",
+      "author": "Greg Hume",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:UC_Rec_Center_05.jpg",
+      "caption": "Спортивно-оздоровительный центр"
+    },
+    {
+      "file": "photos/cincinnati/9.jpg",
+      "author": "Antony-22",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Morgens_and_Scioto_Halls_UofC_2017.jpg",
+      "caption": "Общежития Morgens и Scioto Halls"
     }
   ],
   "sources": [
