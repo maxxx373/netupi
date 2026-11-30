@@ -30,6 +30,69 @@
       "license": "CC BY-SA 3.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:CTU_-_New_Building_Dejvice,_an_entrance.jpg",
       "caption": "Вход в Новое здание ČVUT в Дейвице"
+    },
+    {
+      "file": "photos/cvut/2.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.cvut.cz/en",
+      "caption": "Холл здания службы студенческих общежитий ČVUT"
+    },
+    {
+      "file": "photos/cvut/3.jpg",
+      "author": "ČVUT",
+      "license": "© ČVUT, Správa účelových zařízení; фото с официального сайта",
+      "source_url": "https://www.suz.cvut.cz/en",
+      "caption": "Столовая в студенческом общежитии ČVUT"
+    },
+    {
+      "file": "photos/cvut/4.jpg",
+      "author": "ČVUT",
+      "license": "© ČVUT, Správa účelových zařízení; фото с официального сайта",
+      "source_url": "https://www.suz.cvut.cz/en",
+      "caption": "Ресепшен общежития"
+    },
+    {
+      "file": "photos/cvut/5.jpg",
+      "author": "ČVUT",
+      "license": "© ČVUT; фото с официальных сайтов университета",
+      "source_url": "https://www.cvut.cz/en",
+      "caption": "Корпус факультетов в кампусе Дейвице"
+    },
+    {
+      "file": "photos/cvut/6.jpg",
+      "author": "ČVUT",
+      "license": "© ČVUT; фото с официальных сайтов университета",
+      "source_url": "https://fit.cvut.cz/en",
+      "caption": "Студенты факультета информационных технологий"
+    },
+    {
+      "file": "photos/cvut/7.jpg",
+      "author": "ČVUT",
+      "license": "© ČVUT; фото с официальных сайтов университета",
+      "source_url": "https://fel.cvut.cz/en",
+      "caption": "Лаборатория"
+    },
+    {
+      "file": "photos/cvut/8.jpg",
+      "author": "ČVUT",
+      "license": "© ČVUT; фото с официальных сайтов университета",
+      "source_url": "https://fel.cvut.cz/en",
+      "caption": "Лаборатория робототехники"
+    },
+    {
+      "file": "photos/cvut/9.jpg",
+      "author": "ČVUT",
+      "license": "© ČVUT; фото с официальных сайтов университета",
+      "source_url": "https://www.suz.cvut.cz/en",
+      "caption": "Студенческое общежитие ČVUT"
+    },
+    {
+      "file": "photos/cvut/10.jpg",
+      "author": "ČVUT",
+      "license": "© ČVUT; фото с официальных сайтов университета",
+      "source_url": "https://www.suz.cvut.cz/en",
+      "caption": "Двухместная комната в общежитии"
     }
   ],
   "fields": [

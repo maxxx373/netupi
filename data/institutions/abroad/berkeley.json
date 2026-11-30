@@ -281,6 +281,48 @@
       "license": "CC BY-SA 3.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Sather_Tower-3.jpg",
       "caption": "Башня Сатер (Кампанила) — символ кампуса"
+    },
+    {
+      "file": "photos/berkeley/2.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.berkeley.edu/",
+      "caption": "Ворота Сатер — главный вход в кампус"
+    },
+    {
+      "file": "photos/berkeley/3.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.berkeley.edu/",
+      "caption": "Исторический учебный корпус"
+    },
+    {
+      "file": "photos/berkeley/4.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.berkeley.edu/",
+      "caption": "Читальный зал библиотеки Doe"
+    },
+    {
+      "file": "photos/berkeley/5.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.berkeley.edu/",
+      "caption": "Лужайка у Кампанилы"
+    },
+    {
+      "file": "photos/berkeley/6.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.berkeley.edu/",
+      "caption": "Студентка в лаборатории"
+    },
+    {
+      "file": "photos/berkeley/7.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://housing.berkeley.edu/",
+      "caption": "Комната в студенческом общежитии"
     }
   ],
   "sources": [

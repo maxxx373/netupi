@@ -342,6 +342,55 @@
       "license": "CC BY-SA 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Kings_College_Cambridge_Chapel_from_the_river.jpg",
       "caption": "Часовня Королевского колледжа (King's College), вид с реки Кем"
+    },
+    {
+      "file": "photos/cambridge/2.jpg",
+      "author": "King's College",
+      "license": "© King's College, Cambridge; фото с официального сайта колледжа",
+      "source_url": "https://www.kings.cam.ac.uk/",
+      "caption": "Луг у реки Кем и Королевский колледж весной"
+    },
+    {
+      "file": "photos/cambridge/3.jpg",
+      "author": "King's College",
+      "license": "© King's College, Cambridge; фото с официального сайта колледжа",
+      "source_url": "https://www.kings.cam.ac.uk/",
+      "caption": "Интерьер капеллы Королевского колледжа"
+    },
+    {
+      "file": "photos/cambridge/4.jpg",
+      "author": "King's College",
+      "license": "© King's College, Cambridge; фото с официального сайта колледжа",
+      "source_url": "https://www.kings.cam.ac.uk/",
+      "caption": "Студенты на лужайке перед корпусом колледжа"
+    },
+    {
+      "file": "photos/cambridge/5.jpg",
+      "author": "King's College",
+      "license": "© King's College, Cambridge; фото с официального сайта колледжа",
+      "source_url": "https://www.kings.cam.ac.uk/",
+      "caption": "Formal Hall — торжественный ужин в колледже"
+    },
+    {
+      "file": "photos/cambridge/6.jpg",
+      "author": "King's College",
+      "license": "© King's College, Cambridge; фото с официального сайта колледжа",
+      "source_url": "https://www.kings.cam.ac.uk/",
+      "caption": "Старая библиотека колледжа"
+    },
+    {
+      "file": "photos/cambridge/7.jpg",
+      "author": "King's College",
+      "license": "© King's College, Cambridge; фото с официального сайта колледжа",
+      "source_url": "https://www.kings.cam.ac.uk/",
+      "caption": "Кафе для студентов колледжа"
+    },
+    {
+      "file": "photos/cambridge/8.jpg",
+      "author": "Cambridge University Libraries",
+      "license": "© University of Cambridge Libraries; фото с официального сайта",
+      "source_url": "https://www.lib.cam.ac.uk/",
+      "caption": "Университетская библиотека Кембриджа"
     }
   ],
   "prep": {
