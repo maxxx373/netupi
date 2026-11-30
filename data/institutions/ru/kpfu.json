@@ -29,6 +29,55 @@
       "license": "Free Art License (FAL 1.3)",
       "source_url": "https://commons.wikimedia.org/wiki/File:Kazan_Federal_University_building_08-2016.jpg",
       "caption": "Главное здание КФУ на улице Кремлёвской"
+    },
+    {
+      "file": "photos/kpfu/2.jpg",
+      "author": "КФУ",
+      "license": "© КФУ; фото с официального сайта",
+      "source_url": "https://kpfu.ru/",
+      "caption": "Студенты у главного здания на улице Кремлёвской"
+    },
+    {
+      "file": "photos/kpfu/3.jpg",
+      "author": "КФУ",
+      "license": "© КФУ; фото с официального сайта",
+      "source_url": "https://kpfu.ru/",
+      "caption": "Высотный учебный корпус КФУ на Кремлёвской улице"
+    },
+    {
+      "file": "photos/kpfu/4.jpg",
+      "author": "КФУ",
+      "license": "© КФУ; фото с официального сайта",
+      "source_url": "https://kpfu.ru/",
+      "caption": "Одно из исторических зданий университета в центре Казани"
+    },
+    {
+      "file": "photos/kpfu/5.jpg",
+      "author": "КФУ",
+      "license": "© КФУ; фото с официального сайта",
+      "source_url": "https://kpfu.ru/",
+      "caption": "Экскурсия в университетском музее"
+    },
+    {
+      "file": "photos/kpfu/6.jpg",
+      "author": "КФУ",
+      "license": "© КФУ; фото с официального сайта",
+      "source_url": "https://kpfu.ru/",
+      "caption": "Студенты на скамейках у главного здания"
+    },
+    {
+      "file": "photos/kpfu/7.jpg",
+      "author": "КФУ",
+      "license": "© КФУ; фото с официального сайта",
+      "source_url": "https://students.kpfu.ru/universiade-village/hostel/about",
+      "caption": "Общежития в Деревне Универсиады"
+    },
+    {
+      "file": "photos/kpfu/8.jpg",
+      "author": "КФУ",
+      "license": "© КФУ; фото с официального сайта",
+      "source_url": "https://students.kpfu.ru/universiade-village/hostel/about",
+      "caption": "Кухня в общежитии Деревни Универсиады"
     }
   ],
   "fields": [
