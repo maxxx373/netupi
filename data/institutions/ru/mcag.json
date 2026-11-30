@@ -24,6 +24,13 @@
   ],
   "photos": [
     {
+      "file": "photos/mcag/3.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Главный вход в здание колледжа (МКАГ)"
+    },
+    {
       "file": "photos/mcag/1.jpg",
       "author": "МКАГ",
       "license": "© учебное заведение; фото из профиля на kedu.ru",
@@ -36,6 +43,20 @@
       "license": "© учебное заведение; фото из профиля на kedu.ru",
       "source_url": "https://kedu.ru/tutor/moskovskiy-kolledzh-arkhitektury-i-gradostroitelstva-13455/",
       "caption": "Студенты на выставке колледжа"
+    },
+    {
+      "file": "photos/mcag/4.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Учебный корпус МКАГ"
+    },
+    {
+      "file": "photos/mcag/5.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Вход в один из корпусов колледжа"
     }
   ],
   "fields": [
