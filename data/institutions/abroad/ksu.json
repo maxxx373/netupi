@@ -289,14 +289,14 @@
   },
   "photos": [
     {
-      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/King_Saud_University_Entrance_Gate%2C_Riyadh.jpg/1280px-King_Saud_University_Entrance_Gate%2C_Riyadh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "file": "photos/ksu/4.jpg",
       "author": "Dr. Basil Al Bayati",
       "license": "CC0",
       "source_url": "https://commons.wikimedia.org/wiki/File:King_Saud_University_Entrance_Gate,_Riyadh.jpg",
       "caption": "Главные ворота Университета короля Сауда"
     },
     {
-      "file": "https://upload.wikimedia.org/wikipedia/commons/0/0b/King_saud_university_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "file": "photos/ksu/5.jpg",
       "author": "Abrnkak",
       "license": "Public domain",
       "source_url": "https://commons.wikimedia.org/wiki/File:King_saud_university_entrance.jpg",
@@ -324,7 +324,7 @@
       "caption": "Читальный зал библиотеки"
     },
     {
-      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Entire_King_Saud_University_Stadium.jpg/1280px-Entire_King_Saud_University_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "file": "photos/ksu/6.jpg",
       "author": "Alina.chiorean",
       "license": "CC BY-SA 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Entire_King_Saud_University_Stadium.jpg",
