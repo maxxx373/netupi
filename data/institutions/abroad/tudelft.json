@@ -186,22 +186,10 @@
   },
   "photos": [
     {
-      "file": "photos/tudelft/1.jpg",
-      "license": "© TU Delft; фотография с официального сайта, права на повторное использование не заявлены",
-      "source_url": "https://www.tudelft.nl/en/community/campus-life",
-      "caption": "Корпуса кампуса TU Delft"
-    },
-    {
       "file": "photos/tudelft/2.jpg",
       "license": "© TU Delft; фотография с официального сайта, права на повторное использование не заявлены",
       "source_url": "https://www.tudelft.nl/en/",
       "caption": "Интерьер библиотеки TU Delft"
-    },
-    {
-      "file": "photos/tudelft/3.jpg",
-      "license": "© TU Delft; фотография с официального сайта, права на повторное использование не заявлены",
-      "source_url": "https://www.tudelft.nl/en/research/research-facilities",
-      "caption": "Исследователи работают с квантовой установкой в лаборатории QuTech"
     },
     {
       "file": "photos/tudelft/4.jpg",
