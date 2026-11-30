@@ -281,7 +281,12 @@
         "kind": "ege_total",
         "note": "проходной на бюджет (2025 — 253); на платное в 2026 — 160"
       },
-      "url": "https://www.ranepa.ru/bakalavriat/prokhodnoy-ball/"
+      "url": "https://www.ranepa.ru/bakalavriat/prokhodnoy-ball/",
+      "ege_subjects": [
+        "математика (профиль)",
+        "русский язык",
+        "информатика / физика (на выбор)"
+      ]
     },
     {
       "name": "Экономика: «Предпринимательство и управление эффективностью бизнеса» (Институт управления)",
@@ -301,7 +306,12 @@
         "kind": "ege_total",
         "note": "проходной на бюджет (2025 — 289); на платное в 2026 — 173"
       },
-      "url": "https://www.ranepa.ru/bakalavriat/prokhodnoy-ball/"
+      "url": "https://www.ranepa.ru/bakalavriat/prokhodnoy-ball/",
+      "ege_subjects": [
+        "математика (профиль)",
+        "русский язык",
+        "обществознание / иностранный язык / информатика (на выбор)"
+      ]
     }
   ],
   "funding": {
@@ -445,6 +455,11 @@
       "url": "https://www.ranepa.ru/skidki-na-obuchenie/",
       "accessed": "2026-11-24",
       "covers": "скидки на обучение 2026"
+    },
+    {
+      "url": "https://www.ranepa.ru/upload/doc/pk/2026/Perechen_VI-2026.pdf",
+      "accessed": "2026-11-30",
+      "covers": "перечень вступительных испытаний 2026/27 (Москва): предметы ЕГЭ по программам"
     }
   ],
   "verified_at": "2026-11-24",

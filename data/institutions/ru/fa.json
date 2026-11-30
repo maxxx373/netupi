@@ -129,7 +129,12 @@
         "note": "1 курс, 2026/27, Москва, очно"
       },
       "budget_places": 99,
-      "url": "https://www.fa.ru/for-applicants/bachelor/price/"
+      "url": "https://www.fa.ru/for-applicants/bachelor/price/",
+      "ege_subjects": [
+        "математика (профиль)",
+        "русский язык",
+        "информатика / история / обществознание / иностранный язык (на выбор)"
+      ]
     },
     {
       "name": "Прикладное машинное обучение (01.03.02)",
@@ -144,7 +149,12 @@
         "note": "1 курс, 2026/27, Москва, очно"
       },
       "budget_places": 113,
-      "url": "https://www.fa.ru/for-applicants/bachelor/price/"
+      "url": "https://www.fa.ru/for-applicants/bachelor/price/",
+      "ege_subjects": [
+        "математика (профиль)",
+        "русский язык",
+        "информатика / физика (на выбор)"
+      ]
     },
     {
       "name": "Юриспруденция (40.03.01, Юридический факультет)",
@@ -159,7 +169,12 @@
         "note": "1 курс, 2026/27, Москва, очно"
       },
       "budget_places": 154,
-      "url": "https://www.fa.ru/for-applicants/bachelor/price/"
+      "url": "https://www.fa.ru/for-applicants/bachelor/price/",
+      "ege_subjects": [
+        "обществознание",
+        "русский язык",
+        "история / информатика / иностранный язык / математика (на выбор)"
+      ]
     },
     {
       "name": "Инженер-разработчик программного обеспечения (09.03.04)",
@@ -174,7 +189,12 @@
         "note": "1 курс, 2026/27, Москва, очно"
       },
       "budget_places": 25,
-      "url": "https://www.fa.ru/for-applicants/bachelor/price/"
+      "url": "https://www.fa.ru/for-applicants/bachelor/price/",
+      "ege_subjects": [
+        "математика (профиль)",
+        "русский язык",
+        "информатика / физика (на выбор)"
+      ]
     },
     {
       "name": "Маркетинг (38.03.02, Высшая школа управления)",
@@ -189,7 +209,12 @@
         "note": "1 курс, 2026/27, Москва, очно"
       },
       "budget_places": 20,
-      "url": "https://www.fa.ru/for-applicants/bachelor/price/"
+      "url": "https://www.fa.ru/for-applicants/bachelor/price/",
+      "ege_subjects": [
+        "математика (профиль)",
+        "русский язык",
+        "информатика / история / обществознание / иностранный язык (на выбор)"
+      ]
     },
     {
       "name": "Международная экономика и торговля, с углублённым изучением Китая и китайского языка (38.03.01)",
@@ -204,7 +229,12 @@
         "note": "1 курс, 2026/27, Москва, очно"
       },
       "budget_places": 68,
-      "url": "https://www.fa.ru/for-applicants/bachelor/price/"
+      "url": "https://www.fa.ru/for-applicants/bachelor/price/",
+      "ege_subjects": [
+        "математика (профиль)",
+        "русский язык",
+        "информатика / история / обществознание / иностранный язык (на выбор)"
+      ]
     }
   ],
   "cost": {
@@ -350,6 +380,11 @@
       "url": "https://www.fa.ru/for-applicants/priyemka/statistika-priema/",
       "accessed": "2026-11-23",
       "covers": "статистика приёма (только средние баллы и конкурс)"
+    },
+    {
+      "url": "https://www.fa.ru/for-applicants/bachelor/ispitaniya/",
+      "accessed": "2026-11-30",
+      "covers": "перечень вступительных испытаний (предметы ЕГЭ) по направлениям"
     }
   ],
   "verified_at": "2026-11-23",
