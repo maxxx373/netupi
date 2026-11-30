@@ -323,6 +323,41 @@
       "license": "CC BY-SA 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Old_College%2C_University_of_Edinburgh_01.jpg",
       "caption": "Old College — историческое здание университета"
+    },
+    {
+      "file": "photos/edinburgh/2.jpg",
+      "author": "University of Edinburgh",
+      "license": "© University of Edinburgh; фото с официального сайта",
+      "source_url": "https://www.ed.ac.uk/",
+      "caption": "Внутренний двор Old College"
+    },
+    {
+      "file": "photos/edinburgh/3.jpg",
+      "author": "University of Edinburgh",
+      "license": "© University of Edinburgh; фото с официального сайта",
+      "source_url": "https://www.ed.ac.uk/",
+      "caption": "Студентка в университетской библиотеке"
+    },
+    {
+      "file": "photos/edinburgh/4.jpg",
+      "author": "University of Edinburgh",
+      "license": "© University of Edinburgh; фото с официального сайта",
+      "source_url": "https://www.ed.ac.uk/",
+      "caption": "Студенты у современного корпуса университета"
+    },
+    {
+      "file": "photos/edinburgh/5.jpg",
+      "author": "University of Edinburgh",
+      "license": "© University of Edinburgh; фото с официального сайта",
+      "source_url": "https://www.ed.ac.uk/",
+      "caption": "Вид на Эдинбург, где расположены кампусы университета"
+    },
+    {
+      "file": "photos/edinburgh/6.jpg",
+      "author": "University of Edinburgh",
+      "license": "© University of Edinburgh; фото с официального сайта",
+      "source_url": "https://www.ed.ac.uk/library",
+      "caption": "Читальный зал библиотеки New College"
     }
   ],
   "prep": {
