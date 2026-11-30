@@ -80,6 +80,11 @@
       "url": "https://www.narcity.com/university-of-toronto-best-universities-world-ranking-2027-mcgill-ubc",
       "accessed": "2026-11-30",
       "covers": "QS World University Rankings 2027: место =174"
+    },
+    {
+      "url": "https://future.mcmaster.ca/finances/cost-estimator/",
+      "accessed": "2026-11-30",
+      "covers": "стоимость 2026/27 для иностранцев: Social Sciences 45 158 CAD, Arts & Science / Life Sciences 47 535, Business 50 003, Health Sciences 54 017, Computer Science 56 233, Engineering 69 354"
     }
   ],
   "verified_at": "2026-11-26",
@@ -121,10 +126,10 @@
       "duration_years": 4,
       "url": "https://future.mcmaster.ca/programs/engineering/",
       "tuition": {
-        "amount": 45158,
+        "amount": 69354,
         "currency": "CAD",
         "period": "year",
-        "note": "Нижняя граница для иностранцев 2025/26; точная сумма — в калькуляторе по программе"
+        "note": "Engineering I, иностранный студент, полная нагрузка, 2026/27 (калькулятор McMaster); без доп. сборов"
       },
       "passing_score": {
         "year": 2027,
@@ -140,10 +145,10 @@
       "duration_years": 4,
       "url": "https://future.mcmaster.ca/programs/health-sciences/",
       "tuition": {
-        "amount": 45158,
+        "amount": 54017,
         "currency": "CAD",
         "period": "year",
-        "note": "Нижняя граница для иностранцев 2025/26; точная сумма — в калькуляторе по программе"
+        "note": "Health Sciences, иностранный студент, полная нагрузка, 2026/27 (калькулятор McMaster); без доп. сборов"
       },
       "passing_score": {
         "year": 2027,
@@ -159,10 +164,10 @@
       "duration_years": 4,
       "url": "https://future.mcmaster.ca/programs/business/",
       "tuition": {
-        "amount": 45158,
+        "amount": 50003,
         "currency": "CAD",
         "period": "year",
-        "note": "Нижняя граница для иностранцев 2025/26; точная сумма — в калькуляторе по программе"
+        "note": "Business I (Commerce), иностранный студент, полная нагрузка, 2026/27 (калькулятор McMaster); без доп. сборов"
       },
       "passing_score": {
         "year": 2027,
@@ -210,13 +215,13 @@
       "amount": 45158,
       "currency": "CAD",
       "period": "year",
-      "note": "Ориентир по международным undergraduate программам на 2025/26; стоимость зависит от программы и нагрузки, не включает проживание и дополнительные сборы."
+      "note": "Social Sciences I, иностранный студент, полная нагрузка, 2026/27 (калькулятор стоимости McMaster); без дополнительных сборов и проживания"
     },
     "tuition_max": {
       "amount": 69354,
       "currency": "CAD",
       "period": "year",
-      "note": "Ориентир по международным undergraduate программам на 2025/26; для 2026/27 используй официальный estimator."
+      "note": "Engineering I, иностранный студент, полная нагрузка, 2026/27 (калькулятор стоимости McMaster); без дополнительных сборов и проживания"
     }
   },
   "funding": {

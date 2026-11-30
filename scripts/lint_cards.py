@@ -89,6 +89,11 @@ def check(f, r):
             t = p.get('tuition'); py = per_year(t)
             if py is None or money(t)[1] != cur0: continue
             if py < mn * 0.98 or py > mx * 1.02: add('цены', f'программа «{p["name"][:40]}»: {py:,.0f}/год вне диапазона cost {mn:,.0f}–{mx:,.0f}')
+    if money(c.get('tuition_max'))[0] == 0 and not ru: pass
+    if money(c.get('tuition_max'))[0] == 0: add('цены', 'tuition_max = 0 — максимальная цена не может быть нулём')
+    for k in ('tuition_min', 'tuition_max'):
+        n = (c.get(k) or {}).get('note', '')
+        if re.search(r'^(итог|полный бюджет)', n.strip(), re.I): add('цены', f'{k}: в цену обучения записан полный бюджет — проверить')
     lm = c.get('living_month_estimate')
     if lm and money(lm)[2] not in ('month', None): add('цены', 'living_month_estimate указан не в месяц')
     dm = (r.get('dorm') or {}).get('cost_month')
