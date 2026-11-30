@@ -30,6 +30,20 @@
       "license": "No known copyright restrictions",
       "source_url": "https://commons.wikimedia.org/wiki/File:METU,_Rectorate_Building_(14849783445).jpg",
       "caption": "Здание ректората METU, архивное фото 1960–70-х годов"
+    },
+    {
+      "file": "photos/metu/2.jpg",
+      "author": "METU",
+      "license": "© METU; фото с официального сайта",
+      "source_url": "https://www.metu.edu.tr/",
+      "caption": "Кампус METU в Анкаре с высоты: учебные корпуса среди леса"
+    },
+    {
+      "file": "photos/metu/3.jpg",
+      "author": "METU",
+      "license": "© METU; фото с официального сайта",
+      "source_url": "https://www.metu.edu.tr/",
+      "caption": "Студенческие общежития кампуса (подписаны названия корпусов)"
     }
   ],
   "fields": [
