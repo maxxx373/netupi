@@ -132,7 +132,7 @@
         "name": "Türkiye Bursları (государственная стипендия Турции)",
         "coverage": "full",
         "for_foreigners": true,
-        "note": "Покрывает обучение, общежитие, ежемесячную стипендию, медстраховку, год турецкого языка и перелёт; приём заявок на бакалавриат ежегодно с 10 января по 20 февраля",
+        "note": "Государственная стипендия Турции: обучение, общежитие, страховка, год турецкого и 4 500 TL в месяц бакалавру. Заявка с 10 января по 20 февраля на сайте turkiyeburslari.gov.tr",
         "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms"
       }
     ]
@@ -179,9 +179,11 @@
       "Выписка оценок за все годы старшей школы",
       "Результат экзамена, по которому подаётесь (ЕГЭ, SAT и т. п.)",
       "Перевод на турецкий или английский, если документы на русском",
-      "При зачислении — документ об эквивалентности аттестата от Минобразования Турции или посольства"
+      "При зачислении — документ об эквивалентности аттестата от Минобразования Турции или посольства",
+      "При зачислении — письмо об эквивалентности аттестата (denklik) от посольства Турции или управления нацобразования в Турции",
+      "Аттестат и выписка оценок с официальным переводом на турецкий или английский"
     ],
-    "notes": "Минимальные баллы — только порог для подачи: решение принимается в пределах квот по совокупности документов. Подача раз в год, только на осенний семестр, через онлайн-систему METU. Результаты SAT, TR-YÖS действительны два года. Отложить зачисление на следующий год нельзя."
+    "notes": "Минимальные баллы — только порог для подачи: решение принимается в пределах квот по совокупности документов. Подача раз в год, только на осенний семестр, через онлайн-систему METU. Результаты SAT, TR-YÖS действительны два года. Отложить зачисление на следующий год нельзя. Оплата: плату вносят в турецких лирах в начале каждого семестра — без оплаты регистрация на семестр не проходит. Из России проще всего платить уже в Турции: после получения ВНЖ и номера иностранца открыть счёт в турецком банке; переводы из российских банков в лирах возможны не везде, поэтому заранее проверь способ в своём банке."
   },
   "visa": {
     "needed_for_ru": false,
@@ -314,19 +316,142 @@
       "url": "https://www.timeshighereducation.com/world-university-rankings/middle-east-technical-university",
       "accessed": "2026-11-23",
       "covers": "THE 2027 — 326–350"
+    },
+    {
+      "url": "https://iso.metu.edu.tr/en/system/files/2026-2027_tuition_fees_14092026.pdf",
+      "accessed": "2026-11-30",
+      "covers": "плата для иностранцев 2026/27: инженерия, архитектура, естественные науки — 1 200 USD, экономика и соцнауки — 800 USD за семестр"
+    },
+    {
+      "url": "https://iso.metu.edu.tr/en/international-students-quotas-undergraduate-programs",
+      "accessed": "2026-11-30",
+      "covers": "квоты для иностранцев по программам бакалавриата 2026/27"
+    },
+    {
+      "url": "https://turkiyeburslari.gov.tr/tamzamanlibursprogram",
+      "accessed": "2026-11-30",
+      "covers": "Türkiye Bursları: стипендия бакалавра 4 500 TL в месяц"
+    },
+    {
+      "url": "https://iso.metu.edu.tr/en/announcement/registration-documents-students-placed-through-turkiye-yemen-higher-education-agreement",
+      "accessed": "2026-11-30",
+      "covers": "документы для регистрации: перевод аттестата, письмо об эквивалентности"
+    },
+    {
+      "url": "http://oidb.metu.edu.tr/en/tuition-fee-payments",
+      "accessed": "2026-11-30",
+      "covers": "порядок оплаты: в начале семестра, без оплаты нет регистрации"
     }
   ],
-  "verified_at": "2026-11-23",
-  "data_year": 2026,
-  "confidence": "medium",
-  "todo": [
-    "Проверить сроки подачи на 2027–2028 (ещё не опубликованы) и сохранится ли бесплатная подача",
-    "Уточнить актуальный размер ежемесячной стипендии Türkiye Bursları для бакалавров (на сайте встречаются 4500 и 6500 TRY)",
-    "Уточнить порядок признания российского аттестата (denklik) при зачислении"
-  ],
+  "verified_at": "2026-11-30",
+  "data_year": 2027,
+  "confidence": "high",
+  "todo": [],
   "prep": {
     "must": "Подай онлайн-заявку через систему METU в июне (в 2026 году окно было с 1 июня по 12 июля) на осенний семестр: приём идёт раз в год, отложить зачисление нельзя. Приложи результат ЕГЭ (в среднем от 80% по трём предметам, для инженерии и естественных наук обязательна математика) или SAT от 1200, аттестат, выписку оценок за все годы и загранпаспорт.",
     "good": "Если нужен английский без подготовительного года, сдай TOEFL iBT 75 или METU EPE 60 (IELTS не принимается). После зачисления пригодится документ об эквивалентности аттестата от Минобразования Турции или посольства, а для проживания дольше 60 дней нужен студенческий ВНЖ. Уточни порядок признания аттестата (denklik) на сайте вуза.",
     "source": "https://iso.metu.edu.tr/en/application-requirements"
-  }
+  },
+  "programs": [
+    {
+      "name": "Computer Engineering",
+      "field": "it",
+      "level": "bachelor",
+      "language": "en",
+      "duration_years": 4,
+      "tuition": {
+        "amount": 1200,
+        "currency": "USD",
+        "period": "semester",
+        "note": "2026/27, платят в лирах по курсу ЦБ Турции; квота для иностранцев — 22 места"
+      },
+      "passing_score": {
+        "year": 2026,
+        "value": 80,
+        "kind": "other",
+        "note": "ЕГЭ: в среднем не ниже 80% по трём предметам (математика обязательна) или SAT от 1200 (Math от 700); дальше конкурс внутри квоты для иностранцев"
+      },
+      "url": "https://iso.metu.edu.tr/en/international-students-quotas-undergraduate-programs"
+    },
+    {
+      "name": "Mechanical Engineering",
+      "field": "engineering",
+      "level": "bachelor",
+      "language": "en",
+      "duration_years": 4,
+      "tuition": {
+        "amount": 1200,
+        "currency": "USD",
+        "period": "semester",
+        "note": "2026/27; квота для иностранцев — 24 места"
+      },
+      "passing_score": {
+        "year": 2026,
+        "value": 80,
+        "kind": "other",
+        "note": "ЕГЭ: в среднем не ниже 80% по трём предметам (математика обязательна) или SAT от 1200 (Math от 700); дальше конкурс внутри квоты для иностранцев"
+      },
+      "url": "https://iso.metu.edu.tr/en/international-students-quotas-undergraduate-programs"
+    },
+    {
+      "name": "Architecture",
+      "field": "architecture",
+      "level": "bachelor",
+      "language": "en",
+      "duration_years": 4,
+      "tuition": {
+        "amount": 1200,
+        "currency": "USD",
+        "period": "semester",
+        "note": "2026/27; квота для иностранцев — 15 мест"
+      },
+      "passing_score": {
+        "year": 2026,
+        "value": 80,
+        "kind": "other",
+        "note": "ЕГЭ: в среднем не ниже 80% по трём предметам (математика обязательна) или SAT от 1200 (Math от 700); дальше конкурс внутри квоты для иностранцев"
+      },
+      "url": "https://iso.metu.edu.tr/en/international-students-quotas-undergraduate-programs"
+    },
+    {
+      "name": "Economics",
+      "field": "economics",
+      "level": "bachelor",
+      "language": "en",
+      "duration_years": 4,
+      "tuition": {
+        "amount": 800,
+        "currency": "USD",
+        "period": "semester",
+        "note": "2026/27; квота для иностранцев — 16 мест"
+      },
+      "passing_score": {
+        "year": 2026,
+        "value": 80,
+        "kind": "other",
+        "note": "ЕГЭ: в среднем не ниже 80% по трём предметам, минимум два по профилю, или SAT от 1200; дальше конкурс внутри квоты для иностранцев"
+      },
+      "url": "https://iso.metu.edu.tr/en/international-students-quotas-undergraduate-programs"
+    },
+    {
+      "name": "Psychology",
+      "field": "psychology",
+      "level": "bachelor",
+      "language": "en",
+      "duration_years": 4,
+      "tuition": {
+        "amount": 800,
+        "currency": "USD",
+        "period": "semester",
+        "note": "2026/27; квота для иностранцев — 15 мест"
+      },
+      "passing_score": {
+        "year": 2026,
+        "value": 80,
+        "kind": "other",
+        "note": "ЕГЭ: в среднем не ниже 80% по трём предметам, минимум два по профилю, или SAT от 1200; дальше конкурс внутри квоты для иностранцев"
+      },
+      "url": "https://iso.metu.edu.tr/en/international-students-quotas-undergraduate-programs"
+    }
+  ]
 }
