@@ -25,11 +25,11 @@
   ],
   "photos": [
     {
-      "file": "photos/metu/1.jpg",
-      "author": "SALT Research, Altuğ–Behruz Çinici Archive (SALTOnline)",
-      "license": "No known copyright restrictions",
-      "source_url": "https://commons.wikimedia.org/wiki/File:METU,_Rectorate_Building_(14849783445).jpg",
-      "caption": "Здание ректората METU, архивное фото 1960–70-х годов"
+      "file": "photos/metu/4.jpg",
+      "author": "автор на странице файла",
+      "license": "PD-USER-EN; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MiddleEastTechnicalUniversityTreeOfScience800x512.jpg",
+      "caption": "Главный вход в кампус и монумент «Дерево науки»"
     },
     {
       "file": "photos/metu/2.jpg",
@@ -44,6 +44,27 @@
       "license": "© METU; фото с официального сайта",
       "source_url": "https://www.metu.edu.tr/",
       "caption": "Студенческие общежития кампуса (подписаны названия корпусов)"
+    },
+    {
+      "file": "photos/metu/5.jpg",
+      "author": "автор на странице файла",
+      "license": "PD-USER-EN; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MiddleEastTechnicalUniversityCampus800x470.jpg",
+      "caption": "Зелёный кампус университета в Анкаре"
+    },
+    {
+      "file": "photos/metu/6.jpg",
+      "author": "автор на странице файла",
+      "license": "PD-USER-EN; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MiddleEastTechnicalUniversityCampus3804x440.jpg",
+      "caption": "Стадион и спортивные площадки кампуса"
+    },
+    {
+      "file": "photos/metu/1.jpg",
+      "author": "SALT Research, Altuğ–Behruz Çinici Archive (SALTOnline)",
+      "license": "No known copyright restrictions",
+      "source_url": "https://commons.wikimedia.org/wiki/File:METU,_Rectorate_Building_(14849783445).jpg",
+      "caption": "Здание ректората METU, архивное фото 1960–70-х годов"
     }
   ],
   "fields": [

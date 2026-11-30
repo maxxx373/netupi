@@ -44,6 +44,48 @@
       "license": "© TUM; фото с официального сайта",
       "source_url": "https://www.tum.de/en/",
       "caption": "Научная лаборатория"
+    },
+    {
+      "file": "photos/tum/4.jpg",
+      "author": "Rufus46",
+      "license": "GFDL; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Technische_Universitaet_Muenchen-1.jpg",
+      "caption": "Башня главного здания TUM в центре Мюнхена"
+    },
+    {
+      "file": "photos/tum/5.jpg",
+      "author": "Maximilian Dörrbecker (Chumwa)",
+      "license": "CC-BY-SA-2.5; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_TU_M%C3%BCnchen_%28Luftbild%29.jpg",
+      "caption": "Главный кампус в центре Мюнхена с высоты"
+    },
+    {
+      "file": "photos/tum/6.jpg",
+      "author": "Graf-flugplatz",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:110716031-TUM.JPG",
+      "caption": "Научный кампус Гархинг с высоты"
+    },
+    {
+      "file": "photos/tum/7.jpg",
+      "author": "TobiasK",
+      "license": "свободная лицензия; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MI-Geb%C3%A4ude_der_TU_M%C3%BCnchen_Magistrale2.JPG",
+      "caption": "Корпус математики и информатики в Гархинге с горками между этажами"
+    },
+    {
+      "file": "photos/tum/8.jpg",
+      "author": "Fkjs",
+      "license": "CC-BY-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Campus_Garching.jpg",
+      "caption": "Кампус Гархинг"
+    },
+    {
+      "file": "photos/tum/9.jpg",
+      "author": "автор на странице файла",
+      "license": "CC-ZERO; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Forschungsreaktor_Garching%2C_20.jpeg",
+      "caption": "Исследовательский реактор FRM в Гархинге («Атомное яйцо»)"
     }
   ],
   "fields": [
