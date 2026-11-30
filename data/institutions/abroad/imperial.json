@@ -290,6 +290,55 @@
       "license": "CC BY 2.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Queen%27s_Tower%2C_Imperial_College_London.jpg",
       "caption": "Башня Королевы (Queen's Tower) на кампусе в Южном Кенсингтоне"
+    },
+    {
+      "file": "photos/imperial/2.jpg",
+      "author": "Imperial College London",
+      "license": "© Imperial College London; фото с официального сайта",
+      "source_url": "https://www.imperial.ac.uk/",
+      "caption": "Лужайка Queen's Lawn в кампусе Южный Кенсингтон"
+    },
+    {
+      "file": "photos/imperial/3.jpg",
+      "author": "Imperial College London",
+      "license": "© Imperial College London; фото с официального сайта",
+      "source_url": "https://www.imperial.ac.uk/",
+      "caption": "Кампус White City"
+    },
+    {
+      "file": "photos/imperial/4.jpg",
+      "author": "Imperial College London",
+      "license": "© Imperial College London; фото с официального сайта",
+      "source_url": "https://www.imperial.ac.uk/students/accommodation/",
+      "caption": "Студенческое общежитие (hall of residence)"
+    },
+    {
+      "file": "photos/imperial/5.jpg",
+      "author": "Imperial College London",
+      "license": "© Imperial College London; фото с официального сайта",
+      "source_url": "https://www.imperial.ac.uk/students/accommodation/",
+      "caption": "Комната в общежитии"
+    },
+    {
+      "file": "photos/imperial/6.jpg",
+      "author": "Imperial College London",
+      "license": "© Imperial College London; фото с официального сайта",
+      "source_url": "https://www.imperial.ac.uk/students/accommodation/",
+      "caption": "Общая гостиная в общежитии"
+    },
+    {
+      "file": "photos/imperial/7.jpg",
+      "author": "Imperial College London",
+      "license": "© Imperial College London; фото с официального сайта",
+      "source_url": "https://www.imperial.ac.uk/",
+      "caption": "Исследовательская лаборатория"
+    },
+    {
+      "file": "photos/imperial/8.jpg",
+      "author": "Imperial College London",
+      "license": "© Imperial College London; фото с официального сайта",
+      "source_url": "https://www.imperial.ac.uk/",
+      "caption": "Лекция"
     }
   ],
   "prep": {

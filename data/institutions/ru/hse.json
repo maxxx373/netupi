@@ -31,6 +31,41 @@
       "license": "CC BY 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:HSE_new_building_(2015-01-22)_01.jpg",
       "caption": "Одно из зданий НИУ ВШЭ в Москве (2015)"
+    },
+    {
+      "file": "photos/hse/2.jpg",
+      "author": "НИУ ВШЭ",
+      "license": "© НИУ ВШЭ; фото с официального сайта",
+      "source_url": "https://www.hse.ru/",
+      "caption": "Крытый атриум учебного комплекса на Покровском бульваре"
+    },
+    {
+      "file": "photos/hse/3.jpg",
+      "author": "НИУ ВШЭ",
+      "license": "© НИУ ВШЭ; фото с официального сайта",
+      "source_url": "https://www.hse.ru/",
+      "caption": "Одно из исторических зданий ВШЭ в Москве"
+    },
+    {
+      "file": "photos/hse/4.jpg",
+      "author": "НИУ ВШЭ",
+      "license": "© НИУ ВШЭ; фото с официального сайта",
+      "source_url": "https://www.hse.ru/",
+      "caption": "Студенты в атриуме учебного корпуса"
+    },
+    {
+      "file": "photos/hse/5.jpg",
+      "author": "НИУ ВШЭ",
+      "license": "© НИУ ВШЭ; фото с официального сайта",
+      "source_url": "https://www.hse.ru/",
+      "caption": "В коридорах университета"
+    },
+    {
+      "file": "photos/hse/6.jpg",
+      "author": "НИУ ВШЭ",
+      "license": "© НИУ ВШЭ; фото с официального сайта",
+      "source_url": "https://www.hse.ru/",
+      "caption": "Студентка в библиотеке ВШЭ"
     }
   ],
   "fields": [

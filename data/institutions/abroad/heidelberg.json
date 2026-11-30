@@ -30,6 +30,41 @@
       "license": "CC BY-SA 3.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Neue_Universit%C3%A4t_Heidelberg.JPG",
       "caption": "Новый университет (Neue Universität) на Университетской площади Гейдельберга"
+    },
+    {
+      "file": "photos/heidelberg/2.jpg",
+      "author": "Universität Heidelberg",
+      "license": "© Universität Heidelberg; фото с официального сайта",
+      "source_url": "https://www.uni-heidelberg.de/",
+      "caption": "Старый университет на Университетской площади"
+    },
+    {
+      "file": "photos/heidelberg/3.jpg",
+      "author": "Universität Heidelberg",
+      "license": "© Universität Heidelberg; фото с официального сайта",
+      "source_url": "https://www.uni-heidelberg.de/",
+      "caption": "Естественнонаучный кампус Нойенхаймер-Фельд с высоты"
+    },
+    {
+      "file": "photos/heidelberg/4.jpg",
+      "author": "Universität Heidelberg",
+      "license": "© Universität Heidelberg; фото с официального сайта",
+      "source_url": "https://www.uni-heidelberg.de/",
+      "caption": "Старая аула — парадный зал университета"
+    },
+    {
+      "file": "photos/heidelberg/5.jpg",
+      "author": "Universität Heidelberg",
+      "license": "© Universität Heidelberg; фото с официального сайта",
+      "source_url": "https://www.uni-heidelberg.de/",
+      "caption": "Студенты в читальном зале"
+    },
+    {
+      "file": "photos/heidelberg/6.jpg",
+      "author": "Universität Heidelberg",
+      "license": "© Universität Heidelberg; фото с официального сайта",
+      "source_url": "https://www.uni-heidelberg.de/",
+      "caption": "Старый мост и исторический Гейдельберг"
     }
   ],
   "fields": [
