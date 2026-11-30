@@ -214,25 +214,11 @@
   },
   "photos": [
     {
-      "file": "https://www.dgcs.unam.mx/boletin/bdboletin/multimedia/WAV190802/540%2812%29.jpg",
-      "author": "DGCS UNAM",
-      "license": "© правообладателю; открытая лицензия не заявлена, источник указан",
-      "source_url": "https://www.dgcs.unam.mx/boletin/bdboletin/2019_542.html",
-      "caption": "Студенты у мозаичного фасада Центральной библиотеки"
-    },
-    {
-      "file": "https://www.unaminternacional.unam.mx/archivos/img/interiores/blog/licenciatura.jpg",
-      "author": "University / official page",
-      "license": "© правообладателю; открытая лицензия не заявлена, источник указан",
-      "source_url": "https://www.unaminternacional.unam.mx/en/blog/la-movilidad",
-      "caption": "Студенты на эспланаде перед Центральной библиотекой"
-    },
-    {
-      "file": "https://www.dgcs.unam.mx/boletin/bdboletin/multimedia/WAV210319/301%2813%29a.jpg",
-      "author": "DGCS UNAM",
-      "license": "© правообладателю; открытая лицензия не заявлена, источник указан",
-      "source_url": "https://www.dgcs.unam.mx/boletin/bdboletin/2021_301.html",
-      "caption": "Читальный зал Центральной библиотеки UNAM"
+      "file": "photos/unam/3.jpg",
+      "author": "Adrián Cerón",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rector%C3%ADa.JPG",
+      "caption": "Башня ректората в Университетском городке (Ciudad Universitaria)"
     },
     {
       "file": "photos/unam/1.jpg",
@@ -247,6 +233,41 @@
       "license": "© правообладателю; открытая лицензия не заявлена, источник указан",
       "source_url": "https://elpais.com/mexico/2025-05-19/entre-puestos-callejeros-comedores-y-tuppers-asi-comen-los-universitarios-de-la-unam.html",
       "caption": "Студенческая жизнь и открытые пространства Ciudad Universitaria"
+    },
+    {
+      "file": "photos/unam/4.jpg",
+      "author": "Flickr photographer  sancho_panza / Abel Pardo López",
+      "license": "CC-BY-2.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:UNAM_library.jpg",
+      "caption": "Центральная библиотека с мозаикой Хуана О’Гормана"
+    },
+    {
+      "file": "photos/unam/5.jpg",
+      "author": "Menazk",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vista_a_la_Universidad_Nacional_Aut%C3%B3noma_de_M%C3%A9xico.jpg",
+      "caption": "Вид на Университетский городок"
+    },
+    {
+      "file": "photos/unam/6.jpg",
+      "author": "Pequeño mar",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Facultad_de_Arquitectura%2C_UNAM.jpg",
+      "caption": "Факультет архитектуры"
+    },
+    {
+      "file": "photos/unam/7.jpg",
+      "author": "Daniel Case",
+      "license": "GFDL; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Medical_school_building%2C_UNAM_campus%2C_Mexico_City.jpg",
+      "caption": "Медицинский факультет"
+    },
+    {
+      "file": "photos/unam/8.jpg",
+      "author": "автор на странице файла",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Estadio_Ol%C3%ADmpico_Universitario_-_aerial_view.jpg",
+      "caption": "Олимпийский стадион университета с высоты"
     }
   ],
   "data_year": 2027,

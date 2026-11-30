@@ -199,11 +199,11 @@
   },
   "photos": [
     {
-      "file": "https://www.qu.edu.qa/sites/default/files/styles/banner_1247x1080/public/2026-09/Homepage%20Banner%203_0.jpg?h=acb35713&itok=FqzeINLR",
-      "author": "University / official page",
-      "license": "© правообладателю; открытая лицензия не заявлена, указан источник",
-      "source_url": "https://www.qu.edu.qa/en-us/about/Pages/campus-life.aspx",
-      "caption": "Главный университетский кампус"
+      "file": "photos/qatar/2.jpg",
+      "author": "Hamran",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:QatarUniversityEastView.jpg",
+      "caption": "Главный кампус Катарского университета, вид с востока"
     },
     {
       "file": "photos/qatar/1.jpg",
@@ -213,25 +213,32 @@
       "caption": "Студенты идут по открытому двору кампуса"
     },
     {
-      "file": "https://www.qu.edu.qa/sites/default/files/2026-08/01-Laboratory%20Animal%20Research%20Center%20at%20QU%20Pioneering%20Drug%20Design%20and%20Diagnostics.jpg",
-      "author": "University / official page",
-      "license": "© правообладателю; открытая лицензия не заявлена, указан источник",
-      "source_url": "https://www.qu.edu.qa/en-us/about/Pages/campus-life.aspx",
-      "caption": "Исследовательская лабораторная инфраструктура"
+      "file": "photos/qatar/3.jpg",
+      "author": "Mshulmanqu",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Qatar_university_CAS.jpg",
+      "caption": "Колледж искусств и наук"
     },
     {
-      "file": "https://www.qu.edu.qa/sites/default/files/2026-08/00-qu-sport-building.jpg",
-      "author": "University / official page",
-      "license": "© правообладателю; открытая лицензия не заявлена, указан источник",
-      "source_url": "https://www.qu.edu.qa/en-us/about/Pages/campus-life.aspx",
-      "caption": "Спортивный центр и инфраструктура кампуса"
+      "file": "photos/qatar/4.jpg",
+      "author": "Mshulmanqu",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Qatar_University_CBE.jpg",
+      "caption": "Колледж бизнеса и экономики"
     },
     {
-      "file": "https://www.qu.edu.qa/sites/default/files/styles/538x498/public/2026-09/programs%20photo%20AR.jpg?h=ac201757&itok=q4l2Fi0r",
-      "author": "University / official page",
-      "license": "© правообладателю; открытая лицензия не заявлена, указан источник",
-      "source_url": "https://www.qu.edu.qa/en-us/about/Pages/campus-life.aspx",
-      "caption": "Иллюстрация учебных программ и инфраструктуры QU"
+      "file": "photos/qatar/5.jpg",
+      "author": "Mshulmanqu",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Qatar_University_CENG.jpg",
+      "caption": "Инженерный колледж"
+    },
+    {
+      "file": "photos/qatar/6.jpg",
+      "author": "Mshulmanqu",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Qatar_University_CLA.jpg",
+      "caption": "Юридический колледж"
     }
   ],
   "data_year": 2027,
