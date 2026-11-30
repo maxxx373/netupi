@@ -284,18 +284,39 @@
   ],
   "photos": [
     {
-      "file": "https://admissions.yale.edu/sites/default/files/styles/admissions_blog_blog_page_760x__/public/bulldogs-blogs/td.jpg?itok=zKQll2xo",
-      "author": "Университет / издатель страницы",
-      "license": "© владельца изображения; фото используется с указанием источника, лицензия не открытая",
-      "source_url": "https://admissions.yale.edu/bulldogs-blogs/bernice/2022/03/31/residential-colleges-yale-debunked",
-      "caption": "Двор жилого колледжа и студенты"
+      "file": "photos/yale/4.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.yale.edu/",
+      "caption": "Сквер у Sterling Memorial Library — сердце кампуса"
     },
     {
-      "file": "https://admissions.yale.edu/sites/default/files/styles/admissions_blog_blog_page_760x__/public/bulldogs-blogs/blogcover_0.jpg?itok=B4IOJ10T",
-      "author": "Университет / издатель страницы",
-      "license": "© владельца изображения; фото используется с указанием источника, лицензия не открытая",
-      "source_url": "https://admissions.yale.edu/bulldogs-blogs/max/2017/02/26/living-history-sterling-memorial-library",
-      "caption": "Интерьер Sterling Memorial Library"
+      "file": "photos/yale/5.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.yale.edu/",
+      "caption": "Harkness Tower и корпуса жилых колледжей"
+    },
+    {
+      "file": "photos/yale/6.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.yale.edu/",
+      "caption": "Готическая арка и башня Harkness вечером"
+    },
+    {
+      "file": "photos/yale/7.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.yale.edu/",
+      "caption": "Woolsey Hall — главный концертный зал университета"
+    },
+    {
+      "file": "photos/yale/8.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.yale.edu/",
+      "caption": "Читальный зал библиотеки"
     },
     {
       "file": "photos/yale/1.jpg",

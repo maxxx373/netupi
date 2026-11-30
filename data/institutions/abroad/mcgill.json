@@ -379,6 +379,27 @@
   ],
   "photos": [
     {
+      "file": "photos/mcgill/6.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.mcgill.ca/",
+      "caption": "Кампус McGill в центре Монреаля сверху: исторические корпуса у горы Мон-Руаяль"
+    },
+    {
+      "file": "photos/mcgill/7.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.mcgill.ca/",
+      "caption": "Главная аллея кампуса и корпус Arts Building"
+    },
+    {
+      "file": "photos/mcgill/8.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.mcgill.ca/",
+      "caption": "Вид на Монреаль с кампуса"
+    },
+    {
       "file": "photos/mcgill/1.jpg",
       "author": "Университет / издатель страницы",
       "license": "© владельца изображения; фото используется с указанием источника, лицензия не открытая",

@@ -186,10 +186,39 @@
   },
   "photos": [
     {
-      "file": "photos/tudelft/2.jpg",
-      "license": "© TU Delft; фотография с официального сайта, права на повторное использование не заявлены",
+      "file": "photos/tudelft/5.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
       "source_url": "https://www.tudelft.nl/en/",
-      "caption": "Интерьер библиотеки TU Delft"
+      "caption": "Библиотека TU Delft с конусом на зелёной крыше — символ кампуса"
+    },
+    {
+      "file": "photos/tudelft/6.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.tudelft.nl/en/",
+      "caption": "Кампус TU Delft сверху"
+    },
+    {
+      "file": "photos/tudelft/7.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.tudelft.nl/en/",
+      "caption": "Аллея кампуса вдоль учебных корпусов"
+    },
+    {
+      "file": "photos/tudelft/8.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.tudelft.nl/en/",
+      "caption": "Читальный зал библиотеки"
+    },
+    {
+      "file": "photos/tudelft/9.jpg",
+      "author": "официальный сайт",
+      "license": "© правообладателю; фото с официального сайта",
+      "source_url": "https://www.tudelft.nl/en/",
+      "caption": "Студенты собирают проект в лаборатории"
     },
     {
       "file": "photos/tudelft/4.jpg",
