@@ -345,6 +345,41 @@
       "license": "© UBC; фото с официального сайта, права на повторное использование не заявлены",
       "source_url": "https://you.ubc.ca/ubc-life/vancouver/",
       "caption": "Инженерная лаборатория"
+    },
+    {
+      "file": "photos/ubc/5.jpg",
+      "author": "CjayD",
+      "license": "CC-BY-2.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Irving_K._Barber_Library.jpg",
+      "caption": "Библиотека Irving K. Barber"
+    },
+    {
+      "file": "photos/ubc/6.jpg",
+      "author": "Dllu",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:New_Student_Union_Building_of_the_University_of_British_Columbia.jpg",
+      "caption": "Новое здание студенческого союза (The Nest)"
+    },
+    {
+      "file": "photos/ubc/7.jpg",
+      "author": "Poor Yorick at en.wikipedia",
+      "license": "CC-BY-SA-2.5; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gage_residence.jpg",
+      "caption": "Общежитие Gage Residence"
+    },
+    {
+      "file": "photos/ubc/8.jpg",
+      "author": "Dllu",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Orchard_Commons_at_the_University_of_British_Columbia_2016.jpg",
+      "caption": "Жилой комплекс Orchard Commons для первокурсников"
+    },
+    {
+      "file": "photos/ubc/9.jpg",
+      "author": "keepitsurreal",
+      "license": "CC-BY-SA-2.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rosegarden_ubc.jpg",
+      "caption": "Розарий кампуса с видом на океан"
     }
   ],
   "data_year": 2027,

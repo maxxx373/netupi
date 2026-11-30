@@ -274,6 +274,13 @@
   ],
   "photos": [
     {
+      "file": "photos/ucl/6.jpg",
+      "author": "Diliff",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wilkins_Building_1%2C_UCL%2C_London_-_Diliff.jpg",
+      "caption": "Здание Уилкинса с портиком — главный корпус UCL"
+    },
+    {
       "file": "photos/ucl/4.jpg",
       "author": "Shadowssettle",
       "license": "CC BY-SA 4.0",
@@ -300,6 +307,27 @@
       "license": "CC BY-SA 2.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:University_College_London_student_residence_-_geograph.org.uk_-_1166329.jpg",
       "caption": "Один из жилых корпусов студенческой резиденции UCL"
+    },
+    {
+      "file": "photos/ucl/7.jpg",
+      "author": "Gnesener1900",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flaxman_Gallery%2C_UCL.JPG",
+      "caption": "Галерея Флаксмана под куполом здания Уилкинса"
+    },
+    {
+      "file": "photos/ucl/8.jpg",
+      "author": "Steve Cadman",
+      "license": "CC-BY-SA-2.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Donaldson_Reading_Room%2C_UCL.jpg",
+      "caption": "Читальный зал Donaldson"
+    },
+    {
+      "file": "photos/ucl/9.jpg",
+      "author": "Octavosaurus",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_UCL_East_from_the_Queen_Elizabeth_Olympic_Park.jpg",
+      "caption": "Новый кампус UCL East в Олимпийском парке"
     }
   ],
   "prep": {
