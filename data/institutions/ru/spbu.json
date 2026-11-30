@@ -63,6 +63,27 @@
       "license": "фото из профиля вуза на Учёба.ру",
       "source_url": "https://www.ucheba.ru/uz/10564",
       "caption": "Студенческая гребная команда"
+    },
+    {
+      "file": "photos/spbu/7.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Студенческий городок СПбГУ в Петергофе"
+    },
+    {
+      "file": "photos/spbu/8.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Комната в общежитии СПбГУ"
+    },
+    {
+      "file": "photos/spbu/9.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Холл общежития"
     }
   ],
   "fields": [
