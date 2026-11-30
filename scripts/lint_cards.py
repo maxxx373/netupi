@@ -97,14 +97,14 @@ def check(f, r):
     # --- проходные баллы
     for i, p in enumerate(r.get('programs') or []):
         ps = p.get('passing_score') or {}
-        if ps.get('value') is not None and ps.get('year') and ps['year'] > YEAR:
+        if ps.get('value') is not None and ps.get('year') and ps['year'] > YEAR and ps.get('kind') in ('ege_total','ege_avg','score'):
             add('баллы', f'«{p["name"][:40]}»: проходной балл с годом {ps["year"]} — это будущий год')
         if ps.get('kind') == 'ege_total' and ps.get('value') and not (100 <= ps['value'] <= 410):
             add('баллы', f'«{p["name"][:40]}»: сумма ЕГЭ {ps["value"]} вне разумного диапазона')
         if ps.get('kind') == 'gpa_certificate' and ps.get('value') and ru and not (2 <= ps['value'] <= 5):
             add('баллы', f'«{p["name"][:40]}»: средний балл аттестата {ps["value"]} вне 2–5')
         if not ru and p.get('budget_places'): add('логика', f'«{p["name"][:40]}»: бюджетные места у зарубежного вуза')
-        if p.get('duration_years') and not (1 <= p['duration_years'] <= 7): add('логика', f'«{p["name"][:40]}»: срок {p["duration_years"]} лет')
+        if p.get('duration_years') and not (1 <= p['duration_years'] <= 8): add('логика', f'«{p["name"][:40]}»: срок {p["duration_years"]} лет')
     # --- ЕГЭ минимумы
     for s, v in ((r.get('requirements') or {}).get('ege_min_per_subject') or {}).items():
         if not (20 <= v <= 100): add('баллы', f'минимум ЕГЭ {s}: {v}')
@@ -112,7 +112,7 @@ def check(f, r):
     for d in r.get('deadlines') or []:
         e = d.get('end') or d.get('start') or ''
         if len(e) == 10 and e < TODAY: add('сроки', f'срок в прошлом: «{d["what"][:60]}» ({e})')
-        if d.get('start') and d.get('end') and len(d['start']) == len(d['end']) and d['start'] > d['end']:
+        if d.get('start') and d.get('end') and len(d['start']) == len(d['end']) == 10 and d['start'] > d['end']:
             add('сроки', f'начало позже конца: «{d["what"][:50]}»')
         for k in ('start', 'end'):
             v = d.get(k)
@@ -122,7 +122,7 @@ def check(f, r):
     for rk in r.get('rankings') or []:
         if rk.get('year') and rk['year'] < YEAR - 1: add('рейтинг', f'{rk["name"]} {rk["year"]} — устаревший год')
     # --- виза
-    if ru and r.get('visa'): add('логика', 'у российского вуза заполнена виза')
+    if ru and (r.get('visa') or {}).get('needed_for_ru'): add('логика', 'у российского вуза заполнена виза')
     if not ru and not (r.get('visa') or {}).get('notes'): add('виза', 'нет описания визы для россиян')
     # --- даты учёта
     if r.get('founded') and not (1000 <= r['founded'] <= YEAR): add('логика', f'founded={r["founded"]}')

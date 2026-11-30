@@ -14,7 +14,6 @@
   "city": "Москва",
   "website": "https://mephi.ru/",
   "admissions_url": "https://admission.mephi.ru/",
-  "about": "Национальный исследовательский университет с программами по физике, ядерным технологиям, энергетике, математике, ИТ и информационной безопасности.",
   "areas": [
     "physics",
     "science",
@@ -36,7 +35,7 @@
     {
       "url": "https://admission.mephi.ru/",
       "accessed": "2026-11-23",
-      "covers": "about, areas (каталог прототипа)"
+      "covers": "areas"
     },
     {
       "url": "https://admission.mephi.ru/admission/baccalaureate-and-specialty/exams/previous-years",
