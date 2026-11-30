@@ -98,13 +98,17 @@
       "url": "https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html",
       "accessed": "2026-11-26",
       "covers": "визы для граждан РФ: Астана и Варшава"
+    },
+    {
+      "url": "https://www.topuniversities.com/node/294569",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место 49"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
   "todo": [
-    "Точный срок подачи UC Application для осени 2027",
-    "Место в QS 2027"
+    "Точный срок подачи UC Application для осени 2027"
   ],
   "summary": "Государственный исследовательский университет в Westwood, Лос-Анджелес. На большом кампусе есть библиотеки, лаборатории, резиденции и программы от инженерии и наук до кино, искусства и психологии.",
   "data_year": 2027,
@@ -356,5 +360,12 @@
     "campus",
     "student_life",
     "intl_environment"
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "49"
+    }
   ]
 }

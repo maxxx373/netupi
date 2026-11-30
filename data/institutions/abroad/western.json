@@ -99,14 +99,18 @@
       "url": "https://visa.vfsglobal.com/rus/en/can/",
       "accessed": "2026-11-26",
       "covers": "биометрия в визовых центрах Канады в России"
+    },
+    {
+      "url": "https://news.westernu.ca/2026/06/western-qs-world-rankings/",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место 142"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
   "todo": [
     "Точные цены 2026/27 для иностранцев (сейчас ориентир)",
-    "Минимальные баллы английского",
-    "Место в QS 2027"
+    "Минимальные баллы английского"
   ],
   "summary": "Исследовательский университет в Лондоне (Онтарио) с красивым готическим кампусом, бизнес-школой Ivey и сильной медициной. Российский аттестат принимают напрямую — обычно у зачисленных средний балл не ниже канадского B (3.0). Подача через OUAC до 15 января 2027.",
   "data_year": 2027,
@@ -313,5 +317,12 @@
     "student_life",
     "strong_research",
     "employment"
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "142"
+    }
   ]
 }

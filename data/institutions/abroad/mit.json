@@ -93,13 +93,16 @@
       "url": "https://chemistry.mit.edu/chemistry-news/qs-ranks-mit-the-worlds-no-1-university-for-2026-27/",
       "accessed": "2026-11-26",
       "covers": "QS 2027: 1-е место (новость MIT)"
+    },
+    {
+      "url": "https://www.timeshighereducation.com/news/world-university-rankings-2027-results-announced",
+      "accessed": "2026-11-30",
+      "covers": "THE World University Rankings 2027: место 2"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
-  "todo": [
-    "Место в THE World University Rankings 2027"
-  ],
+  "todo": [],
   "summary": "Частный исследовательский университет в Кембридже (Массачусетс), сильнейший в инженерии, информатике и естественных науках. Для иностранцев нет отдельного конкурса: нужны SAT или ACT, две рекомендации учителей и эссе в анкете. На размер финансовой помощи статус иностранца не влияет.",
   "languages_of_instruction": [
     "en"
@@ -453,6 +456,11 @@
     }
   ],
   "rankings": [
+    {
+      "name": "THE World University Rankings",
+      "year": 2027,
+      "position": "2"
+    },
     {
       "name": "QS World University Rankings",
       "year": 2027,

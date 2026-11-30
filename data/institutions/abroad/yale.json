@@ -94,12 +94,21 @@
       "url": "https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html",
       "accessed": "2026-11-26",
       "covers": "визы для граждан РФ: Астана и Варшава"
+    },
+    {
+      "url": "https://magazine.qs.com/qs-insights-magazine-42/results",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место 16"
+    },
+    {
+      "url": "https://www.timeshighereducation.com/news/world-university-rankings-2027-results-announced",
+      "accessed": "2026-11-30",
+      "covers": "THE World University Rankings 2027: место =9"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
   "todo": [
-    "Рейтинги QS/THE 2027 с сайтов рейтингов",
     "Смета 2027/28 после публикации"
   ],
   "summary": "Частный исследовательский университет Лиги плюща в Нью-Хейвене, основан в 1701 году. Бакалавры живут в residential colleges — жилых колледжах со своими столовыми и библиотеками. Иностранцев рассматривают need-blind и покрывают 100% доказанной финансовой потребности, но SAT или ACT обязательны. Обучение в 2026/27 — $72 500 в год.",
@@ -338,6 +347,18 @@
       "license": "© владельца изображения; фото используется с указанием источника, лицензия не открытая",
       "source_url": "https://yalealumnimagazine.org/articles/4607-the-new-college-try",
       "caption": "Комната в новом residential college"
+    }
+  ],
+  "rankings": [
+    {
+      "name": "THE World University Rankings",
+      "year": 2027,
+      "position": "=9"
+    },
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "16"
     }
   ]
 }

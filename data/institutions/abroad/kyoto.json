@@ -113,12 +113,16 @@
       "url": "https://www.iup.kyoto-u.ac.jp/faq/application-documents/",
       "accessed": "2026-11-26",
       "covers": "документы, форма B"
+    },
+    {
+      "url": "https://www.kyoto-u.ac.jp/en/about/rankings/qs-en",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место 64"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
   "todo": [
-    "Место в QS/THE 2027",
     "Признаёт ли Киотский университет 11-летнее российское образование без дополнительного года (результат Eligibility Screening)",
     "Сроки Eligibility Screening для набора 2027"
   ],
@@ -338,5 +342,12 @@
     "intl_environment",
     "campus",
     "small_groups"
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "64"
+    }
   ]
 }

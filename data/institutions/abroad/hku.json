@@ -86,14 +86,18 @@
       "url": "https://www.amo.gov.hk/tc/about-us/online-articles/20260611/index.html",
       "accessed": "2026-11-26",
       "covers": "Источник фотографии карточки"
+    },
+    {
+      "url": "https://hku.hk/press/news_detail_29178.html",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место 11"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
   "todo": [
     "Требования HKU к российскому аттестату и английскому",
-    "Сроки подачи 2027",
-    "Место в QS 2027"
+    "Сроки подачи 2027"
   ],
   "summary": "Старейший и самый известный университет Гонконга, обучение на английском. Плата для иностранцев в 2027/28: 250 000 гонконгских долларов в год за гуманитарные, бизнес и право, 280 000 — за инженерию, науки и компьютерные специальности, 590 000 — за медицину. Общежитие — от 17 290 HKD в год.",
   "data_year": 2027,
@@ -340,5 +344,12 @@
     "intl_environment",
     "campus",
     "student_life"
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "11"
+    }
   ]
 }

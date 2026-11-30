@@ -83,13 +83,17 @@
       "url": "https://visa.vfsglobal.com/rus/en/can/",
       "accessed": "2026-11-26",
       "covers": "биометрия в визовых центрах Канады в России"
+    },
+    {
+      "url": "https://dailyhive.com/calgary/university-of-calgary-top-universities-2027",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место 249"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
   "todo": [
-    "Требования к российскому аттестату (средний балл, предметы) — страница по странам формируется скриптом",
-    "Место в QS 2027"
+    "Требования к российскому аттестату (средний балл, предметы) — страница по странам формируется скриптом"
   ],
   "summary": "Исследовательский университет в Калгари (Альберта): сильны инженерия, энергетика, бизнес, медицина и ИТ, много оплачиваемых стажировок и co-op. Для иностранцев обучение стоит около 30 800 канадских долларов в год (2026/27), английский — IELTS 6.5. Подача на осень — до 1 марта.",
   "intl_students_url": "https://www.ucalgary.ca/future-students/undergraduate/international",
@@ -321,5 +325,12 @@
     "campus",
     "intl_environment",
     "employment"
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "249"
+    }
   ]
 }

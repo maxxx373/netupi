@@ -327,6 +327,11 @@
   ],
   "rankings": [
     {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "=115"
+    },
+    {
       "name": "RAEX-100",
       "year": 2026,
       "position": "1"
@@ -373,6 +378,11 @@
       "url": "https://commons.wikimedia.org/wiki/File:Moscow_State_University_crop.jpg",
       "accessed": "2026-11-23",
       "covers": "фото"
+    },
+    {
+      "url": "https://www.topuniversities.com/universities/lomonosov-moscow-state-university",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место =115"
     }
   ],
   "verified_at": "2026-11-23",
@@ -381,7 +391,6 @@
   "todo": [
     "Найти цены на 2026/27 учебный год: на сайте приёмной комиссии опубликованы только цены 2025 года, и для многих программ там две цены без пояснения",
     "Узнать стоимость проживания в общежитии на официальном сайте",
-    "Добавить место в QS World University Rankings из официального источника",
     "Обновить проходные баллы по итогам кампании 2026, когда МГУ их опубликует"
   ],
   "areas": [

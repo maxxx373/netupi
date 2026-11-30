@@ -88,13 +88,17 @@
       "url": "https://nus.edu.sg/nuslibraries/sustainability",
       "accessed": "2026-11-25",
       "covers": "Фотография библиотеки"
+    },
+    {
+      "url": "https://www.thestandard.com.hk/news/article/335017/",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место 10"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
   "todo": [
-    "Требования NUS к российскому аттестату (SAT/ACT?)",
-    "Место в QS 2027"
+    "Требования NUS к российскому аттестату (SAT/ACT?)"
   ],
   "founded": 1905,
   "city_size": "mega",
@@ -333,5 +337,12 @@
     "campus",
     "internships",
     "employment"
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "10"
+    }
   ]
 }

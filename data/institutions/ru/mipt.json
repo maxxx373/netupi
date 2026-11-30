@@ -332,6 +332,11 @@
   ],
   "rankings": [
     {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "=504"
+    },
+    {
       "name": "RAEX-100",
       "year": 2026,
       "position": "3"
@@ -383,6 +388,11 @@
       "url": "https://mipt.ru/education/admission/",
       "accessed": "2026-11-23",
       "covers": "prep"
+    },
+    {
+      "url": "https://www.topuniversities.com/universities/moscow-institute-physics-technology-mipt-moscow-phystech",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место =504"
     }
   ],
   "verified_at": "2026-11-23",

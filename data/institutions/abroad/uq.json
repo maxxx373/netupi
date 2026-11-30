@@ -76,14 +76,18 @@
       "url": "https://www.idp.com/australia/study-to-migrate/australian-visa-fee-increases/",
       "accessed": "2026-11-26",
       "covers": "сбор за визу 500 с 1 июля 2026 (IDP, сверить с Home Affairs)"
+    },
+    {
+      "url": "https://news.uq.edu.au/2026-06-uq-ranked-global-top-40",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место =40"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "medium",
   "todo": [
     "Точная плата по выбранным программам",
-    "Признание российского аттестата",
-    "Место в QS 2027"
+    "Признание российского аттестата"
   ],
   "summary": "Один из ведущих университетов Австралии (Group of Eight) в Брисбене, известен биологией, медициной, инженерией и экологией. Иностранцам нужен эквивалент квинслендского Year 12 с проходным баллом программы и IELTS от 6.5. Плата — примерно 46 000–75 000 AUD в год.",
   "highlights": [
@@ -240,8 +244,8 @@
   "rankings": [
     {
       "name": "QS World University Rankings",
-      "year": 2026,
-      "position": "=42"
+      "year": 2027,
+      "position": "=40"
     }
   ],
   "perks": [

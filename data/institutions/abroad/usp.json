@@ -94,13 +94,17 @@
       "url": "https://jornal.usp.br/?p=992942",
       "accessed": "2026-11-30",
       "covers": "сроки FUVEST 2027"
+    },
+    {
+      "url": "https://jornal.usp.br/?p=902453",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место 133"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
   "todo": [
-    "Общежитие (CRUSP) для иностранцев",
-    "Место в QS 2027"
+    "Общежитие (CRUSP) для иностранцев"
   ],
   "summary": "Крупнейший и самый сильный университет Бразилии, обучение бесплатное. Но поступить на бакалавриат иностранцу непросто: основной путь — вступительный экзамен FUVEST на португальском, который сдают только в Бразилии. Программа PEC-G для россиян не подходит — она для стран Африки, Латинской Америки и Карибов.",
   "intl_students_url": "https://internationaloffice.usp.br/new/en/incoming/undergraduate-student/",
@@ -314,6 +318,13 @@
       "start": "12-06",
       "end": "12-07",
       "intake": "Поступление в феврале следующего года (даты кампании 2026; на следующий год проверь на сайте)"
+    }
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "133"
     }
   ]
 }

@@ -78,12 +78,16 @@
       "url": "https://www.netherlandsworldwide.nl/countries/russian-federation/travel/applying-for-a-short-stay-schengen-visa",
       "accessed": "2026-11-26",
       "covers": "небиометрические паспорта РФ с 1.10.2026"
+    },
+    {
+      "url": "https://www.iamexpat.nl/education/education-news/tu-delft-retains-title-best-dutch-university-qs-rankings",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место 48"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
   "todo": [
-    "Место в QS 2027 (по одной вторичной публикации — 48-е, не подтверждено)",
     "Стоимость жилья через TU Delft / DUWO",
     "Holland Scholarship для неевропейских бакалавров — проверить, участвует ли TU Delft"
   ],
@@ -316,7 +320,13 @@
       "url": "https://www.tudelft.nl/en/education/programmes/bachelors"
     }
   ],
-  "rankings": [],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "48"
+    }
+  ],
   "perks": [
     "strong_research",
     "intl_environment",

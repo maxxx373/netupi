@@ -74,6 +74,11 @@
       "url": "https://visa.vfsglobal.com/rus/en/can/",
       "accessed": "2026-11-26",
       "covers": "биометрия в визовых центрах Канады в России"
+    },
+    {
+      "url": "https://www.narcity.com/university-of-toronto-best-universities-world-ranking-2027-mcgill-ubc",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место =174"
     }
   ],
   "verified_at": "2026-11-26",
@@ -81,8 +86,7 @@
   "todo": [
     "Цены 2026/27 для иностранцев по программам",
     "Требования к российскому аттестату",
-    "Цены резиденций",
-    "Место в QS 2027"
+    "Цены резиденций"
   ],
   "summary": "Исследовательский университет в Гамильтоне (Онтарио), известен медициной, инженерией и наукой о здоровье, а также методом обучения через решение задач. Иностранцы платят от 45 000 до 69 000 канадских долларов в год в зависимости от программы. Английский: IELTS 6.5 (каждая часть от 6.0), TOEFL 86 или Duolingo 120.",
   "intl_students_url": "https://future.mcmaster.ca/apply/international/",
@@ -286,5 +290,12 @@
     "campus",
     "internships",
     "intl_environment"
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "=174"
+    }
   ]
 }

@@ -263,6 +263,11 @@
   ],
   "rankings": [
     {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "=142"
+    },
+    {
       "name": "THE World University Rankings",
       "year": 2027,
       "position": "49"
@@ -419,6 +424,11 @@
       "url": "https://www.ice.gov/sevis/i901",
       "accessed": "2026-11-24",
       "covers": "Сбор SEVIS I-901 для F-1 — 350 USD"
+    },
+    {
+      "url": "https://www.topuniversities.com/universities/georgia-institute-technology",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место =142"
     }
   ],
   "verified_at": "2026-11-24",
@@ -428,7 +438,6 @@
     "Узнать, могут ли иностранцы получить Stamps President’s Scholars и другие merit-стипендии",
     "Проверить, есть ли гарантия общежития для первокурсников и сколько стоит план питания",
     "Уточнить, нужен ли заверенный (а не любой) перевод российских документов",
-    "Добавить место в QS World University Rankings 2027 с официального сайта",
     "Проверить на travel.state.gov, что для россиян по-прежнему назначены Астана и Варшава"
   ],
   "prep": {

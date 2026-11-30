@@ -91,13 +91,17 @@
       "url": "https://guideetudiant.sorbonne-universite.fr/etudes",
       "accessed": "2026-11-25",
       "covers": "Источник одной из фотографий в галерее"
+    },
+    {
+      "url": "https://www.letudiant.fr/etudes/fac/classement-qs-2027-les-universites-francaises-en-baisse.html",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место 73"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
   "todo": [
-    "Размер повышенных сборов для неевропейцев и критерии освобождения Сорбонны на 2027/28",
-    "Место в QS 2027"
+    "Размер повышенных сборов для неевропейцев и критерии освобождения Сорбонны на 2027/28"
   ],
   "summary": "Один из крупнейших университетов Франции: гуманитарные науки в исторической Сорбонне, естественные науки и инженерия на кампусе Jussieu, медицина. Обучение на французском — нужен уровень B2. Россияне подают на 1 курс через процедуру Campus France «Études en France» с 1 октября по 15 декабря. Плата у государственных вузов невысокая, у Сорбонны есть своя политика освобождения от повышенных сборов для иностранцев.",
   "data_year": 2027,
@@ -298,5 +302,12 @@
     "student_life",
     "intl_environment",
     "exchange"
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "73"
+    }
   ]
 }

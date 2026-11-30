@@ -350,6 +350,11 @@
   ],
   "rankings": [
     {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "=423"
+    },
+    {
       "name": "RAEX-100",
       "year": 2026,
       "position": "6"
@@ -400,13 +405,17 @@
       "url": "https://abitur.hse.ru/",
       "accessed": "2026-11-23",
       "covers": "prep"
+    },
+    {
+      "url": "https://www.topuniversities.com/universities/hse-university",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место =423"
     }
   ],
   "verified_at": "2026-11-23",
   "data_year": 2026,
   "confidence": "high",
   "todo": [
-    "Добавить место в QS из официального источника",
     "Уточнить сроки приёма на творческие программы и правила выдачи мест в общежитии первокурсникам"
   ],
   "areas": [

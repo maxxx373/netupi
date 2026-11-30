@@ -100,14 +100,18 @@
       "url": "https://www.idp.com/australia/study-to-migrate/australian-visa-fee-increases/",
       "accessed": "2026-11-26",
       "covers": "сбор за визу 500 с 1 июля 2026 (IDP, сверить с Home Affairs)"
+    },
+    {
+      "url": "https://www.sydney.edu.au/news-opinion/news/2026/06/17/university-ranks-31st-globally-in-us-rankings--.html",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место 28"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
   "todo": [
     "IELTS по программам (в гиде 2027 по курсам)",
-    "Признание российского аттестата",
-    "Место в QS 2027"
+    "Признание российского аттестата"
   ],
   "summary": "Старейший университет Австралии (1850) с готическим Quadrangle в центре Сиднея. Плата для иностранцев на 2027 год: искусство и соцнауки — 51 700–59 100 австралийских долларов, бизнес — 59 100–63 600. Заявку иностранцы подают до 1 декабря на февральский набор и до 29 мая — на августовский.",
   "data_year": 2027,
@@ -348,5 +352,12 @@
     "campus",
     "student_life",
     "intl_environment"
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "28"
+    }
   ]
 }

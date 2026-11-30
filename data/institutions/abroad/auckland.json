@@ -80,14 +80,18 @@
       "url": "https://www.auckland.ac.nz/en/on-campus/accommodation/life-accommodation.html",
       "accessed": "2026-11-26",
       "covers": "Источник фотографии карточки"
+    },
+    {
+      "url": "https://www.auckland.ac.nz/en/news/2026/06/18/auckland-remains-among-worlds-top-universities.html",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место 67"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
   "todo": [
     "Требования к российскому аттестату",
-    "Сумма денег на жизнь для визы (INZ)",
-    "Место в QS 2027"
+    "Сумма денег на жизнь для визы (INZ)"
   ],
   "summary": "Крупнейший и самый высокий в рейтингах университет Новой Зеландии, в центре Окленда. Плата для иностранцев на 2027 год: искусство — 42 236 новозеландских долларов, коммерция — 51 020, инженерия — 60 910. Заявка на февральский набор 2027 — до 8 декабря 2026.",
   "data_year": 2027,
@@ -312,5 +316,12 @@
     "intl_environment",
     "student_life",
     "campus"
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "67"
+    }
   ]
 }

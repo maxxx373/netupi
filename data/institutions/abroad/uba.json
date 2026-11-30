@@ -84,13 +84,17 @@
       "url": "https://www.uba.ar/index.php/ubanoticias/noticias/1421",
       "accessed": "2026-11-30",
       "covers": "сроки записи в CBC на 2027"
+    },
+    {
+      "url": "https://newsletters.qs.com/qs-world-university-rankings-2027-full-results-revealed-east-asia-and-the-middle-east-make-gains-china-adds-13-universities/",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место 84"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
   "todo": [
-    "Решение UBA о плате для иностранцев по декрету 366/2025",
-    "Место в QS 2027"
+    "Решение UBA о плате для иностранцев по декрету 366/2025"
   ],
   "summary": "Крупнейший университет Аргентины, бакалавриат бесплатный. Вступительных экзаменов нет: все начинают с годичного базового цикла CBC. Иностранцам с аттестатом из неиспаноязычной страны нужен испанский уровня C1 (SIELE) и признание аттестата в Министерстве образования Аргентины. Учиться можно только с аргентинским DNI — то есть с видом на жительство.",
   "intl_students_url": "https://www.uba.ar/estudiantesextranjeros",
@@ -290,6 +294,13 @@
       "start": "11-12",
       "end": "11-26",
       "intake": "Учебный год с марта (даты кампании 2026; на следующий год проверь на сайте); в феврале бывает дополнительный этап предзаписи"
+    }
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "84"
     }
   ]
 }

@@ -93,14 +93,18 @@
       "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/students-with-non-italian-qualification",
       "accessed": "2026-11-26",
       "covers": "требования к иностранному аттестату, 12 лет, тест, языки"
+    },
+    {
+      "url": "https://www.polimi.it/en/the-politecnico/news/news-detail/qs-world-university-rankings-2027-polimi-ranked-87th-in-the-world-and-first-in-italy",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место 87"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
   "todo": [
     "Минимальный балл английского для англоязычных программ",
-    "Цена резиденций Polimi",
-    "Место в QS 2027"
+    "Цена резиденций Polimi"
   ],
   "summary": "Технический университет с кампусами Милана, инженерными лабораториями, архитектурой и дизайн-школой. Для поступления нужны разные отборочные испытания: CEnT-S для инженерии, TOLD для дизайна и отдельный конкурс архитектуры.",
   "data_year": 2027,
@@ -306,5 +310,12 @@
     "internships",
     "employment",
     "exchange"
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "87"
+    }
   ]
 }

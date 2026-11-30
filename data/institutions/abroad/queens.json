@@ -82,14 +82,18 @@
       "url": "https://visa.vfsglobal.com/rus/en/can/",
       "accessed": "2026-11-26",
       "covers": "биометрия в визовых центрах Канады в России"
+    },
+    {
+      "url": "https://www.queensu.ca/gazette/stories/queen-s-university-climbs-global-university-rankings",
+      "accessed": "2026-11-30",
+      "covers": "QS World University Rankings 2027: место =179"
     }
   ],
   "verified_at": "2026-11-26",
   "confidence": "high",
   "todo": [
     "Минимальные баллы английского для 2027",
-    "Требования к российскому аттестату (раздел по странам)",
-    "Место в QS 2027"
+    "Требования к российскому аттестату (раздел по странам)"
   ],
   "summary": "Один из старейших университетов Канады (1841) в Кингстоне, Онтарио, известен бизнес-школой Smith, инженерией и сильной студенческой жизнью. Обучение для иностранцев в 2026/27 — от 44 810 канадских долларов (искусства и науки) до 60 839 (коммерция). Подача — через OUAC.",
   "intl_students_url": "https://www.queensu.ca/admission/international",
@@ -288,5 +292,12 @@
     "campus",
     "strong_research",
     "employment"
+  ],
+  "rankings": [
+    {
+      "name": "QS World University Rankings",
+      "year": 2027,
+      "position": "=179"
+    }
   ]
 }
