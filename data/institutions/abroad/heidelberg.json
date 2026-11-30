@@ -18,7 +18,7 @@
   "summary": "Старейший университет Германии и один из лучших в стране — особенно силён в медицине, естественных науках и гуманитарных дисциплинах. Бакалавриат почти целиком на немецком, нужен уровень не ниже DSH-2 (около C1). Университет находится в земле Баден-Вюртемберг, поэтому студенты не из ЕС платят 1500 евро за семестр. Есть свой подготовительный Studienkolleg для тех, чей аттестат не даёт прямого доступа к учёбе.",
   "highlights": [
     "Основан в 1386 году — старейший университет на территории современной Германии",
-    "Входит в тройку лучших в Германии: 45-е место в THE и 86-е в QS",
+    "Входит в тройку лучших в Германии: 45-е место (делит) в THE 2027 и 86-е в QS 2027",
     "Сильные медицина и науки о жизни",
     "Собственный Studienkolleg с экзаменом Feststellungsprüfung",
     "Студенческий город с исторической застройкой"
@@ -114,7 +114,22 @@
   },
   "funding": {
     "free_tuition": false,
-    "grants": []
+    "grants": [
+      {
+        "name": "Освобождение от платы 1 500 € для одарённых иностранных студентов",
+        "coverage": "partial",
+        "for_foreigners": true,
+        "note": "По уставу университета можно освободить до 5% платящих иностранцев за выдающиеся оценки или награды; заявление до 15 июля (на зимний семестр) или 15 января, решение в августе/марте",
+        "url": "https://www.uni-heidelberg.de/de/studium/studienorganisation/beitraege-gebuehren/studiengebuehren-fuer-internationale-studierende"
+      },
+      {
+        "name": "Deutschlandstipendium",
+        "coverage": "stipend",
+        "for_foreigners": true,
+        "note": "300 € в месяц, не зависит от доходов и гражданства; можно подаваться при зачислении на первый курс, приём заявок с 1 августа",
+        "url": "https://www.uni-heidelberg.de/de/newsroom/deutschlandstipendium-bewerbung-ab-august-moeglich"
+      }
+    ]
   },
   "requirements": {
     "intl_exams": [
@@ -141,11 +156,15 @@
     ],
     "language_level": "Немецкий не ниже DSH-2 (около C1), для некоторых программ выше",
     "documents": [
-      "Аттестат с переводом",
-      "Языковой сертификат (если его нет, после зачисления нужно сдать DSH в Гейдельберге)",
-      "Подтверждение 1000–1200 часов изучения немецкого в признанной организации"
+      "Заявка через портал heiCO (выбрать «Studienkolleg» и курс под будущую программу)",
+      "Аттестат и приложение с оценками — скан оригинала на русском плюс заверенный перевод на немецкий или английский",
+      "Если учился в вузе — справка об окончании хотя бы одного года (даёт прямой доступ к программе по профилю)",
+      "Сертификат немецкого для Studienkolleg (B2+): Goethe B2 от 65 баллов в каждой части, telc B2 от 240, TestDaF TDN 3 во всех частях, DSD II, ÖSD B2 или DSH-1",
+      "Для зачисления в бакалавриат — немецкий DSH-2 / TestDaF TDN 4 / Goethe C2",
+      "Документы нельзя досылать после окончания срока подачи",
+      "Для визы — подтверждение 11 904 € на первый год (блокированный счёт)"
     ],
-    "notes": "Университет оценивает иностранные аттестаты по правилам Конференции министров образования (KMK) и закона земли Баден-Вюртемберг; свой аттестат можно проверить в базе anabin или DAAD. Если прямого доступа нет, нужно пройти годичный Studienkolleg и сдать Feststellungsprüfung. Подать заявку только в Studienkolleg нельзя: подаётся заявление на конкретную программу с пометкой, что нужен Studienkolleg. Для Studienkolleg нужен немецкий примерно B2+."
+    "notes": "Российский аттестат (полученный с 2015 года) по решению KMK (база anabin) даёт право только на Studienkolleg и экзамен Feststellungsprüfung — для всех направлений. Прямой доступ к учёбе по специальности даёт аттестат вместе с успешно оконченным минимум одним годом обучения в признанном вузе. В Баден-Вюртемберге заявка в Studienkolleg подаётся в университет вместе с выбором будущей программы; для Studienkolleg нужен немецкий около B2+. Бакалавриата полностью на английском почти нет: на английском — только American Studies и English Studies, но и для них к зачислению нужен немецкий DSH-2."
   },
   "visa": {
     "needed_for_ru": true,
@@ -165,6 +184,18 @@
     "notes": "Общежитиями управляет Studierendenwerk Heidelberg. Место не гарантировано, спрос примерно вдвое выше предложения, поэтому заявку подают как можно раньше и отмечают все типы жилья."
   },
   "deadlines": [
+    {
+      "what": "Заявка на Studienkolleg (подготовительный год) через портал heiCO на зимний семестр",
+      "start": "05-01",
+      "end": "06-30",
+      "intake": "Зимний семестр"
+    },
+    {
+      "what": "Заявка на Studienkolleg на летний семестр",
+      "start": "11-01",
+      "end": "12-15",
+      "intake": "Летний семестр"
+    },
     {
       "what": "Бакалавриат с конкурсным отбором или вступительным экзаменом (граждане вне ЕС с иностранным аттестатом)",
       "start": "06-01",
@@ -205,7 +236,7 @@
     {
       "name": "THE World University Rankings",
       "year": 2027,
-      "position": "45"
+      "position": "=45"
     }
   ],
   "perks": [
@@ -269,22 +300,110 @@
       "url": "https://germania.diplo.de/resource/blob/1611632/41c7219b0e955033b4b9132f6d53927b/studium-data.pdf",
       "accessed": "2026-11-23",
       "covers": "памятка посольства по учебной визе (февраль 2025)"
+    },
+    {
+      "url": "https://anabin2.kmk.org/filter/news/newsdetails/artikel//russland-1.html",
+      "accessed": "2026-11-30",
+      "covers": "KMK/anabin: российский аттестат с 2015 — Studienkolleg; с 1 годом вуза — прямой доступ по профилю"
+    },
+    {
+      "url": "https://www.uni-heidelberg.de/en/study/application-enrolment/study-requirements/studienkolleg-and-feststellungsprufung",
+      "accessed": "2026-11-30",
+      "covers": "Studienkolleg: подача через heiCO, сроки 1.05–30.06 и 1.11–15.12, немецкий B2+"
+    },
+    {
+      "url": "https://www.uni-heidelberg.de/en/study/fields-of-study/international-courses-and-courses-in-other-languages-than-german/degree-programmes-taught-in-english",
+      "accessed": "2026-11-30",
+      "covers": "программы на английском: бакалавриат — только American/English Studies, нужен DSH-2"
+    },
+    {
+      "url": "https://www.uni-heidelberg.de/de/studium/studienorganisation/beitraege-gebuehren/studiengebuehren-fuer-internationale-studierende",
+      "accessed": "2026-11-30",
+      "covers": "плата 1 500 € за семестр и освобождение до 5% одарённых иностранцев"
+    },
+    {
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/medicine-study-location-heidelberg/medicine-study-location-heidelberg-staatsexamen",
+      "accessed": "2026-11-30",
+      "covers": "медицина: квота для граждан вне ЕС, TMS, 12,5 семестров"
+    },
+    {
+      "url": "https://www.timeshighereducation.com/world-university-rankings/universitat-heidelberg",
+      "accessed": "2026-11-30",
+      "covers": "THE World University Rankings 2027: =45"
+    },
+    {
+      "url": "https://www.uni-heidelberg.de/en/study/application-enrolment/requirements-for-enrolment/studienkolleg-and-feststellungsprufung/admission-to-the-preparatory-course-studienkolleg-application-documents",
+      "accessed": "2026-11-30",
+      "covers": "документы для Studienkolleg и принимаемые сертификаты немецкого B2+"
     }
   ],
-  "verified_at": "2026-11-23",
-  "data_year": 2026,
-  "confidence": "medium",
-  "todo": [
-    "Проверить в anabin / DAAD Admission Database, нужен ли выпускнику российской школы Studienkolleg или достаточно 1–2 курсов российского вуза",
-    "Найти стипендии Гейдельберга для иностранных бакалавров (Deutschlandstipendium, освобождение от платы 1500 евро) на официальной странице",
-    "Уточнить сроки подачи на Studienkolleg и через uni-assist (если нужен для отдельных программ)",
-    "Уточнить, есть ли бакалаврские программы на английском (по FAQ — английский в основном в магистратуре)",
-    "Подтвердить год изданий рейтингов QS/THE на официальной странице"
-  ],
+  "verified_at": "2026-11-30",
+  "data_year": 2027,
+  "confidence": "high",
+  "todo": [],
   "prep": {
     "must": "Проверь свой аттестат в базе anabin или DAAD: если прямого доступа нет, понадобится годичный Studienkolleg и Feststellungsprüfung. Подтверди немецкий не ниже DSH-2 (например, TestDaF с TDN 4 во всех частях или Goethe C2) и подай заявку на программу с 1 июня по 15 июля на зимний семестр, если у неё конкурсный отбор.",
     "good": "Начни готовить немецкий и подтверждение 1000–1200 часов изучения заранее. Для визы D понадобится подтвердить 11 904 евро на первый год (блокированный счёт или поручительство), поэтому оформляй это заранее. Подай заявку на общежитие Studierendenwerk как можно раньше: спрос примерно вдвое выше предложения.",
     "source": "https://www.uni-heidelberg.de/en/study/management-of-studies/key-dates-deadlines/application-deadlines-for-the-1st-semester-of-undergraduate-degree-programmes"
   },
-  "about": "Гейдельбергский университет Рупрехта-Карла — государственный исследовательский вуз с широким спектром гуманитарных, социальных, естественно-научных и медицинских направлений. Университетская жизнь проходит как в историческом центре города, так и в кампусе Neuenheimer Feld с научной и медицинской инфраструктурой. Большинство бакалаврских курсов ведётся на немецком, а условия поступления, язык, сроки и признание школьных документов определяются программой. Иностранным абитуриентам важно заранее учесть семестровый взнос, возможную плату для студентов не из ЕС, медицинскую страховку и расходы на жильё; место в университетской резиденции не гарантируется каждому."
+  "about": "Гейдельбергский университет Рупрехта-Карла — государственный исследовательский вуз с широким спектром гуманитарных, социальных, естественно-научных и медицинских направлений. Университетская жизнь проходит как в историческом центре города, так и в кампусе Neuenheimer Feld с научной и медицинской инфраструктурой. Большинство бакалаврских курсов ведётся на немецком, а условия поступления, язык, сроки и признание школьных документов определяются программой. Иностранным абитуриентам важно заранее учесть семестровый взнос, возможную плату для студентов не из ЕС, медицинскую страховку и расходы на жильё; место в университетской резиденции не гарантируется каждому.",
+  "programs": [
+    {
+      "name": "Humanmedizin (медицина, госэкзамен)",
+      "field": "medicine",
+      "level": "specialist",
+      "language": "de",
+      "duration_years": 6.25,
+      "tuition": {
+        "amount": 1500,
+        "currency": "EUR",
+        "period": "semester",
+        "note": "Плата Баден-Вюртемберга для граждан вне ЕС + семестровый взнос 189,80 €"
+      },
+      "passing_score": {
+        "year": 2027,
+        "kind": "other",
+        "note": "Отдельная квота для граждан вне ЕС с иностранным аттестатом: отбор по оценкам и тесту TMS; подача напрямую в университет 1 июня — 15 июля, только зимний семестр. Нужен прямой доступ к вузу (или Studienkolleg курс M) и немецкий DSH-2"
+      },
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/medicine-study-location-heidelberg/medicine-study-location-heidelberg-staatsexamen"
+    },
+    {
+      "name": "Informatik (Computer Science) B.Sc.",
+      "field": "it",
+      "level": "bachelor",
+      "language": "de",
+      "duration_years": 3,
+      "tuition": {
+        "amount": 1500,
+        "currency": "EUR",
+        "period": "semester",
+        "note": "Плата Баден-Вюртемберга для граждан вне ЕС + семестровый взнос 189,80 €"
+      },
+      "passing_score": {
+        "year": 2027,
+        "kind": "other",
+        "note": "Процедура проверки пригодности (Eignungsfeststellung) по школьным оценкам; подача 1 июня — 15 июля, старт только в зимнем семестре. Обучение на немецком, частично на английском"
+      },
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/computer-science-bachelor-100"
+    },
+    {
+      "name": "Physik (физика) B.Sc.",
+      "field": "natural_sciences",
+      "level": "bachelor",
+      "language": "de",
+      "duration_years": 3,
+      "tuition": {
+        "amount": 1500,
+        "currency": "EUR",
+        "period": "semester",
+        "note": "Плата Баден-Вюртемберга для граждан вне ЕС + семестровый взнос 189,80 €"
+      },
+      "passing_score": {
+        "year": 2027,
+        "kind": "other",
+        "note": "Процедура проверки пригодности по школьным оценкам; подача 1 июня — 15 июля, старт только в зимнем семестре"
+      },
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-bachelor-100"
+    }
+  ]
 }
