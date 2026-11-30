@@ -278,6 +278,13 @@
   ],
   "photos": [
     {
+      "file": "photos/utokyo/4.jpg",
+      "author": "Kakidai",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024_Yasuda_Auditorium_-_Tokyo_University.jpg",
+      "caption": "Аудитория Ясуды — символ кампуса Хонго"
+    },
+    {
       "file": "photos/utokyo/1.jpg",
       "author": "Tokyo538",
       "license": "CC0",
@@ -297,6 +304,41 @@
       "license": "CC BY-SA 3.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E5%A4%A7%E8%B1%8A%E5%B3%B6%E5%9B%BD%E9%9A%9B%E5%AD%A6%E7%94%9F%E5%AE%BF%E8%88%8E.jpg",
       "caption": "Здание международного студенческого общежития Toshima при UTokyo (снимок 2008 года; это не Mejirodai International Village)"
+    },
+    {
+      "file": "photos/utokyo/5.jpg",
+      "author": "Kitadake3193",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E6%9C%AC%E9%83%B7%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9%E6%AD%A3%E9%96%80.JPG",
+      "caption": "Главные ворота кампуса Хонго"
+    },
+    {
+      "file": "photos/utokyo/6.jpg",
+      "author": "末広橋",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E7%B7%8F%E5%90%88%E5%9B%B3%E6%9B%B8%E9%A4%A8%E5%A4%96%E8%A6%B3.jpg",
+      "caption": "Главная библиотека университета"
+    },
+    {
+      "file": "photos/utokyo/7.jpg",
+      "author": "末広橋",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E7%B7%8F%E5%90%88%E5%9B%B3%E6%9B%B8%E9%A4%A8%E5%A4%A7%E9%96%B2%E8%A6%A7%E5%AE%A4.jpg",
+      "caption": "Большой читальный зал главной библиотеки"
+    },
+    {
+      "file": "photos/utokyo/8.jpg",
+      "author": "автор на странице файла",
+      "license": "GFDL; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Komaba-campus_icho_namiki.JPG",
+      "caption": "Аллея гинкго в кампусе Комаба"
+    },
+    {
+      "file": "photos/utokyo/9.jpg",
+      "author": "user Tyuukyuueigo on the English Wikipedia",
+      "license": "GFDL; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:University_of_Tokyo_-_Komaba_Campus_-_Building_1.JPG",
+      "caption": "Корпус №1 кампуса Комаба (подготовительные курсы)"
     }
   ],
   "data_year": 2027

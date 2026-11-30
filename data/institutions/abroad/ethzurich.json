@@ -296,6 +296,41 @@
       "license": "CC BY-SA 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:ETH-HK-Halle_im_Hauptgeb%C3%A4ude.tif",
       "caption": "Исторический холл главного здания ETH"
+    },
+    {
+      "file": "photos/ethzurich/4.jpg",
+      "author": "ETH-Bibliothek",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ETH_Z%C3%BCrich_am_Abend.jpg",
+      "caption": "Главное здание ETH вечером над центром Цюриха"
+    },
+    {
+      "file": "photos/ethzurich/5.jpg",
+      "author": "Reustli",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ETH_und_Universit%C3%A4t_Z%C3%BCrich.jpg",
+      "caption": "ETH и Цюрихский университет с высоты"
+    },
+    {
+      "file": "photos/ethzurich/6.jpg",
+      "author": "Ank Kumar",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_ETH%2C_Federal_Institute_of_Technology_Building_%28Ank_Kumar%29_05.jpg",
+      "caption": "Корпус ETH в центре города"
+    },
+    {
+      "file": "photos/ethzurich/7.jpg",
+      "author": "Balise42",
+      "license": "CC-BY-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sitting_areas_on_ETH_H%C3%B6nggerberg.jpg",
+      "caption": "Зоны отдыха в кампусе Хёнггерберг"
+    },
+    {
+      "file": "photos/ethzurich/8.jpg",
+      "author": "Dirk Weiss.",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Collegium_Helveticum%2C_Semper_Observatory_%28front%29.jpg",
+      "caption": "Обсерватория Земпера (Collegium Helveticum)"
     }
   ],
   "data_year": 2027
