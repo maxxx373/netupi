@@ -341,6 +341,27 @@
       "license": "фото из профиля вуза на Учёба.ру",
       "source_url": "https://www.ucheba.ru/uz/5858",
       "caption": "Лекционный зал"
+    },
+    {
+      "file": "photos/misis/7.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Студгородок МИСИС «Металлург» — высотные общежития"
+    },
+    {
+      "file": "photos/misis/8.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Вход в общежитие МИСИС"
+    },
+    {
+      "file": "photos/misis/9.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Двухместная комната в общежитии"
     }
   ],
   "data_year": 2026
