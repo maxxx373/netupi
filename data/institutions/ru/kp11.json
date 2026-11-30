@@ -34,25 +34,39 @@
       "file": "photos/kp11/2.jpg",
       "license": "© Московский центр развития профессионального образования; official Moscow college atlas image, no reuse rights claimed",
       "source_url": "https://colleges.shkolamoskva.ru/atlas/college/kolledzh-predprinimatelstva-11-onezhskaya-3",
-      "caption": "Кадр из официальной галереи корпусов и учебных площадок КП № 11"
+      "caption": "Студенты с роботом-манипулятором в учебной лаборатории"
     },
     {
       "file": "photos/kp11/3.jpg",
       "license": "© Московский центр развития профессионального образования; official Moscow college atlas image, no reuse rights claimed",
       "source_url": "https://colleges.shkolamoskva.ru/atlas/college/kolledzh-predprinimatelstva-11-onezhskaya-3",
-      "caption": "Кадр из официальной фотогалереи Колледжа предпринимательства № 11"
+      "caption": "Студентка собирает электронный модуль"
     },
     {
       "file": "photos/kp11/4.jpg",
       "license": "© Московский центр развития профессионального образования; official Moscow college atlas image, no reuse rights claimed",
       "source_url": "https://colleges.shkolamoskva.ru/atlas/college/kolledzh-predprinimatelstva-11-onezhskaya-3",
-      "caption": "Кадр из официальной фотогалереи учебных пространств КП № 11"
+      "caption": "Занятие по электронике: пайка и отладка схем"
     },
     {
       "file": "photos/kp11/5.jpg",
       "license": "© Московский центр развития профессионального образования; official Moscow college atlas image, no reuse rights claimed",
       "source_url": "https://colleges.shkolamoskva.ru/atlas/college/kolledzh-predprinimatelstva-11-onezhskaya-3",
-      "caption": "Кадр из фотогалереи московского колледжа КП № 11"
+      "caption": "Учебная фотостудия"
+    },
+    {
+      "file": "photos/kp11/6.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Корпус колледжа с вывеской «Колледж предпринимательства № 11»"
+    },
+    {
+      "file": "photos/kp11/7.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Одно из учебных зданий колледжа"
     }
   ],
   "fields": [
