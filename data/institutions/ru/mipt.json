@@ -66,6 +66,34 @@
       "license": "фото из профиля вуза на Учёба.ру",
       "source_url": "https://www.ucheba.ru/uz/5923",
       "caption": "Зал заседаний"
+    },
+    {
+      "file": "photos/mipt/7.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Новое общежитие МФТИ в студгородке Долгопрудного"
+    },
+    {
+      "file": "photos/mipt/8.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Одно из общежитий студгородка Физтеха"
+    },
+    {
+      "file": "photos/mipt/9.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Комната в общежитии"
+    },
+    {
+      "file": "photos/mipt/10.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Общая кухня в общежитии"
     }
   ],
   "fields": [
