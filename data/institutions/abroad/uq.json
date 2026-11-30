@@ -286,6 +286,27 @@
       "license": "CC BY-SA 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Goddard_Building_surrounding_the_Great_Court,_University_of_Queensland.jpg",
       "caption": "Корпус Goddard"
+    },
+    {
+      "file": "photos/uq/6.jpg",
+      "author": "palg1305",
+      "license": "CC-BY-SA-2.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:University_of_Queensland%2C_Brisbane%2C_Australia.jpg",
+      "caption": "Главный корпус Forgan Smith"
+    },
+    {
+      "file": "photos/uq/7.jpg",
+      "author": "BobTanGo",
+      "license": "CC-BY-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunset_over_the_University_of_Queensland%27s_St_Lucia_Campus.jpg",
+      "caption": "Кампус Сент-Люсия на излучине реки Брисбен"
+    },
+    {
+      "file": "photos/uq/8.jpg",
+      "author": "Chris Olszewski",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Duhig_North_12%2C_Library_building%2C_University_of_Queensland%2C_2020.jpg",
+      "caption": "Современный корпус университета"
     }
   ],
   "ownership": "public",

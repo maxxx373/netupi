@@ -285,6 +285,27 @@
       "license": "© владельца изображения; фото используется с указанием источника, лицензия не открытая",
       "source_url": "https://residence.uwo.ca/upper-year",
       "caption": "Рабочее место в комнате резиденции"
+    },
+    {
+      "file": "photos/western/6.jpg",
+      "author": "Philip Rees",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sydenham_Quad.JPG",
+      "caption": "Кампус осенью"
+    },
+    {
+      "file": "photos/western/7.jpg",
+      "author": "Rawr",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saugeen-Maitland_Hall.jpg",
+      "caption": "Студенческое общежитие"
+    },
+    {
+      "file": "photos/western/8.jpg",
+      "author": "Adam Bishop",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:University_Community_Centre%2C_UWO.jpg",
+      "caption": "Студенческий центр University Community Centre"
     }
   ],
   "perks": [
