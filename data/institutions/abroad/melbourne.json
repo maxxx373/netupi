@@ -312,6 +312,34 @@
       "license": "CC BY-SA 2.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Queen%27s_College,_Melbourne_University,_Melbourne_Australia_(4585094076).jpg",
       "caption": "Queen’s College — жилой колледж рядом с кампусом"
+    },
+    {
+      "file": "photos/melbourne/6.jpg",
+      "author": "автор на странице файла",
+      "license": "CC-ZERO; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:University_of_Melbourne%2C_Old_Arts_Building.jpg",
+      "caption": "Old Quad — старейший корпус университета"
+    },
+    {
+      "file": "photos/melbourne/7.jpg",
+      "author": "Steven Wong",
+      "license": "CC-ZERO; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Steven-Wong-University-of-Melbourne.jpg",
+      "caption": "Аркада Old Quad"
+    },
+    {
+      "file": "photos/melbourne/8.jpg",
+      "author": "Polly clip",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_University_of_Melbourne.JPG",
+      "caption": "Кампус Парквилл с высоты"
+    },
+    {
+      "file": "photos/melbourne/9.jpg",
+      "author": "автор на странице файла",
+      "license": "PD-SELF; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Parkville_-_University_of_Melbourne_%28Newman_College_Chapel%29.jpg",
+      "caption": "Корпус Wilson Hall"
     }
   ],
   "data_year": 2027

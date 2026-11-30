@@ -320,6 +320,34 @@
       "license": "© владельца изображения; фото используется с указанием источника, лицензия не открытая",
       "source_url": "https://admissions.carleton.ca/student-life/residence/",
       "caption": "Комната в резиденции"
+    },
+    {
+      "file": "photos/carleton/6.jpg",
+      "author": "Groundhog007",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carleton_University_Bronson_Entrance.jpg",
+      "caption": "Въезд на кампус с названием университета"
+    },
+    {
+      "file": "photos/carleton/7.jpg",
+      "author": "Bronwood315",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carleton_Quad_2020.jpg",
+      "caption": "Dunton Tower и центральная лужайка кампуса"
+    },
+    {
+      "file": "photos/carleton/8.jpg",
+      "author": "Groundhog007",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nicol_Building%2C_Carleton_University.jpg",
+      "caption": "Современный учебный корпус"
+    },
+    {
+      "file": "photos/carleton/9.jpg",
+      "author": "Bronwood315",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:InLibrary_Carleton_2019.jpg",
+      "caption": "Библиотека MacOdrum"
     }
   ],
   "perks": [
