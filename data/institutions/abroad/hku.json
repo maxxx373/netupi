@@ -293,25 +293,46 @@
       "caption": "Chi Wah Learning Commons и двор"
     },
     {
-      "file": "https://www.estates.hku.hk/application/files/4215/9254/9104/p8.jpg",
-      "author": "University / official page",
-      "license": "© владельца изображения; изображение приведено с указанием источника, открытая лицензия не заявлена",
-      "source_url": "https://www.estates.hku.hk/project-management/recently-completed-projects/improvement-works-gf-and-2f-main-library",
-      "caption": "Зона групповой работы во втором этаже Main Library"
-    },
-    {
-      "file": "https://www.admissions.hku.hk/sites/default/files/styles/hkuad_image_crop/public/2020-10/uhall.jpeg?itok=v9tcwfZp",
-      "author": "University / official page",
-      "license": "© владельца изображения; изображение приведено с указанием источника, открытая лицензия не заявлена",
-      "source_url": "https://www.admissions.hku.hk/experience/life-at-hku",
-      "caption": "University Hall — историческое общежитие"
-    },
-    {
       "file": "photos/hku/2.jpg",
       "author": "University / official page",
       "license": "© владельца изображения; изображение приведено с указанием источника, открытая лицензия не заявлена",
       "source_url": "https://www.estates.hku.hk/",
       "caption": "Студенты у современного учебного commons"
+    },
+    {
+      "file": "photos/hku/3.jpg",
+      "author": "SL pwohy 2208",
+      "license": "CC-ZERO; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_Mid-levels_Bonham_Road_%E9%A6%AE%E5%B9%B3%E5%B1%B1%E5%9C%96%E6%9B%B8%E9%A4%A8_Fung_Ping_Shan_Library_name_sign_facade_n_glass_windows_November_2026_N13P.jpg",
+      "caption": "Историческое кирпичное здание на главном кампусе в Покфуламе"
+    },
+    {
+      "file": "photos/hku/4.jpg",
+      "author": "Lovin346",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%B8%E8%B3%BD%E9%A6%AC%E6%9C%83%E7%AC%AC%E4%B8%89%E5%AD%B8%E7%94%9F%E6%9D%91.jpg",
+      "caption": "Высотные студенческие общежития (residential halls)"
+    },
+    {
+      "file": "photos/hku/5.jpg",
+      "author": "SL pwohy 2208",
+      "license": "CC-ZERO; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_Mid-levels_Bonham_Road_University_of_Hong_Kong_name_sign_n_exit_and_entrance_n_escalators_November_2026_N13P_01.jpg",
+      "caption": "Вход в кампус со стороны станции метро HKU"
+    },
+    {
+      "file": "photos/hku/6.jpg",
+      "author": "SL pwohy 2208",
+      "license": "CC-ZERO; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_Mid-levels_Pokfulam_University_of_Hong_Kong_Street_passageway_cover_November_2026_N13P_09.jpg",
+      "caption": "Крытые переходы между корпусами кампуса"
+    },
+    {
+      "file": "photos/hku/7.jpg",
+      "author": "WoVhuman Fauor",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HKU_%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%B8_PFL_campus_%E8%96%84%E6%89%B6%E6%9E%97%E6%A0%A1%E5%9C%92_Haking_Building_%E6%9D%8E%E5%9C%8B%E8%B3%A2%E5%A0%82_Simon_K.Y._Lee_Hall_April_2019_SSG_01.jpg",
+      "caption": "Террасы и корпуса кампуса на склоне холма"
     }
   ],
   "perks": [
