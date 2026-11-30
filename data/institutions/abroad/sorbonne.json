@@ -96,6 +96,16 @@
       "url": "https://www.letudiant.fr/etudes/fac/classement-qs-2027-les-universites-francaises-en-baisse.html",
       "accessed": "2026-11-30",
       "covers": "QS World University Rankings 2027: место 73"
+    },
+    {
+      "url": "https://www.sorbonne-universite.fr/actualites/le-conseil-dadministration-de-sorbonne-universite-vote-lunanimite-le-7-juillet-2026-sa",
+      "accessed": "2026-11-30",
+      "covers": "освобождение иностранцев вне ЕС от повышенной платы на 2026/27"
+    },
+    {
+      "url": "https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/enrolment-procedures-and-tuition-fees",
+      "accessed": "2026-11-30",
+      "covers": "порядок зачисления и плата за обучение"
     }
   ],
   "verified_at": "2026-11-26",
@@ -191,7 +201,13 @@
       "amount": 178,
       "currency": "EUR",
       "period": "year",
-      "note": "Базовый сбор за лиценциат 2026/27 (плюс взнос CVEC)"
+      "note": "Базовый сбор за лиценциат 2026/27 (плюс взнос CVEC). Столько платят и иностранцы вне ЕС, если Sorbonne освобождает их от повышенной ставки — так было решено на 2026/27"
+    },
+    "tuition_max": {
+      "amount": 2895,
+      "currency": "EUR",
+      "period": "year",
+      "note": "Повышенная (дифференцированная) ставка для студентов вне ЕС за лиценциат по государственному декрету. На 2026/27 Sorbonne Université освободила от неё всех новых иностранных студентов (решение совета 7 июля 2026); будет ли освобождение в 2027/28 — проверь на сайте"
     }
   },
   "funding": {
