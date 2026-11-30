@@ -273,6 +273,20 @@
   ],
   "photos": [
     {
+      "file": "photos/vci/7.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Здание Высшего колледжа информатики НГУ"
+    },
+    {
+      "file": "photos/vci/8.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Вход в колледж с вывеской"
+    },
+    {
       "file": "photos/vci/1.jpg",
       "author": "ВКИ НГУ",
       "license": "© учебное заведение; фото из профиля на kedu.ru",

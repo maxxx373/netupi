@@ -383,6 +383,13 @@
   "data_year": 2027,
   "photos": [
     {
+      "file": "photos/wur/9.jpg",
+      "author": "Van Gooien",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wageningen_Campus_augustus2017.jpg",
+      "caption": "Кампус Вагенингенского университета с высоты"
+    },
+    {
       "file": "photos/wur/1.jpg",
       "author": "Wageningen University & Research",
       "license": "© Wageningen University & Research; фото с официального сайта",
@@ -437,6 +444,20 @@
       "license": "© Wageningen University & Research; фото с официального сайта",
       "source_url": "https://www.wur.nl/en/education/studying-wageningen/student-life/campus-and-city",
       "caption": "Спорт в кампусе"
+    },
+    {
+      "file": "photos/wur/10.jpg",
+      "author": "DirkV",
+      "license": "GFDL; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WUR_forum_building.JPG",
+      "caption": "Корпус Forum — главное учебное здание"
+    },
+    {
+      "file": "photos/wur/11.jpg",
+      "author": "Vincent",
+      "license": "PD-SELF; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lumen_Building_Greenhouse.jpg",
+      "caption": "Корпус Orion"
     }
   ],
   "founded": 1918,

@@ -308,11 +308,18 @@
   ],
   "photos": [
     {
+      "file": "photos/utoronto/6.jpg",
+      "author": "Wladyslaw",
+      "license": "GFDL; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Hart_House.jpg",
+      "caption": "Харт-хаус — студенческий центр кампуса St. George"
+    },
+    {
       "file": "photos/utoronto/2.jpg",
       "author": "Jeff Hitchcock",
       "license": "CC BY 2.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Robarts_Library_2015.jpg",
-      "caption": "Библиотека Robarts — узнаваемое здание кампуса"
+      "caption": "Читальный зал одной из библиотек университета"
     },
     {
       "file": "photos/utoronto/1.jpg",
@@ -341,6 +348,20 @@
       "license": "CC BY 2.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:AnnesleyHallToronto.jpg",
       "caption": "Annesley Hall — историческая студенческая резиденция"
+    },
+    {
+      "file": "photos/utoronto/7.jpg",
+      "author": "Maksim Sokolov (Maxergon)",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Robarts_Research_Library%2C_Toronto.jpg",
+      "caption": "Здание библиотеки Robarts снаружи"
+    },
+    {
+      "file": "photos/utoronto/8.jpg",
+      "author": "Victoria Heath vheath",
+      "license": "свободная лицензия; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sir_Daniel_Wilson_Quadrangle_-_St._George_Campus%2C_Toronto%2C_Canada.jpg",
+      "caption": "Двор Sir Daniel Wilson Quadrangle"
     }
   ],
   "data_year": 2027

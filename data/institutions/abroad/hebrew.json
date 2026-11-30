@@ -302,6 +302,13 @@
   ],
   "photos": [
     {
+      "file": "photos/hebrew/11.jpg",
+      "author": "автор на странице файла",
+      "license": "GFDL; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hebrew_University_of_Jerusalem.jpg",
+      "caption": "Панорама кампуса на горе Скопус над Иерусалимом"
+    },
+    {
       "file": "photos/hebrew/1.jpg",
       "author": "Hebrew University",
       "license": "© Rothberg International School, Hebrew University; фото с официального сайта",
