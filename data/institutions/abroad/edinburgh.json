@@ -357,6 +357,20 @@
       "license": "© University of Edinburgh; фото с официального сайта",
       "source_url": "https://www.ed.ac.uk/library",
       "caption": "Читальный зал библиотеки New College"
+    },
+    {
+      "file": "photos/edinburgh/7.jpg",
+      "author": "автор на странице файла",
+      "license": "свободная лицензия; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pollock_Halls_-_geograph.org.uk_-_7454266.jpg",
+      "caption": "Pollock Halls — главный студенческий городок университета"
+    },
+    {
+      "file": "photos/edinburgh/8.jpg",
+      "author": "Magnus Hagdorn from UK",
+      "license": "CC-BY-SA-2.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sleeping_lion_%2839286483692%29.jpg",
+      "caption": "Общежития Pollock Halls у подножия Трона Артура"
     }
   ],
   "prep": {
