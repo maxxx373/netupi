@@ -225,6 +225,13 @@
   },
   "photos": [
     {
+      "file": "photos/kaist/5.jpg",
+      "author": "автор на странице файла",
+      "license": "CC-BY-2.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KAIST_Main_entrance.jpg",
+      "caption": "Главный вход в кампус KAIST в Тэджоне"
+    },
+    {
       "file": "photos/kaist/1.jpg",
       "license": "© KAIST / source department; image from KAIST official web properties, no reuse rights claimed",
       "source_url": "https://bcs.kaist.ac.kr/sub0701/view/page/sub0701/id/204",
@@ -247,6 +254,27 @@
       "license": "© KAIST / source department; image from KAIST official web properties, no reuse rights claimed",
       "source_url": "https://kds.kaist.ac.kr/dormInfo/dormInfo.do",
       "caption": "Одноместная комната общежития с рабочей зоной"
+    },
+    {
+      "file": "photos/kaist/6.jpg",
+      "author": "AhmadElq",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KAIST_fountains_view.jpg",
+      "caption": "Фонтаны в центре кампуса"
+    },
+    {
+      "file": "photos/kaist/7.jpg",
+      "author": "MinkyOh}})",
+      "license": "GFDL; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kaist-library.jpg",
+      "caption": "Библиотека KAIST"
+    },
+    {
+      "file": "photos/kaist/8.jpg",
+      "author": "AhmadElq",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KAIST%27s_sport_complex_at_night.jpg",
+      "caption": "Спорткомплекс кампуса вечером"
     }
   ],
   "ownership": "public",
