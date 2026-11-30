@@ -64,6 +64,20 @@
       "license": "фото из профиля вуза на Учёба.ру",
       "source_url": "https://www.ucheba.ru/uz/5855",
       "caption": "Столовая"
+    },
+    {
+      "file": "photos/mgimo/7.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Студенческое общежитие МГИМО"
+    },
+    {
+      "file": "photos/mgimo/8.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Комната в общежитии"
     }
   ],
   "fields": [
