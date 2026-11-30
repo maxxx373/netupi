@@ -301,6 +301,55 @@
       "license": "CC BY 2.5",
       "source_url": "https://commons.wikimedia.org/wiki/File:Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg",
       "caption": "Радклифф-камера — читальный зал Бодлианской библиотеки, вид с башни церкви Святой Марии"
+    },
+    {
+      "file": "photos/oxford/2.jpg",
+      "author": "BethNaught",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bodleian_from_Radcliffe_Square.jpg",
+      "caption": "Бодлианская библиотека, вид с Рэдклифф-сквер"
+    },
+    {
+      "file": "photos/oxford/3.jpg",
+      "author": "автор на странице файла",
+      "license": "CC-BY-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sheldonian_Theatre_Oxford_2023_02.jpg",
+      "caption": "Шелдонский театр — зал университетских церемоний"
+    },
+    {
+      "file": "photos/oxford/4.jpg",
+      "author": "Dmitry Djouce",
+      "license": "CC-BY-2.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tom_Quad%2C_Christ_Church%2C_Oxford.jpg",
+      "caption": "Том-квод колледжа Крайст-Черч"
+    },
+    {
+      "file": "photos/oxford/5.jpg",
+      "author": "chensiyuan",
+      "license": "GFDL; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_christ_church_hall_2012.jpg",
+      "caption": "Обеденный зал колледжа Крайст-Черч"
+    },
+    {
+      "file": "photos/oxford/6.jpg",
+      "author": "DWR",
+      "license": "CC-BY-SA-2.5; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mob_Quad_from_Chapel_Tower.jpg",
+      "caption": "Двор Моб-квод колледжа Мертон с высоты"
+    },
+    {
+      "file": "photos/oxford/7.jpg",
+      "author": "Peter Trimming",
+      "license": "свободная лицензия; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oxford_-_Balliol_College_-_geograph.org.uk_-_1329613.jpg",
+      "caption": "Колледж Баллиол на Брод-стрит"
+    },
+    {
+      "file": "photos/oxford/8.jpg",
+      "author": "Diliff",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Duke_Humfrey%27s_Library_Interior_5%2C_Bodleian_Library%2C_Oxford%2C_UK_-_Diliff.jpg",
+      "caption": "Читальный зал Дьюка Хамфри в Бодлианской библиотеке"
     }
   ],
   "prep": {
