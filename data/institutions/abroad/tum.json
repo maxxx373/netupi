@@ -30,6 +30,20 @@
       "license": "CC BY-SA 3.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Arcisstr._21_TUM_Muenchen-1.jpg",
       "caption": "Главное здание TUM на Arcisstraße, 21 в Мюнхене"
+    },
+    {
+      "file": "photos/tum/2.jpg",
+      "author": "TUM",
+      "license": "© TUM; фото с официального сайта",
+      "source_url": "https://www.tum.de/en/",
+      "caption": "Атриум одного из корпусов TUM"
+    },
+    {
+      "file": "photos/tum/3.jpg",
+      "author": "TUM",
+      "license": "© TUM; фото с официального сайта",
+      "source_url": "https://www.tum.de/en/",
+      "caption": "Научная лаборатория"
     }
   ],
   "fields": [

@@ -29,6 +29,34 @@
       "license": "CC BY-SA 3.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81_%D0%A2%D0%93%D0%A3.jpg",
       "caption": "Главный корпус ТГУ"
+    },
+    {
+      "file": "photos/tsu/2.jpg",
+      "author": "ТГУ",
+      "license": "© ТГУ; фото с официального сайта",
+      "source_url": "https://www.tsu.ru/",
+      "caption": "Главный корпус ТГУ зимой"
+    },
+    {
+      "file": "photos/tsu/3.jpg",
+      "author": "ТГУ",
+      "license": "© ТГУ; фото с официального сайта",
+      "source_url": "https://www.tsu.ru/",
+      "caption": "Главный корпус вечером во время университетского праздника"
+    },
+    {
+      "file": "photos/tsu/4.jpg",
+      "author": "ТГУ",
+      "license": "© ТГУ; фото с официального сайта",
+      "source_url": "https://www.tsu.ru/",
+      "caption": "Парадная лестница Главного корпуса"
+    },
+    {
+      "file": "photos/tsu/5.jpg",
+      "author": "ТГУ",
+      "license": "© ТГУ; фото с официального сайта",
+      "source_url": "https://www.tsu.ru/",
+      "caption": "Актовый зал в Главном корпусе"
     }
   ],
   "fields": [

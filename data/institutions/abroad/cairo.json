@@ -227,11 +227,11 @@
   ],
   "photos": [
     {
-      "file": "https://sis.gov.eg/media/501769/626312.jpg",
-      "author": "University / official page",
-      "license": "© владельца изображения; изображение приведено с указанием источника, открытая лицензия не заявлена",
-      "source_url": "https://sis.gov.eg/ar/المركز-الإعلامي/الأخبار/نجاح-مجلة-جامعة-القاهرة-للاقتصاد-والعلوم-السياسية-في-الدخول-لمستوى-q2/",
-      "caption": "Главный корпус Cairo University с куполом и часовой башней; фото Государственной информационной службы Египта"
+      "file": "photos/cairo/5.jpg",
+      "author": "автор на странице файла",
+      "license": "PD-USER; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CairoUniv.jpg",
+      "caption": "Главный корпус Каирского университета с куполом и часовой башней, площадь ан-Нахда"
     },
     {
       "file": "photos/cairo/1.jpg",
@@ -260,6 +260,20 @@
       "license": "© Cairo University; изображение приведено с указанием источника, открытая лицензия не заявлена",
       "source_url": "https://www.almasryalyoum.com/news/details/2435642",
       "caption": "Студент обустраивает двухъярусную кровать в общежитии Cairo University"
+    },
+    {
+      "file": "photos/cairo/6.jpg",
+      "author": "لا روسا",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Clock_Tower1.jpg",
+      "caption": "Часовая башня университета"
+    },
+    {
+      "file": "photos/cairo/7.jpg",
+      "author": "Sarakyap",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cairo_University_at_sunset_from_the_Math_Department.jpg",
+      "caption": "Двор главного кампуса в Гизе"
     }
   ],
   "rankings": [
