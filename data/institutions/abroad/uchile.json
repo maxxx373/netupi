@@ -79,8 +79,7 @@
   "confidence": "high",
   "todo": [
     "Добавить места и веса экзаменов SIEXT 2027 по программам, когда их опубликуют",
-    "Найти официальную оценку расходов на жизнь в Сантьяго",
-    "Добавить фото кампуса Бошеф и общих студенческих пространств"
+    "Найти официальную оценку расходов на жизнь в Сантьяго"
   ],
   "summary": "Старейший и один из двух сильнейших университетов Чили (основан в 1842 году; QS 2027 — 185-е место), главный корпус — Каса-Сентраль в центре Сантьяго. Для выпускников школ за рубежом есть отдельный приём SIEXT: экзамены в Сантьяго в октябре, на каждую программу минимум 3 места. Учёба только на испанском; обучение — от 3,6 до 9,5 млн песо в год.",
   "intl_students_url": "https://uchile.cl/internacional/estudia-con-nosotros/carreras-y-admision-al-pregrado",
@@ -329,6 +328,34 @@
       "license": "© Universidad de Chile; фото с официального сайта",
       "source_url": "https://uchile.cl/",
       "caption": "Студентки в кампусе"
+    },
+    {
+      "file": "photos/uchile/7.jpg",
+      "author": "Ipineiro",
+      "license": "GFDL; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fen_nocturna.jpg",
+      "caption": "Корпус факультета физико-математических наук на кампусе Бошеф"
+    },
+    {
+      "file": "photos/uchile/8.jpg",
+      "author": "InjenieroBarsa",
+      "license": "CC-BY-SA-3.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FrontisEscueladeInjenieria.jpg",
+      "caption": "Вход в Инженерную школу (кампус Бошеф)"
+    },
+    {
+      "file": "photos/uchile/9.jpg",
+      "author": "Sisib Universidad de Chile",
+      "license": "CC-BY-2.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Campus_Juan_G%C3%B3mez_Millas.jpg",
+      "caption": "Ворота кампуса Хуан-Гомес-Мильяс (факультет наук)"
+    },
+    {
+      "file": "photos/uchile/10.jpg",
+      "author": "Benjamín Mejías Valencia",
+      "license": "CC-BY-2.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Facultad_de_Ciencias_by_Benjam%C3%ADn_Mej%C3%ADas_Valencia.jpg",
+      "caption": "Аллеи кампуса"
     }
   ],
   "data_year": 2027,
