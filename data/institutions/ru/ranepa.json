@@ -64,6 +64,20 @@
       "license": "фото из профиля вуза на Учёба.ру",
       "source_url": "https://www.ucheba.ru/uz/5692",
       "caption": "Библиотека"
+    },
+    {
+      "file": "photos/ranepa/7.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Вход в общежитие академии"
+    },
+    {
+      "file": "photos/ranepa/8.jpg",
+      "author": "пользователи Яндекс Карт",
+      "license": "© авторы фото в карточке организации на Яндекс Картах",
+      "source_url": "https://yandex.ru/maps/",
+      "caption": "Общежитие и корпуса РАНХиГС"
     }
   ],
   "fields": [
