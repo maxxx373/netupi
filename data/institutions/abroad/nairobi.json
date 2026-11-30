@@ -215,45 +215,39 @@
   },
   "photos": [
     {
-      "file": "https://finance.uonbi.ac.ke/sites/finance.uonbi.ac.ke/files/styles/large/public/2020-02/IMG_6252%20copy_0.jpg?itok=hl_6WEpb",
-      "license": "© University of Nairobi; изображение с официального сайта, лицензия на повторное использование не заявлена",
-      "source_url": "https://finance.uonbi.ac.ke/node/576",
-      "caption": "Главный вход в кампус University of Nairobi"
+      "file": "photos/nairobi/1.jpg",
+      "author": "Ashhraffmunyi",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:University_of_Nairobi_Towers.jpg",
+      "caption": "Главный кампус в центре Найроби и башня University Towers"
     },
     {
-      "file": "https://www.uonbi.ac.ke/sites/default/files/Intake%202025%20Banner.jpg",
-      "author": "University / official page",
-      "license": "© правообладателю; открытая лицензия не заявлена, указан источник",
-      "source_url": "https://www.uonbi.ac.ke/",
-      "caption": "Университетский кампус и информация для новых студентов"
+      "file": "photos/nairobi/2.jpg",
+      "author": "VickyOmondi",
+      "license": "CC-BY-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:UON-KIKUYU_CAMPUS_GATE.jpg",
+      "caption": "Ворота кампуса Кикуйю"
     },
     {
-      "file": "https://www.uonbi.ac.ke/sites/default/files/styles/academics_416x350_/public/undergrad_5.jpeg?itok=9K-T-oso",
-      "author": "University / official page",
-      "license": "© правообладателю; открытая лицензия не заявлена, указан источник",
-      "source_url": "https://www.uonbi.ac.ke/",
-      "caption": "Учебная среда бакалавриата"
+      "file": "photos/nairobi/3.jpg",
+      "author": "Philip Jumaa",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Old_offices_at_UoN_used_by_colonialists.jpg",
+      "caption": "Старые здания колониальной эпохи на главном кампусе"
     },
     {
-      "file": "https://www.uonbi.ac.ke/sites/default/files/Hostel-Raw.jpg",
-      "author": "University / official page",
-      "license": "© правообладателю; открытая лицензия не заявлена, указан источник",
-      "source_url": "https://www.uonbi.ac.ke/",
-      "caption": "Студенческое общежитие UoN"
+      "file": "photos/nairobi/4.jpg",
+      "author": "Zacharia Muigai",
+      "license": "CC-BY-SA-4.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Professor_yajnik_foundation.jpg",
+      "caption": "Скульптура у корпусов главного кампуса"
     },
     {
-      "file": "https://www.uonbi.ac.ke/sites/default/files/UoN%2076%20Graduation%20Banner.png",
-      "author": "University / official page",
-      "license": "© правообладателю; открытая лицензия не заявлена, указан источник",
-      "source_url": "https://www.uonbi.ac.ke/",
-      "caption": "Выпускная церемония и студенческое сообщество"
-    },
-    {
-      "file": "https://advancement.uonbi.ac.ke/sites/advancement.uonbi.ac.ke/files/styles/large/public/2020-09/UoN%20Students.jpg?itok=HjjF1gei",
-      "author": "University / official page",
-      "license": "© правообладателю; открытая лицензия не заявлена, указан источник",
-      "source_url": "https://advancement.uonbi.ac.ke/",
-      "caption": "Студенты на территории University of Nairobi"
+      "file": "photos/nairobi/5.jpg",
+      "author": "Oshotune",
+      "license": "CC-ZERO; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MIKE_OKELO.jpg",
+      "caption": "Компьютерный класс"
     }
   ],
   "data_year": 2027,
