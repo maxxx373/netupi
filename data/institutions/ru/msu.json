@@ -31,6 +31,41 @@
       "license": "CC BY-SA 3.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Moscow_State_University_crop.jpg",
       "caption": "Главное здание МГУ на Воробьёвых горах"
+    },
+    {
+      "file": "photos/msu/2.jpg",
+      "author": "Учёба.ру",
+      "license": "фото из профиля вуза на Учёба.ру",
+      "source_url": "https://www.ucheba.ru/uz/1153",
+      "caption": "Главное здание МГУ зимой"
+    },
+    {
+      "file": "photos/msu/3.jpg",
+      "author": "Учёба.ру",
+      "license": "фото из профиля вуза на Учёба.ру",
+      "source_url": "https://www.ucheba.ru/uz/1153",
+      "caption": "Актовый зал Главного здания"
+    },
+    {
+      "file": "photos/msu/4.jpg",
+      "author": "Учёба.ру",
+      "license": "фото из профиля вуза на Учёба.ру",
+      "source_url": "https://www.ucheba.ru/uz/1153",
+      "caption": "Парадный холл"
+    },
+    {
+      "file": "photos/msu/5.jpg",
+      "author": "Учёба.ру",
+      "license": "фото из профиля вуза на Учёба.ру",
+      "source_url": "https://www.ucheba.ru/uz/1153",
+      "caption": "Учебная аудитория"
+    },
+    {
+      "file": "photos/msu/6.jpg",
+      "author": "Учёба.ру",
+      "license": "фото из профиля вуза на Учёба.ру",
+      "source_url": "https://www.ucheba.ru/uz/1153",
+      "caption": "Университетский бассейн"
     }
   ],
   "fields": [
