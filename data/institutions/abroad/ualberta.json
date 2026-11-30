@@ -14,12 +14,13 @@
   "areas": [
     "science",
     "engineering",
-    "computing",
+    "it",
     "medicine",
     "agriculture",
     "business",
-    "humanities",
-    "social sciences"
+    "languages",
+    "economics",
+    "psychology"
   ],
   "art": "modern",
   "fields": [
@@ -52,7 +53,7 @@
     {
       "url": "https://www.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2026-27/viewbook-international-2026-27-web.pdf",
       "accessed": "2026-11-26",
-      "covers": "tuition 2026/27 и International Leader Scholarship"
+      "covers": "стоимость 2026/27 и стипендия International Leader Scholarship"
     },
     {
       "url": "https://www.ualberta.ca/en/residence/our-residences/index.html",

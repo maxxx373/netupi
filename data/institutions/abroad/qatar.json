@@ -19,7 +19,7 @@
     "science",
     "education",
     "law",
-    "communication"
+    "communications"
   ],
   "art": "modern",
   "fields": [
@@ -61,7 +61,7 @@
     {
       "url": "https://www.qu.edu.qa/en-us/students/admission/scholarships/Pages/types.aspx",
       "accessed": "2026-11-28",
-      "covers": "international scholarship benefits"
+      "covers": "что даёт стипендия для иностранцев"
     },
     {
       "url": "https://www.qu.edu.qa/en-us/students/international-students/students-visa/",
@@ -81,7 +81,7 @@
     {
       "url": "https://www.topuniversities.com/universities/qatar-university",
       "accessed": "2026-11-28",
-      "covers": "QS profile, rankings and city cost-of-living estimates; estimate is third-party and not a university charge"
+      "covers": "профиль QS: рейтинги и оценка расходов на жизнь в городе (оценка сторонняя, не плата университету)"
     }
   ],
   "verified_at": "2026-11-28",

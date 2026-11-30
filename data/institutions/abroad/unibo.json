@@ -20,8 +20,7 @@
     "law",
     "economics",
     "languages",
-    "medicine",
-    "humanities"
+    "medicine"
   ],
   "art": "historic",
   "fields": [
@@ -60,7 +59,7 @@
     {
       "url": "https://www.er-go.it/",
       "accessed": "2026-11-26",
-      "covers": "regional scholarship and accommodation calls"
+      "covers": "региональные конкурсы на стипендию и жильё"
     },
     {
       "url": "https://www.unibo.it/en/university/campuses-and-structures",
@@ -70,7 +69,7 @@
     {
       "url": "https://www.unibo.it/en/libraries-and-historical-archive",
       "accessed": "2026-11-26",
-      "covers": "libraries and historical archive"
+      "covers": "библиотеки и исторический архив"
     },
     {
       "url": "https://www.unibo.it/it/ateneo/organizzazione-e-sedi/campus-di-bologna",

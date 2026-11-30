@@ -20,7 +20,8 @@
     "law",
     "business",
     "environment",
-    "social sciences"
+    "economics",
+    "psychology"
   ],
   "art": "historic",
   "fields": [
@@ -53,7 +54,7 @@
     {
       "url": "https://undergrad.uct.ac.za/students/applications-apply-undergraduate-qualifications/application-procedure",
       "accessed": "2026-11-26",
-      "covers": "application process and deadlines"
+      "covers": "порядок подачи заявления и сроки"
     },
     {
       "url": "https://www.uct.ac.za/international/student-support/fees",

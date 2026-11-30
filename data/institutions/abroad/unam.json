@@ -16,10 +16,11 @@
     "architecture",
     "law",
     "science",
-    "arts",
+    "design",
     "agriculture",
-    "humanities",
-    "social sciences"
+    "languages",
+    "economics",
+    "psychology"
   ],
   "art": "historic",
   "fields": [
@@ -82,12 +83,12 @@
     {
       "url": "https://www.topuniversities.com/universities/universidad-nacional-autonoma-de-mexico-unam",
       "accessed": "2026-11-28",
-      "covers": "QS 2027 rank and Mexico City annual living-cost estimates"
+      "covers": "место в QS 2027 и оценка годовых расходов на жизнь в Мехико"
     },
     {
       "url": "https://www.dgcs.unam.mx/boletin/bdboletin/2026_597.html",
       "accessed": "2026-11-28",
-      "covers": "UNAM: QS Latin America & Caribbean 2027 regional rank 9"
+      "covers": "место UNAM в QS Latin America & Caribbean 2027 — 9-е"
     },
     {
       "url": "https://embamex.sre.gob.mx/rusia/es/infovisas",

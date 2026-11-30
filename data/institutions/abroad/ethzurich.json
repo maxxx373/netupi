@@ -185,7 +185,7 @@
         "period": "year",
         "note": "Для большинства иностранных школьных квалификаций с осени 2025: CHF 2,190 за семестр; плюс обязательные семестровые сборы."
       },
-      "url": "https://ethz.ch/en/studies/bachelor/degree-programmes/engineering-sciences/computer-science.html"
+      "url": "https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes/engineering-sciences/computer-science.html"
     },
     {
       "name": "Mechanical Engineering BSc",
@@ -199,7 +199,7 @@
         "period": "year",
         "note": "CHF 2,190/семестр для большинства иностранных студентов с осени 2025; плюс семестровые сборы."
       },
-      "url": "https://ethz.ch/en/studies/bachelor/degree-programmes/engineering-sciences/mechanical-engineering.html"
+      "url": "https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes/engineering-sciences/mechanical-engineering.html"
     },
     {
       "name": "Architecture BSc",
@@ -213,7 +213,7 @@
         "period": "year",
         "note": "CHF 2,190/семестр для большинства иностранных студентов с осени 2025; плюс семестровые сборы."
       },
-      "url": "https://ethz.ch/en/studies/bachelor/degree-programmes/architecture-and-civil-engineering/architecture.html"
+      "url": "https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes/architecture-and-civil-engineering/architecture.html"
     },
     {
       "name": "Environmental Sciences BSc",
@@ -227,7 +227,7 @@
         "period": "year",
         "note": "CHF 2,190/семестр для большинства иностранных студентов с осени 2025; плюс семестровые сборы."
       },
-      "url": "https://ethz.ch/en/studies/bachelor/degree-programmes/natural-sciences-and-mathematics/environmental-sciences.html"
+      "url": "https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes/system-oriented-natural-sciences/environmental-sciences.html"
     },
     {
       "name": "Mathematics BSc",
@@ -241,7 +241,7 @@
         "period": "year",
         "note": "CHF 2,190/семестр для большинства иностранных студентов с осени 2025; плюс семестровые сборы."
       },
-      "url": "https://ethz.ch/en/studies/bachelor/degree-programmes/natural-sciences-and-mathematics/mathematics.html"
+      "url": "https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes/natural-sciences-and-mathematics/mathematics.html"
     }
   ],
   "dorm": {

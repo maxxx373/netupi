@@ -16,11 +16,11 @@
     "pharmacy",
     "engineering",
     "business",
-    "information technology",
+    "it",
     "science",
     "law",
     "education",
-    "arts"
+    "design"
   ],
   "art": "modern",
   "fields": [
@@ -88,17 +88,17 @@
     {
       "url": "https://www.monash.edu/study/courses/find-a-course/engineering-e3001?international=true",
       "accessed": "2026-11-28",
-      "covers": "E3001: 2027 international tuition, admissions requirements and English scores"
+      "covers": "E3001: стоимость для иностранцев 2027, требования к поступлению и баллы по английскому"
     },
     {
       "url": "https://www.monash.edu/study/courses/find-a-course/computer-science-c2001?international=true",
       "accessed": "2026-11-28",
-      "covers": "C2001: 2027 international tuition and course details"
+      "covers": "C2001: стоимость для иностранцев 2027 и описание программы"
     },
     {
       "url": "https://www.monash.edu/study/courses/find-a-course/science-s2000?international=true",
       "accessed": "2026-11-28",
-      "covers": "S2000: 2027 international tuition and course details"
+      "covers": "S2000: стоимость для иностранцев 2027 и описание программы"
     },
     {
       "url": "https://www.monash.edu/students/support/international/before-leaving/expenses-budgeting",
@@ -128,7 +128,7 @@
     {
       "url": "https://www.topuniversities.com/universities/monash-university",
       "accessed": "2026-11-28",
-      "covers": "QS World University Rankings 2027"
+      "covers": "место в рейтинге QS World University Rankings 2027"
     }
   ],
   "verified_at": "2026-11-28",

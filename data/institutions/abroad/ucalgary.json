@@ -15,11 +15,11 @@
     "engineering",
     "science",
     "business",
-    "energy",
     "medicine",
-    "computing",
+    "it",
     "law",
-    "social sciences"
+    "economics",
+    "psychology"
   ],
   "art": "modern",
   "fields": [
@@ -42,7 +42,7 @@
     {
       "url": "https://www.ucalgary.ca/future-students/undergraduate",
       "accessed": "2026-11-26",
-      "covers": "undergraduate admission, deadlines and program requirements"
+      "covers": "приём в бакалавриат: сроки и требования программ"
     },
     {
       "url": "https://calendar.ucalgary.ca/pages/e9845c2c03e84596bcaf892d52666fbf",

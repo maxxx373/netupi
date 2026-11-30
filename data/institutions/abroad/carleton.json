@@ -60,7 +60,7 @@
       "covers": "цены 2026–2029 по программам, расходы на жизнь, стипендии"
     },
     {
-      "url": "https://admissions.carleton.ca/study-permit-information/",
+      "url": "https://admissions.carleton.ca/2024-study-permit-faqs-for-international-applicants-for-bachelors-degrees/",
       "accessed": "2026-11-25",
       "covers": "Требования, расходы, проживание, визовая процедура или календарь поступления — по содержанию страницы"
     },
@@ -184,12 +184,12 @@
       }
     },
     {
-      "name": "International Relations",
+      "name": "Global and International Studies (международные отношения)",
       "field": "international_relations",
       "level": "bachelor",
       "language": "en",
       "duration_years": 4,
-      "url": "https://carleton.ca/ir/",
+      "url": "https://carleton.ca/bgins/",
       "tuition": {
         "amount": 39000,
         "currency": "CAD",
@@ -271,7 +271,7 @@
     "needed_for_ru": true,
     "type": "Разрешение на учёбу (study permit) + PAL Онтарио",
     "notes": "Нужно разрешение на учёбу (study permit). Для бакалавриата требуется провинциальное письмо PAL (Онтарио) — его выдаёт университет после зачисления. Подаёшь онлайн в IRCC с письмом о зачислении, PAL и подтверждением денег на обучение и жизнь. Биометрию россияне сдают по записи в визовых центрах Канады в России. С 29 января 2026 эти центры больше не пересылают паспорта в посольство — как передать паспорт для визы, смотри в инструкциях IRCC после одобрения.",
-    "url": "https://admissions.carleton.ca/study-permit-information/"
+    "url": "https://admissions.carleton.ca/2024-study-permit-faqs-for-international-applicants-for-bachelors-degrees/"
   },
   "dorm": {
     "available": true,

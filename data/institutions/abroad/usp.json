@@ -19,8 +19,9 @@
     "medicine",
     "agriculture",
     "law",
-    "humanities",
-    "social sciences"
+    "languages",
+    "economics",
+    "psychology"
   ],
   "art": "modern",
   "fields": [
@@ -48,17 +49,17 @@
     {
       "url": "https://internationaloffice.usp.br/en/index.php/admissions/degree-seeking-students/regular-undergraduat/",
       "accessed": "2026-11-26",
-      "covers": "FUVEST, PEC-G and degree admission"
+      "covers": "FUVEST, программа PEC-G и приём на бакалавриат"
     },
     {
       "url": "https://ccnint.ib.usp.br/incoming/undergraduate",
       "accessed": "2026-11-26",
-      "covers": "Portuguese, free tuition, no housing for foreign students"
+      "covers": "обучение на португальском, бесплатно; жилья для иностранцев нет"
     },
     {
       "url": "https://iag.usp.br/en/internacional/graduacao-estrangeiros",
       "accessed": "2026-11-26",
-      "covers": "undergraduate tuition and Portuguese instruction"
+      "covers": "плата за бакалавриат и язык обучения (португальский)"
     },
     {
       "url": "https://www.fuvest.br/",
@@ -68,12 +69,12 @@
     {
       "url": "https://www.gov.br/mre/pt-br/consulado-milao/vistos/visto-temporario-iv-vitem-iv",
       "accessed": "2026-11-26",
-      "covers": "Brazil student visa information"
+      "covers": "студенческая виза в Бразилию"
     },
     {
       "url": "https://www4.fe.usp.br/wp-content/uploads/internacional/factsheet-feusp-august-2025.pdf",
       "accessed": "2026-11-26",
-      "covers": "international student guide, facilities and visa references"
+      "covers": "гид для иностранных студентов: инфраструктура и визы"
     },
     {
       "url": "https://tripomatic.com/pt/poi/cidade-universitaria-armando-de-salles-oliveira-poi%3A5100525",
