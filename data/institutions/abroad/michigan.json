@@ -268,11 +268,60 @@
   ],
   "photos": [
     {
+      "file": "photos/michigan/2.jpg",
+      "author": "Chris Rycroft",
+      "license": "CC-BY-2.0; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Front_of_Angell_Hall.jpg",
+      "caption": "Энджелл-холл — главный учебный корпус Центрального кампуса"
+    },
+    {
       "file": "photos/michigan/1.jpg",
       "author": "Cbl62",
       "license": "CC BY 3.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Burton_Memorial_Tower_(2010).jpg",
       "caption": "Мемориальная башня Бертона с карильоном"
+    },
+    {
+      "file": "photos/michigan/3.jpg",
+      "author": "JF",
+      "license": "PD-SELF; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MichiganLawQuad.jpg",
+      "caption": "Юридический квадрангл (Law Quad)"
+    },
+    {
+      "file": "photos/michigan/4.jpg",
+      "author": "AndrewHorne (talk)",
+      "license": "PD-USER-EN; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Michigan_Union_2009.JPG",
+      "caption": "Michigan Union — студенческий центр"
+    },
+    {
+      "file": "photos/michigan/5.jpg",
+      "author": "Michael Barera",
+      "license": "свободная лицензия; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:University_of_Michigan_August_2013_112_%28Mosher-Jordan_Halls%29.jpg",
+      "caption": "Общежития Mosher-Jordan Halls"
+    },
+    {
+      "file": "photos/michigan/6.jpg",
+      "author": "Michael Barera",
+      "license": "свободная лицензия; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:University_of_Michigan_August_2013_115_%28Stockwell_Hall%29.jpg",
+      "caption": "Общежитие Stockwell Hall"
+    },
+    {
+      "file": "photos/michigan/7.jpg",
+      "author": "Michael Barera",
+      "license": "свободная лицензия; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:University_of_Michigan_August_2013_141_%28North_Quadrangle%29.jpg",
+      "caption": "Жилой комплекс North Quadrangle"
+    },
+    {
+      "file": "photos/michigan/8.jpg",
+      "author": "Michael Barera",
+      "license": "свободная лицензия; Викисклад",
+      "source_url": "https://commons.wikimedia.org/wiki/File:University_of_Michigan_August_2013_057_%28Earl_V._Moore_Building%29.jpg",
+      "caption": "Северный кампус: здание музыкальной школы Earl V. Moore"
     }
   ],
   "sources": [
